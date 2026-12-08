@@ -1,657 +1,657 @@
 label,n,n_men,n_women,share_women,median_all,median_men,median_women,raw_gap_pct,Population,Dimension
-25–34,4310,3211,1099,0.2522637300594953,90000.0,90000.0,90000.0,0.0,Technology,Age band
-35–44,4589,3529,1060,0.22757872011305905,105000.0,110000.0,95000.0,-13.636363636363635,Technology,Age band
-45–54,3338,2553,785,0.23816345515947115,108827.0,115000.0,93000.0,-19.130434782608695,Technology,Age band
-55–64,2143,1540,603,0.2763485916893021,108000.0,112453.0,92000.0,-18.188043004633048,Technology,Age band
-Computer Programmers,1008,797,211,0.20252224549244688,98000.0,100000.0,90000.0,-9.999999999999998,Technology,Occupation
-Computer Support Specialists,1703,1200,503,0.2822017528741096,70000.0,72000.0,66000.0,-8.333333333333337,Technology,Occupation
-Computer Systems Analysts,1308,783,525,0.3935063359188618,87000.0,88000.0,85000.0,-3.409090909090906,Technology,Occupation
-"Computer occupations, all other",2589,1918,671,0.25510026003797076,80000.0,82000.0,75000.0,-8.536585365853655,Technology,Occupation
-Database Administrators,344,223,121,0.3565158362363997,105000.0,115000.0,83000.0,-27.826086956521735,Technology,Occupation
-Information security analysts,526,450,76,0.14574624391529725,120000.0,120002.0,113000.0,-5.834902751620808,Technology,Occupation
-Network and Computer Systems Administrators,565,462,103,0.1853065473793455,90000.0,90000.0,78000.0,-13.33333333333333,Technology,Occupation
-"Software Developers, Applications and Systems Software",5653,4481,1172,0.2126165301190683,120500.0,125000.0,113000.0,-9.599999999999998,Technology,Occupation
-Web Developers,329,210,119,0.3691504563831099,80000.0,80000.0,80000.0,0.0,Technology,Occupation
-"Associate's degree, academic program",835,661,174,0.18513841353966576,75000.0,75000.0,65000.0,-13.33333333333333,Technology,Education
-"Associate's degree, occupational/vocational program",401,325,76,0.18732985934007954,76000.0,80000.0,55000.0,-31.25,Technology,Education
-Bachelor's degree,7010,5314,1696,0.24506498345343172,100000.0,106000.0,90000.0,-15.094339622641506,Technology,Education
-Doctorate degree,300,233,67,0.22244449979577033,150000.0,150000.0,140000.0,-6.666666666666665,Technology,Education
-High school diploma or equivalent,845,652,193,0.20213176531530738,72000.0,75000.0,55000.0,-26.66666666666667,Technology,Education
-Master's degree,3613,2566,1047,0.2932319184636538,120000.0,128000.0,108000.0,-15.625,Technology,Education
-Some college but no degree,1258,989,269,0.2015971270838027,75000.0,75000.0,68000.0,-9.333333333333337,Technology,Education
-2019,2106,1585,521,0.24094507983868385,85000.0,88741.0,80000.0,-9.850012959060638,Technology,Wage year
-2020,2108,1601,507,0.23758861662641567,95000.0,99999.0,84000.0,-15.999159991599921,Technology,Wage year
-2021,2046,1532,514,0.25270258694037045,100000.0,100000.0,90000.0,-9.999999999999998,Technology,Wage year
-2022,2101,1576,525,0.2533415145064234,100000.0,105000.0,89481.0,-14.780000000000005,Technology,Wage year
-2023,2073,1580,493,0.24121686591068395,105002.0,113000.0,90000.0,-20.353982300884955,Technology,Wage year
-2024,2032,1495,537,0.2589602740118686,110000.0,112000.0,100000.0,-10.71428571428571,Technology,Wage year
-2025,1914,1464,450,0.23414518229626147,115000.0,115000.0,112000.0,-2.608695652173909,Technology,Wage year
-25–34,92625,47687,44938,0.47796101024148785,46000.0,50000.0,43000.0,-14.000000000000002,Non-technology,Age band
-35–44,102270,51415,50855,0.48254670238395936,56000.0,62000.0,50000.0,-19.354838709677423,Non-technology,Age band
-45–54,87483,43457,44026,0.49739671331558655,60000.0,65770.0,50000.0,-23.977497339212405,Non-technology,Age band
-55–64,66999,33322,33677,0.5002617901879346,55000.0,64750.0,48000.0,-25.86872586872587,Non-technology,Age band
-Accountants and Auditors,4077,1470,2607,0.6199897400469506,75000.0,85000.0,70000.0,-17.647058823529417,Non-technology,Occupation
-Actors,66,36,30,0.4043536527135356,25000.0,30000.0,25000.0,-16.666666666666664,Non-technology,Occupation
-Actuaries,74,39,35,0.42872336080250073,125000.0,130000.0,120000.0,-7.692307692307687,Non-technology,Occupation
-Administrative Services Managers,542,325,217,0.4113624320308191,75000.0,80000.0,63000.0,-21.250000000000004,Non-technology,Occupation
-Advertising Sales Agents,271,129,142,0.540614757378583,79000.0,79000.0,75000.0,-5.063291139240511,Non-technology,Occupation
-Advertising and Promotions Managers,118,56,62,0.5383313591844776,98000.0,120000.0,85000.0,-29.166666666666664,Non-technology,Occupation
-Aerospace Engineers,390,334,56,0.13862153920025122,115000.0,115722.0,100000.0,-13.58600784639049,Non-technology,Occupation
-"Agents and Business Managers of Artists, Performers, and Athletes",88,39,49,0.47189536555374906,68000.0,80000.0,61000.0,-23.750000000000004,Non-technology,Occupation
-Agricultural and Food Science Technicians,120,68,52,0.4543596097029032,53000.0,53670.0,50752.0,-5.436929383268119,Non-technology,Occupation
-Agricultural and Food Scientists,77,44,33,0.44814530666007074,87000.0,100000.0,79000.0,-20.999999999999996,Non-technology,Occupation
-Aircraft Pilots and Flight Engineers,539,488,51,0.07195056002985532,150000.0,150000.0,112000.0,-25.33333333333333,Non-technology,Occupation
-Appraisers and Assessors of Real Estate,140,81,59,0.36940011793760175,60000.0,70000.0,50000.0,-28.57142857142857,Non-technology,Occupation
-"Architects, Except Naval",473,315,158,0.33020537386618476,93000.0,95000.0,85000.0,-10.526315789473683,Non-technology,Occupation
-Architectural and Engineering Managers,560,487,73,0.14215367694586564,150000.0,150000.0,160000.0,6.666666666666665,Non-technology,Occupation
-"Archivists, Curators, and Museum Technicians",214,78,136,0.677839255591124,54000.0,60000.0,53968.0,-10.053333333333336,Non-technology,Occupation
-Artists and Related Workers,285,149,136,0.49281127620331633,60000.0,64000.0,55000.0,-14.0625,Non-technology,Occupation
-"Athletes, Coaches, Umpires, and Related Workers",518,323,195,0.3743316875625621,42000.0,47000.0,35000.0,-25.531914893617024,Non-technology,Occupation
-Automotive Service Technicians and Mechanics,1830,1786,44,0.023144643039620202,49998.0,49100.0,50000.0,1.8329938900203624,Non-technology,Occupation
-"Baggage Porters, Bellhops, and Concierges",174,118,56,0.27179995109995103,36000.0,39600.0,27000.0,-31.818181818181824,Non-technology,Occupation
-"Bailiffs, Correctional Officers, and Jailers",906,664,242,0.2751256651954918,60000.0,65000.0,50000.0,-23.076923076923073,Non-technology,Occupation
-Bakers,483,175,308,0.6330818804853459,28000.0,30000.0,26500.0,-11.66666666666667,Non-technology,Occupation
-Barbers,139,101,38,0.25258469862154165,34500.0,30000.0,41000.0,36.66666666666667,Non-technology,Occupation
-Bartenders,939,445,494,0.5128479835049582,30000.0,35000.0,28000.0,-19.999999999999996,Non-technology,Occupation
-Bill and Account Collectors,260,75,185,0.6952004231951773,45000.0,44000.0,46000.0,4.545454545454541,Non-technology,Occupation
-Billing and Posting Clerks,1244,128,1116,0.8849497666349198,40000.0,45000.0,40000.0,-11.111111111111116,Non-technology,Occupation
-Biological Scientists,357,177,180,0.5539729398738491,74000.0,75000.0,72000.0,-4.0000000000000036,Non-technology,Occupation
-Biological Technicians,76,38,38,0.5573118274671425,55000.0,57426.0,51000.0,-11.190053285968027,Non-technology,Occupation
-"Bookkeeping, Accounting, and Auditing Clerks",2749,343,2406,0.8636986911482787,45000.0,52000.0,45000.0,-13.461538461538458,Non-technology,Occupation
-Budget Analysts,166,64,102,0.5983357403400047,93000.0,90000.0,95000.0,5.555555555555558,Non-technology,Occupation
-Bus Drivers,1185,524,661,0.5265577937728941,33501.0,40000.0,29000.0,-27.500000000000004,Non-technology,Occupation
-"Business Operations Specialists, All Other",1333,501,832,0.6272954969209901,70000.0,80000.0,62000.0,-22.499999999999996,Non-technology,Occupation
-"Butchers and Other Meat, Poultry, and Fish Processing Workers",662,493,169,0.21588213445335966,37500.0,40000.0,31000.0,-22.499999999999996,Non-technology,Occupation
-Carpenters,2404,2329,75,0.03486186001749575,41000.0,41000.0,46000.0,12.195121951219523,Non-technology,Occupation
-Cashiers,3741,799,2942,0.7598309516016226,23956.0,25000.0,22440.0,-10.240000000000006,Non-technology,Occupation
-Chefs and Head Cooks,1144,865,279,0.23061378217196168,40000.0,41000.0,40000.0,-2.4390243902439046,Non-technology,Occupation
-Chemical Engineers,193,155,38,0.18827603897512227,115000.0,120000.0,91000.0,-24.16666666666667,Non-technology,Occupation
-Chemical Technicians,125,84,41,0.3187039026829939,60000.0,68000.0,60000.0,-11.764705882352944,Non-technology,Occupation
-Chemists and Materials Scientists,243,147,96,0.40739696645649365,90000.0,101000.0,82000.0,-18.811881188118807,Non-technology,Occupation
-Chief executives and legislators,3578,2326,1252,0.3372821249951513,165000.0,180000.0,140000.0,-22.22222222222222,Non-technology,Occupation
-Childcare Workers,1465,69,1396,0.9494203055602819,23330.0,30000.0,23040.0,-23.2,Non-technology,Occupation
-Civil Engineers,1206,1019,187,0.17026989627647804,100000.0,100000.0,84000.0,-16.000000000000004,Non-technology,Occupation
-"Claims Adjusters, Appraisers, Examiners, and Investigators",859,330,529,0.6021820419120295,62000.0,72000.0,55000.0,-23.611111111111114,Non-technology,Occupation
-Cleaners of Vehicles and Equipment,612,469,143,0.20627001397943331,30000.0,30000.0,28000.0,-6.666666666666665,Non-technology,Occupation
-Clergy,1019,812,207,0.21113539438406603,53000.0,55000.0,45000.0,-18.181818181818176,Non-technology,Occupation
-Clinical Laboratory Technologists and Technicians,883,228,655,0.7414239633546682,55000.0,60000.0,55000.0,-8.333333333333337,Non-technology,Occupation
-"Combined Food Preparation and Serving Workers, Including Fast Food",696,209,487,0.6791671290447002,23000.0,25000.0,22000.0,-12.0,Non-technology,Occupation
-"Compensation, benefits, and job analysis specialists",185,51,134,0.7256254720206556,55000.0,65000.0,55000.0,-15.384615384615385,Non-technology,Occupation
-Compliance Officers,910,410,500,0.5264808715110265,75000.0,72500.0,75000.0,3.4482758620689724,Non-technology,Occupation
-Computer Hardware Engineers,213,180,33,0.1725370104360024,120000.0,131000.0,105000.0,-19.84732824427481,Non-technology,Occupation
-Computer and Information Systems Managers,2054,1500,554,0.2678189042523169,120000.0,125000.0,107000.0,-14.400000000000002,Non-technology,Occupation
-"Computer, Automated Teller, and Office Machine Repairers",380,326,54,0.1311561703769193,54000.0,54000.0,50000.0,-7.4074074074074066,Non-technology,Occupation
-Construction Laborers,4546,4335,211,0.04208137613845027,40000.0,40000.0,37000.0,-7.499999999999996,Non-technology,Occupation
-Construction Managers,1988,1796,192,0.09532838172232494,82000.0,84500.0,70000.0,-17.159763313609467,Non-technology,Occupation
-"Construction equipment operators except paving, surfacing, and tamping equipment operators",1106,1074,32,0.028764313555438015,54000.0,54000.0,40000.0,-25.92592592592593,Non-technology,Occupation
-Cooks,4263,2172,2091,0.4536561521890741,25000.0,28000.0,22100.0,-21.071428571428573,Non-technology,Occupation
-Correspondence clerks and order clerks,198,84,114,0.5909998310036264,40000.0,50000.0,38000.0,-24.0,Non-technology,Occupation
-Cost Estimators,334,261,73,0.2262512161822319,75000.0,76000.0,65000.0,-14.473684210526317,Non-technology,Occupation
-Counselors,2459,593,1866,0.7528133091958432,55000.0,53000.0,55000.0,3.7735849056603765,Non-technology,Occupation
-Counter and Rental Clerks,133,73,60,0.4322946346817525,35500.0,40000.0,32000.0,-19.999999999999996,Non-technology,Occupation
-Couriers and Messengers,1435,1064,371,0.23524143963477648,35000.0,40000.0,25000.0,-37.5,Non-technology,Occupation
-"Court, Municipal, and License Clerks",232,43,189,0.8128937045318293,49500.0,55000.0,47000.0,-14.54545454545455,Non-technology,Occupation
-Credit Analysts,93,44,49,0.5146494751244308,65000.0,70000.0,60000.0,-14.28571428571429,Non-technology,Occupation
-"Credit Authorizers, Checkers, and Clerks",94,30,64,0.6942428307695916,54500.0,70000.0,49000.0,-30.000000000000004,Non-technology,Occupation
-Credit Counselors and Loan Officers,1058,451,607,0.5534152389150947,70000.0,84000.0,60000.0,-28.57142857142857,Non-technology,Occupation
-Crossing Guards,104,52,52,0.4997663967984207,22000.0,31500.0,14000.0,-55.55555555555556,Non-technology,Occupation
-Customer Service Representatives,5727,1809,3918,0.6621697926026977,40000.0,46000.0,39500.0,-14.130434782608692,Non-technology,Occupation
-Data Entry Keyers,525,115,410,0.7740885212208716,40000.0,50000.0,40000.0,-19.999999999999996,Non-technology,Occupation
-Dental Assistants,735,40,695,0.9371430549383126,39000.0,40960.0,38000.0,-7.2265625,Non-technology,Occupation
-Dentists,263,141,122,0.4862864040624389,155000.0,170000.0,150000.0,-11.764705882352944,Non-technology,Occupation
-Designers,1842,884,958,0.5289167760786935,60000.0,70000.0,55000.0,-21.42857142857143,Non-technology,Occupation
-Detectives and Criminal Investigators,463,323,140,0.2979727128240019,95000.0,100000.0,80000.0,-19.999999999999996,Non-technology,Occupation
-Diagnostic Related Technologists and Technicians,1374,408,966,0.7031648052958603,70000.0,80000.0,65000.0,-18.75,Non-technology,Occupation
-"Directors, Religious Activities and Education",162,54,108,0.622897137887872,39000.0,60000.0,32800.0,-45.333333333333336,Non-technology,Occupation
-Dishwashers,418,301,117,0.23433618268224976,20000.0,20500.0,19200.0,-6.341463414634141,Non-technology,Occupation
-Dispatchers,700,285,415,0.5688462947234776,48600.0,52000.0,44369.0,-14.675000000000004,Non-technology,Occupation
-"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",153,63,90,0.5496757917263486,33063.0,50000.0,25000.0,-50.0,Non-technology,Occupation
-Drafters,342,265,77,0.20263746426632243,64000.0,67000.0,59000.0,-11.940298507462687,Non-technology,Occupation
-Driver/Sales Workers and Truck Drivers,8215,7598,617,0.07031510097660082,50000.0,51500.0,35000.0,-32.03883495145631,Non-technology,Occupation
-Economists,157,101,56,0.37632005368313104,113000.0,125000.0,113000.0,-9.599999999999998,Non-technology,Occupation
-Editors,217,84,133,0.5862481093091049,70000.0,78000.0,60000.0,-23.076923076923073,Non-technology,Occupation
-Education Administrators,2932,942,1990,0.6882089866598103,78000.0,92000.0,71000.0,-22.826086956521742,Non-technology,Occupation
-Electrical and Electronics Engineers,749,677,72,0.09954888290705817,110000.0,110000.0,100000.0,-9.090909090909093,Non-technology,Occupation
-"Electrical, Electronics, and Electromechanical Assemblers",286,142,144,0.48265701030628155,37500.0,39000.0,34000.0,-12.82051282051282,Non-technology,Occupation
-Electricians,2244,2179,65,0.02921443548324464,64000.0,65000.0,48000.0,-26.15384615384615,Non-technology,Occupation
-Elementary and Middle School Teachers,10345,2104,8241,0.7903703046870659,58000.0,61000.0,56000.0,-8.196721311475407,Non-technology,Occupation
-"Eligibility Interviewers, Government Programs",219,48,171,0.7315754192857733,48000.0,55000.0,45000.0,-18.181818181818176,Non-technology,Occupation
-Emergency Medical Technicians and Paramedics,613,424,189,0.31077865171442204,58240.0,62000.0,50000.0,-19.354838709677423,Non-technology,Occupation
-"Engineering Technicians, Except Drafters",1125,936,189,0.15388235428873825,65000.0,68000.0,55079.0,-19.001470588235293,Non-technology,Occupation
-Environmental Engineers,91,59,32,0.4102808669112552,100000.0,95000.0,102000.0,7.36842105263158,Non-technology,Occupation
-Environmental Scientists and Geoscientists,222,136,86,0.44817476477406626,82000.0,87000.0,78000.0,-10.344827586206895,Non-technology,Occupation
-"Farmers, Ranchers, and Other Agricultural Managers",434,332,102,0.2662653979238353,48000.0,50000.0,45000.0,-9.999999999999998,Non-technology,Occupation
-File Clerks,387,76,311,0.786512259884298,40000.0,41000.0,40000.0,-2.4390243902439046,Non-technology,Occupation
-Financial Analysts,851,462,389,0.4293300116585548,95000.0,100214.0,85000.0,-15.18151156525036,Non-technology,Occupation
-Financial Managers,3868,1664,2204,0.5536698637356899,93000.0,120000.0,77000.0,-35.83333333333333,Non-technology,Occupation
-"Financial Specialists, All Other",240,88,152,0.6690143885310836,75000.0,115000.0,63000.0,-45.21739130434783,Non-technology,Occupation
-"Financial clerks, all other",334,132,202,0.577287215796751,65000.0,85000.0,50000.0,-41.17647058823529,Non-technology,Occupation
-Firefighters,888,846,42,0.0446521742888406,81000.0,85000.0,61000.0,-28.235294117647058,Non-technology,Occupation
-First-Line Supervisors of Construction Trades and Extraction Workers,1860,1800,60,0.03741263893764653,73000.0,74000.0,60000.0,-18.918918918918916,Non-technology,Occupation
-First-Line Supervisors of Correctional Officers,160,111,49,0.3733591356848748,69000.0,70000.0,61000.0,-12.857142857142856,Non-technology,Occupation
-First-Line Supervisors of Food Preparation and Serving Workers,1153,470,683,0.565361329915644,35000.0,40000.0,32000.0,-19.999999999999996,Non-technology,Occupation
-First-Line Supervisors of Housekeeping and Janitorial Workers,575,320,255,0.438019596865228,45000.0,50000.0,35000.0,-30.000000000000004,Non-technology,Occupation
-"First-Line Supervisors of Mechanics, Installers, and Repairers",753,712,41,0.06144974471933068,73000.0,75000.0,56000.0,-25.33333333333333,Non-technology,Occupation
-First-Line Supervisors of Non-Retail Sales Workers,2358,1460,898,0.39170230865545796,72500.0,75900.0,65000.0,-14.361001317523058,Non-technology,Occupation
-First-Line Supervisors of Office and Administrative Support Workers,3558,1053,2505,0.6935319850317924,55000.0,65000.0,52700.0,-18.92307692307692,Non-technology,Occupation
-First-Line Supervisors of Personal Service Workers,254,91,163,0.6351110565722173,48926.0,50000.0,46000.0,-7.9999999999999964,Non-technology,Occupation
-First-Line Supervisors of Police and Detectives,307,265,42,0.1292526266042285,100000.0,102000.0,80000.0,-21.568627450980394,Non-technology,Occupation
-First-Line Supervisors of Production and Operating Workers,2216,1760,456,0.2080353166420363,64172.0,70000.0,45000.0,-35.71428571428571,Non-technology,Occupation
-"First-Line Supervisors of Protective Service Workers, All Other",224,160,64,0.2838728609113375,63000.0,68000.0,45000.0,-33.82352941176471,Non-technology,Occupation
-First-Line Supervisors of Retail Sales Workers,6678,3474,3204,0.46803998702826727,50000.0,56000.0,44000.0,-21.42857142857143,Non-technology,Occupation
-Flight Attendants,256,65,191,0.7461660243433901,56000.0,65000.0,50000.0,-23.076923076923073,Non-technology,Occupation
-Food Batchmakers,217,105,112,0.5279728254524707,35000.0,40000.0,26000.0,-35.0,Non-technology,Occupation
-Food Preparation Workers,1621,584,1037,0.5710821082900844,25000.0,27696.0,23800.0,-14.06701328711727,Non-technology,Occupation
-"Food Servers, Nonrestaurant",386,100,286,0.7236830994003703,26000.0,33000.0,25000.0,-24.242424242424242,Non-technology,Occupation
-Food Service Managers,2134,1051,1083,0.4851609268879201,42500.0,50000.0,38000.0,-24.0,Non-technology,Occupation
-"Food processing workers, all other",380,232,148,0.3791644584818273,40000.0,40000.0,32500.0,-18.75,Non-technology,Occupation
-Fundraisers,265,60,205,0.7767783505190999,70000.0,67000.0,70800.0,5.671641791044779,Non-technology,Occupation
-Gaming Services Workers,228,107,121,0.482700425408657,40000.0,40000.0,40000.0,0.0,Non-technology,Occupation
-General and Operations Managers,3382,2173,1209,0.3533655776122045,80000.0,90000.0,70000.0,-22.22222222222222,Non-technology,Occupation
-"Graders and Sorters, Agricultural Products",138,39,99,0.6766868383801564,26000.0,30000.0,25000.0,-16.666666666666664,Non-technology,Occupation
-Grounds Maintenance Workers,2150,1975,175,0.07959267348839416,30000.0,30240.0,20802.0,-31.210317460317462,Non-technology,Occupation
-"Hairdressers, Hairstylists, and Cosmetologists",886,76,810,0.8893539156347583,30000.0,31000.0,30000.0,-3.2258064516129004,Non-technology,Occupation
-Health Practitioner Support Technologists and Technicians,1793,349,1444,0.78964514566973,40000.0,43680.0,38000.0,-13.003663003663002,Non-technology,Occupation
-"Healthcare support workers, all other, including medical equipment preparers",488,156,332,0.6763618622533393,45000.0,53000.0,40000.0,-24.52830188679245,Non-technology,Occupation
-Helpers--Production Workers,91,54,37,0.38728198340985903,30000.0,30000.0,30000.0,0.0,Non-technology,Occupation
-"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop",192,30,162,0.8274192446517101,22000.0,30000.0,21000.0,-30.000000000000004,Non-technology,Occupation
-"Hotel, Motel, and Resort Desk Clerks",182,50,132,0.7018810176724478,27000.0,31000.0,25000.0,-19.354838709677423,Non-technology,Occupation
-Human Resources Managers,891,228,663,0.7501295342011937,95000.0,102740.0,91992.0,-10.46135876970995,Non-technology,Occupation
-Human Resources Workers,2478,584,1894,0.7723055084664777,67000.0,75000.0,65000.0,-13.33333333333333,Non-technology,Occupation
-"Human resources assistants, except payroll and timekeeping",199,40,159,0.8150977208838162,52000.0,52000.0,51500.0,-0.9615384615384581,Non-technology,Occupation
-"Industrial Engineers, including Health and Safety",658,520,138,0.20736583877697753,95000.0,95000.0,92000.0,-3.157894736842104,Non-technology,Occupation
-Industrial Production Managers,837,647,190,0.2283380050940191,90000.0,89000.0,92000.0,3.370786516853941,Non-technology,Occupation
-Industrial Truck and Tractor Operators,1490,1319,171,0.10966876141750392,40000.0,40000.0,42000.0,5.000000000000004,Non-technology,Occupation
-Industrial and Refractory Machinery Mechanics,1080,1037,43,0.041377812763148475,60000.0,60000.0,50000.0,-16.666666666666664,Non-technology,Occupation
-"Information and Record Clerks, All Other",271,68,203,0.6950770107695133,48000.0,60000.0,41000.0,-31.666666666666664,Non-technology,Occupation
-"Inspectors, Testers, Sorters, Samplers, and Weighers",2076,1240,836,0.3962914212154257,50000.0,55000.0,41280.0,-24.94545454545455,Non-technology,Occupation
-Insurance Claims and Policy Processing Clerks,699,120,579,0.8284802277064558,45000.0,47000.0,45000.0,-4.255319148936165,Non-technology,Occupation
-Insurance Sales Agents,1321,534,787,0.5926627111299391,58001.0,80000.0,50000.0,-37.5,Non-technology,Occupation
-Insurance Underwriters,290,111,179,0.6144805663047579,80000.0,90000.0,75000.0,-16.666666666666664,Non-technology,Occupation
-"Interviewers, Except Eligibility and Loan",450,91,359,0.7611200202699226,38000.0,35000.0,39000.0,11.428571428571432,Non-technology,Occupation
-Janitors and Building Cleaners,5167,3138,2029,0.37010415317829454,30000.0,35000.0,24000.0,-31.428571428571427,Non-technology,Occupation
-Jewelers and Precious Stone and Metal Workers,76,35,41,0.5242837707481864,40000.0,42000.0,32000.0,-23.809523809523814,Non-technology,Occupation
-"Laborers and Freight, Stock, and Material Movers, Hand",4576,3455,1121,0.22952709199265978,35000.0,36000.0,30000.0,-16.666666666666664,Non-technology,Occupation
-Laundry and Dry-Cleaning Workers,301,60,241,0.7657520959285122,24500.0,32000.0,23000.0,-28.125,Non-technology,Occupation
-"Lawyers, and judges, magistrates, and other judicial workers",2815,1480,1335,0.475826477533591,150000.0,163000.0,130000.0,-20.24539877300614,Non-technology,Occupation
-Librarians,486,82,404,0.8222629157730479,51000.0,54000.0,50000.0,-7.4074074074074066,Non-technology,Occupation
-Licensed Practical and Licensed Vocational Nurses,1523,151,1372,0.8911388728960443,49968.0,54000.0,48000.0,-11.111111111111116,Non-technology,Occupation
-"Lifeguards and Other Recreational, and All Other Protective Service Workers",159,75,84,0.5302337697673843,32000.0,48000.0,22000.0,-54.16666666666667,Non-technology,Occupation
-Loan Interviewers and Clerks,311,73,238,0.7091899592263824,53000.0,55000.0,50000.0,-9.090909090909093,Non-technology,Occupation
-Lodging Managers,260,128,132,0.5312537127219812,51500.0,60000.0,50000.0,-16.666666666666664,Non-technology,Occupation
-Logisticians,437,266,171,0.38776499658123026,65000.0,65000.0,62000.0,-4.61538461538461,Non-technology,Occupation
-"Machine tool cutting setters, operators, and tenders, metal and plastic",254,211,43,0.16179946874878348,43680.0,45000.0,40000.0,-11.111111111111116,Non-technology,Occupation
-Machinists,764,722,42,0.057465777648276095,55000.0,56000.0,45000.0,-19.64285714285714,Non-technology,Occupation
-Maids and housekeeping cleaners,3406,351,3055,0.8934300460903015,22500.0,30000.0,22000.0,-26.66666666666667,Non-technology,Occupation
-"Mail Clerks and Mail Machine Operators, Except Postal Service",126,55,71,0.5102224696977506,34000.0,34000.0,37000.0,8.823529411764696,Non-technology,Occupation
-"Maintenance and Repair Workers, General",1787,1703,84,0.04539109285200146,50000.0,52000.0,44089.0,-15.213461538461537,Non-technology,Occupation
-Management Analysts,2154,1150,1004,0.45822048285318184,98000.0,103000.0,87000.0,-15.533980582524276,Non-technology,Occupation
-Market Research Analysts and Marketing Specialists,973,375,598,0.6400088820095057,80000.0,92000.0,76000.0,-17.391304347826086,Non-technology,Occupation
-Marketing and Sales Managers,2879,1517,1362,0.47171229619711397,97000.0,120000.0,82500.0,-31.25,Non-technology,Occupation
-Massage Therapists,265,55,210,0.7712502891123951,36000.0,40000.0,35000.0,-12.5,Non-technology,Occupation
-Mechanical Engineers,996,921,75,0.07362691097308628,103000.0,104000.0,93000.0,-10.576923076923073,Non-technology,Occupation
-Medical Assistants,1553,146,1407,0.9054277124189463,38000.0,50000.0,37000.0,-26.0,Non-technology,Occupation
-Medical Records and Health Information Technicians,583,39,544,0.9216072206298774,46000.0,45000.0,46000.0,2.2222222222222143,Non-technology,Occupation
-Medical and Health Services Managers,2222,556,1666,0.7529428132421838,80000.0,106000.0,74000.0,-30.188679245283023,Non-technology,Occupation
-"Medical scientists, and life scientists, all other",394,182,212,0.5372042379828353,90000.0,90000.0,90000.0,0.0,Non-technology,Occupation
-"Medical, Dental, and Ophthalmic Laboratory Technicians",154,75,79,0.46206305804302467,41000.0,47500.0,32000.0,-32.631578947368425,Non-technology,Occupation
-"Meeting, Convention, and Event Planners",364,102,262,0.7107573879962601,55000.0,56000.0,54000.0,-3.57142857142857,Non-technology,Occupation
-"Military, Rank Not Specified",2111,1876,235,0.11114855040518147,60000.0,60000.0,60000.0,0.0,Non-technology,Occupation
-Miscellaneous Assemblers and Fabricators,2385,1473,912,0.36988078724841833,40000.0,44238.0,35000.0,-20.88249920882499,Non-technology,Occupation
-Miscellaneous Entertainment Attendants and Related Workers,240,111,129,0.49198914441621255,30000.0,35000.0,28000.0,-19.999999999999996,Non-technology,Occupation
-Miscellaneous Health Technologists and Technicians,331,130,201,0.6168430075578294,45000.0,51000.0,40000.0,-21.568627450980394,Non-technology,Occupation
-Miscellaneous Legal Support Workers,462,127,335,0.700530754188445,60000.0,90489.0,55000.0,-39.219131607156676,Non-technology,Occupation
-Miscellaneous Media and Communication Workers,238,68,170,0.7188399738266644,45000.0,49000.0,42000.0,-14.28571428571429,Non-technology,Occupation
-Miscellaneous Personal Appearance Workers,725,78,647,0.8936138771813471,26000.0,28000.0,25000.0,-10.71428571428571,Non-technology,Occupation
-"Miscellaneous agricultural workers, including animal breeders",2098,1567,531,0.25492030441746655,30000.0,31200.0,21080.0,-32.43589743589743,Non-technology,Occupation
-"Miscellaneous community and social service specialists, including health educators and community health workers",286,76,210,0.7350986321160673,50000.0,54000.0,48200.0,-10.74074074074074,Non-technology,Occupation
-"Miscellaneous engineers, including nuclear engineers",1669,1424,245,0.15570071723990295,110000.0,110000.0,102000.0,-7.272727272727275,Non-technology,Occupation
-"Miscellaneous food preparation and serving related workers, including dining room and cafeteria attendants and bartender helpers",451,175,276,0.5632033243971057,20000.0,23000.0,18000.0,-21.739130434782606,Non-technology,Occupation
-"Miscellaneous life, physical, and social science technicians, including social science research assistants",778,378,400,0.5305422552880263,59000.0,60000.0,57000.0,-5.000000000000004,Non-technology,Occupation
-"Miscellaneous managers, including funeral service managers and postmasters and mail superintendents",14107,7992,6115,0.43875085179674994,90000.0,100000.0,80000.0,-19.999999999999996,Non-technology,Occupation
-"Miscellaneous mathematical science occupations, including mathematicians and statisticians",968,541,427,0.4230356957594968,90000.0,100000.0,78000.0,-21.999999999999996,Non-technology,Occupation
-"Miscellaneous metal workers and plastic workers, including multiple machine tool setters",897,698,199,0.20293804041039307,44000.0,45000.0,35000.0,-22.22222222222222,Non-technology,Occupation
-"Miscellaneous office and administrative support workers, including desktop publishers",1541,367,1174,0.7628797284419174,50000.0,52000.0,48000.0,-7.692307692307687,Non-technology,Occupation
-"Miscellaneous production workers, including semiconductor processors",2978,2104,874,0.2844404435188097,42000.0,45639.0,35000.0,-23.31120313766735,Non-technology,Occupation
-"Miscellaneous social scientists, including survey researchers and sociologists",186,77,109,0.5947785149287483,80000.0,75000.0,85000.0,13.33333333333333,Non-technology,Occupation
-"Miscellaneous transportation workers, including bridge and lock tenders and traffic technicians",221,184,37,0.17489292803859263,75000.0,75000.0,47840.0,-36.21333333333333,Non-technology,Occupation
-"Morticians, undertakers, and funeral directors",80,48,32,0.44283625339060645,60000.0,65000.0,46000.0,-29.230769230769226,Non-technology,Occupation
-"Motor Vehicle Operators, All Other",315,233,82,0.24761318678808422,35000.0,39520.0,25000.0,-36.74089068825911,Non-technology,Occupation
-"Musicians, Singers, and Related Workers",154,100,54,0.3520181076332678,40000.0,50000.0,38000.0,-24.0,Non-technology,Occupation
-Natural Sciences Managers,94,46,48,0.5773308281430473,96000.0,116000.0,82000.0,-29.31034482758621,Non-technology,Occupation
-"News Analysts, Reporters and Correspondents",202,110,92,0.4238023832786618,70000.0,65000.0,70000.0,7.692307692307687,Non-technology,Occupation
-Nonfarm Animal Caretakers,355,83,272,0.772137062729468,32000.0,40000.0,30000.0,-25.0,Non-technology,Occupation
-Nurse practitioners and nurse midwives,801,87,714,0.8935984469992362,110000.0,120000.0,110000.0,-8.333333333333337,Non-technology,Occupation
-"Nursing, Psychiatric, and Home Health Aides",4645,512,4133,0.8835035527088405,31000.0,35000.0,30000.0,-14.28571428571429,Non-technology,Occupation
-Occupational Therapists,393,53,340,0.870472996522819,75000.0,80000.0,72000.0,-9.999999999999998,Non-technology,Occupation
-"Office Clerks, General",2939,439,2500,0.8297381896984346,40000.0,50000.0,38000.0,-24.0,Non-technology,Occupation
-Operations Research Analysts,469,211,258,0.5635356542135028,93000.0,100000.0,89000.0,-10.999999999999998,Non-technology,Occupation
-Optometrists,93,30,63,0.6936434165277964,135000.0,170000.0,120000.0,-29.411764705882348,Non-technology,Occupation
-"Other Education, Training, and Library Workers",431,83,348,0.8126839890493365,60600.0,65000.0,60000.0,-7.692307692307687,Non-technology,Occupation
-Other Healthcare Practitioners and Technical Occupations,430,196,234,0.5570872527740947,70000.0,70000.0,70000.0,0.0,Non-technology,Occupation
-Other Teachers and Instructors,1992,674,1318,0.6475581380596551,46500.0,60000.0,40000.0,-33.333333333333336,Non-technology,Occupation
-"Other therapists, including exercise physiologists",557,113,444,0.7901330888048864,55000.0,59800.0,53400.0,-10.70234113712375,Non-technology,Occupation
-Packaging and Filling Machine Operators and Tenders,681,292,389,0.5395299683020602,32500.0,35000.0,30000.0,-14.28571428571429,Non-technology,Occupation
-"Packers and Packagers, Hand",1357,500,857,0.5883859943358871,30000.0,31200.0,28000.0,-10.256410256410254,Non-technology,Occupation
-Painters and paperhangers,957,878,79,0.0798336425663559,35000.0,35000.0,29000.0,-17.14285714285714,Non-technology,Occupation
-Painting Workers,417,364,53,0.10480557940352965,50000.0,50000.0,39000.0,-21.999999999999996,Non-technology,Occupation
-Paralegals and Legal Assistants,1051,157,894,0.8608532871063093,55000.0,55000.0,55000.0,0.0,Non-technology,Occupation
-Parts Salespersons,296,248,48,0.14866402321215264,42000.0,42240.0,35000.0,-17.140151515151516,Non-technology,Occupation
-Payroll and Timekeeping Clerks,343,45,298,0.8435718763954274,50000.0,46500.0,50000.0,7.526881720430101,Non-technology,Occupation
-Personal Care Aides,3515,599,2916,0.8142895297072039,26000.0,30000.0,25002.0,-16.659999999999997,Non-technology,Occupation
-"Personal Care and Service Workers, All Other",172,58,114,0.6374676941896473,30000.0,36002.0,25000.0,-30.559413365924115,Non-technology,Occupation
-Personal Financial Advisors,1129,655,474,0.40385985517461387,100000.0,120000.0,77000.0,-35.83333333333333,Non-technology,Occupation
-Pharmacists,944,341,603,0.6575402008241049,123000.0,130000.0,120000.0,-7.692307692307687,Non-technology,Occupation
-Phlebotomists,295,41,254,0.8312042180102834,39000.0,39000.0,38000.0,-2.564102564102566,Non-technology,Occupation
-Photographers,195,123,72,0.3524637672762986,44000.0,52000.0,40000.0,-23.076923076923073,Non-technology,Occupation
-"Physical Scientists, All Other",1094,632,462,0.4230337038517016,90000.0,91000.0,84000.0,-7.692307692307687,Non-technology,Occupation
-Physical Therapist Assistants and Aides,210,70,140,0.6344756091295493,52000.0,60000.0,43000.0,-28.333333333333332,Non-technology,Occupation
-Physical Therapists,862,279,583,0.6814284424407376,77000.0,82000.0,75000.0,-8.536585365853655,Non-technology,Occupation
-Physician Assistants,462,136,326,0.7285031346637448,105000.0,129000.0,103000.0,-20.155038759689926,Non-technology,Occupation
-Physicians and Surgeons,2593,1427,1166,0.4519285656610548,200000.0,240000.0,180000.0,-25.0,Non-technology,Occupation
-Police officers,1954,1682,272,0.1512003295777957,80000.0,80000.0,70000.0,-12.5,Non-technology,Occupation
-Postal Service Clerks,253,100,153,0.6182200369166257,57000.0,59000.0,55000.0,-6.779661016949157,Non-technology,Occupation
-Postal Service Mail Carriers,919,569,350,0.3878155245745102,60000.0,60000.0,52513.0,-12.478333333333335,Non-technology,Occupation
-"Postal Service Mail Sorters, Processors, and Processing Machine Operators",155,64,91,0.5989004197993434,50000.0,58000.0,48000.0,-17.24137931034483,Non-technology,Occupation
-Postsecondary Teachers,3037,1448,1589,0.5185330359222857,80000.0,86600.0,70000.0,-19.16859122401847,Non-technology,Occupation
-Preschool and Kindergarten Teachers,1726,33,1693,0.9817984091900193,32520.0,50000.0,32000.0,-36.0,Non-technology,Occupation
-Printing Press Operators,305,225,80,0.2303315615026465,41000.0,45000.0,30000.0,-33.333333333333336,Non-technology,Occupation
-Private Detectives and Investigators,319,171,148,0.4496072600318857,65000.0,68500.0,62000.0,-9.48905109489051,Non-technology,Occupation
-Probation officers and correctional treatment specialists,229,112,117,0.5348696668976054,65000.0,71000.0,60000.0,-15.492957746478876,Non-technology,Occupation
-Procurement Clerks,106,50,56,0.4227504036560922,65000.0,70000.0,57000.0,-18.571428571428573,Non-technology,Occupation
-Producers and Directors,375,196,179,0.472317959414757,80000.0,75000.0,90000.0,19.999999999999996,Non-technology,Occupation
-"Production, Planning, and Expediting Clerks",546,305,241,0.4477466649657288,65000.0,70000.0,59771.0,-14.612857142857138,Non-technology,Occupation
-"Property, Real Estate, and Community Association Managers",1343,550,793,0.5828318783465278,60000.0,70000.0,57000.0,-18.571428571428573,Non-technology,Occupation
-Psychologists,397,68,329,0.8423568106437049,79000.0,93500.0,75000.0,-19.786096256684495,Non-technology,Occupation
-Public Relations Specialists,387,146,241,0.6672641550264709,94997.0,100002.0,89000.0,-11.001779964400715,Non-technology,Occupation
-Public Relations and Fundraising Managers,398,137,261,0.688357997237298,85000.0,100000.0,82000.0,-18.000000000000004,Non-technology,Occupation
-"Purchasing Agents, Except Wholesale, Retail, and Farm Products",699,327,372,0.5446015733729498,65720.0,73000.0,60000.0,-17.808219178082197,Non-technology,Occupation
-Purchasing Managers,631,339,292,0.4702929122205283,90000.0,100000.0,84000.0,-16.000000000000004,Non-technology,Occupation
-Radio and Telecommunications Equipment Installers and Repairers,327,289,38,0.1280098903326177,65000.0,67300.0,50000.0,-25.705794947994054,Non-technology,Occupation
-Real Estate Brokers and Sales Agents,1451,595,856,0.5790910966640656,65000.0,80000.0,60000.0,-25.0,Non-technology,Occupation
-Receptionists and Information Clerks,2758,277,2481,0.8892575789316614,34084.0,37500.0,33000.0,-12.0,Non-technology,Occupation
-Recreation and Fitness Workers,647,217,430,0.626517992633355,31200.0,40000.0,30000.0,-25.0,Non-technology,Occupation
-Refuse and Recyclable Material Collectors,257,218,39,0.12384997849141394,35000.0,36000.0,32000.0,-11.111111111111116,Non-technology,Occupation
-Registered Nurses,9665,1176,8489,0.8732337010309418,75000.0,85002.0,72000.0,-15.29611067974871,Non-technology,Occupation
-"Religious Workers, All Other",156,51,105,0.6608932224531044,35000.0,48000.0,34000.0,-29.166666666666664,Non-technology,Occupation
-Reservation and Transportation Ticket Agents and Travel Clerks,244,108,136,0.528085337647147,45000.0,50000.0,38000.0,-24.0,Non-technology,Occupation
-Respiratory Therapists,268,79,189,0.6577632682066754,65000.0,70000.0,61000.0,-12.857142857142856,Non-technology,Occupation
-Retail Salespersons,4808,2595,2213,0.4412946069429536,35000.0,45000.0,28000.0,-37.77777777777778,Non-technology,Occupation
-"Sales Representatives, Services, All Other",1431,976,455,0.30937997786617627,80000.0,85000.0,70000.0,-17.647058823529417,Non-technology,Occupation
-"Sales Representatives, Wholesale and Manufacturing",2863,2057,806,0.29241290025286387,78000.0,85000.0,64000.0,-24.705882352941178,Non-technology,Occupation
-"Sales and Related Workers, All Other",728,329,399,0.5404432189808482,50000.0,65000.0,37900.0,-41.69230769230769,Non-technology,Occupation
-Secondary School Teachers,2719,1118,1601,0.5860035819513026,60700.0,65000.0,60000.0,-7.692307692307687,Non-technology,Occupation
-Secretaries and Administrative Assistants,5951,414,5537,0.9230277579682881,45000.0,55000.0,45000.0,-18.181818181818176,Non-technology,Occupation
-"Securities, Commodities, and Financial Services Sales Agents",409,300,109,0.24765684804553303,115000.0,120000.0,90000.0,-25.0,Non-technology,Occupation
-Security Guards and Gaming Surveillance Officers,1961,1494,467,0.22684152180163505,38000.0,38000.0,36000.0,-5.263157894736848,Non-technology,Occupation
-Sewing Machine Operators,289,97,192,0.6543829197051982,28000.0,30000.0,27001.0,-9.996666666666664,Non-technology,Occupation
-"Shipping, Receiving, and Traffic Clerks",1386,888,498,0.3481557084944072,39000.0,40000.0,35000.0,-12.5,Non-technology,Occupation
-Social Workers,2335,395,1940,0.8300415304102113,55000.0,55000.0,55000.0,0.0,Non-technology,Occupation
-Social and Community Service Managers,1359,367,992,0.7389115191109182,65000.0,75000.0,63000.0,-16.000000000000004,Non-technology,Occupation
-Social and human service assistants,629,111,518,0.7916863444610008,45000.0,50000.0,43000.0,-14.000000000000002,Non-technology,Occupation
-Special Education Teachers,1005,148,857,0.8553568349181906,56000.0,60000.0,55000.0,-8.333333333333337,Non-technology,Occupation
-Statistical Assistants,95,47,48,0.4821392163847253,75000.0,90000.0,65000.0,-27.77777777777778,Non-technology,Occupation
-Stock Clerks and Order Fillers,3165,1851,1314,0.38471630279360475,30000.0,32000.0,29000.0,-9.375,Non-technology,Occupation
-Supervisors of Transportation and Material Moving Workers,848,619,229,0.274480839218471,60000.0,64000.0,48000.0,-25.0,Non-technology,Occupation
-"Tax Examiners and Collectors, and Revenue Agents",157,57,100,0.597563110706675,62500.0,75000.0,58000.0,-22.666666666666668,Non-technology,Occupation
-Tax Preparers,189,56,133,0.6064931302196521,57000.0,63000.0,44700.0,-29.047619047619044,Non-technology,Occupation
-Taxi Drivers and Chauffeurs,775,614,161,0.18325682486901568,32000.0,35000.0,23000.0,-34.285714285714285,Non-technology,Occupation
-Teacher Assistants,3516,549,2967,0.8255087571344272,25000.0,30000.0,25000.0,-16.666666666666664,Non-technology,Occupation
-Technical Writers,146,59,87,0.6190000300117473,90000.0,100000.0,85000.0,-15.000000000000002,Non-technology,Occupation
-"Television, Video, and Motion Picture Camera Operators and Editors",193,146,47,0.23956479766643013,74000.0,76600.0,70000.0,-8.616187989556135,Non-technology,Occupation
-Tellers,524,85,439,0.8116370800292593,35000.0,39000.0,34000.0,-12.82051282051282,Non-technology,Occupation
-Tour and Travel Guides,111,62,49,0.3826384867919573,30000.0,30000.0,30000.0,0.0,Non-technology,Occupation
-Training and development managers,166,77,89,0.5318538411138611,85500.0,79000.0,88000.0,11.392405063291132,Non-technology,Occupation
-Training and development specialists,434,185,249,0.5641030012680135,67000.0,70000.0,65000.0,-7.14285714285714,Non-technology,Occupation
-Transportation security screeners,138,85,53,0.39076718479442224,50000.0,50000.0,50000.0,0.0,Non-technology,Occupation
-"Transportation, Storage, and Distribution Managers",937,723,214,0.22863344314514014,60000.0,60000.0,53278.0,-11.203333333333331,Non-technology,Occupation
-Urban and Regional Planners,98,48,50,0.5558224327413507,80000.0,80000.0,80000.0,0.0,Non-technology,Occupation
-Veterinarians,195,57,138,0.7247338044829822,114000.0,145000.0,110000.0,-24.13793103448276,Non-technology,Occupation
-Veterinary assistants and laboratory animal caretakers,130,33,97,0.7399183765276868,33000.0,40000.0,30000.0,-25.0,Non-technology,Occupation
-Waiters and Waitresses,2755,822,1933,0.6633953916655457,26000.0,30000.0,25000.0,-16.666666666666664,Non-technology,Occupation
-"Weighers, Measurers, Checkers, and Samplers, Recordkeeping",187,94,93,0.45608048905235865,45600.0,50000.0,40000.0,-19.999999999999996,Non-technology,Occupation
-"Welding, Soldering, and Brazing Workers",1504,1426,78,0.051575345506909454,50000.0,50000.0,45000.0,-9.999999999999998,Non-technology,Occupation
-"Wholesale and Retail Buyers, Except Farm Products",406,181,225,0.5610148448434863,47200.0,50000.0,45000.0,-9.999999999999998,Non-technology,Occupation
-Writers and Authors,325,143,182,0.5563674493831344,75000.0,75000.0,75000.0,0.0,Non-technology,Occupation
-"12th grade, no diploma",3505,2121,1384,0.3857824460070706,34000.0,38000.0,27000.0,-28.947368421052634,Non-technology,Education
-"Associate's degree, academic program",23174,10053,13121,0.5550205543434191,50000.0,60000.0,43000.0,-28.333333333333332,Non-technology,Education
-"Associate's degree, occupational/vocational program",17180,8749,8431,0.49106182783278207,50000.0,60000.0,41000.0,-31.666666666666664,Non-technology,Education
-Bachelor's degree,90477,41710,48767,0.5304401772418463,66631.0,80000.0,60000.0,-25.0,Non-technology,Education
-Doctorate degree,9312,4685,4627,0.5007538252543706,110000.0,125000.0,100000.0,-19.999999999999996,Non-technology,Education
-Grade 10,2953,1759,1194,0.3750702154150858,31000.0,37000.0,24024.0,-35.070270270270264,Non-technology,Education
-Grade 11,3759,2234,1525,0.3876926859326822,30000.0,37000.0,25000.0,-32.432432432432435,Non-technology,Education
-Grade 9,3219,1984,1235,0.3724605004927008,30000.0,35000.0,23502.0,-32.85142857142858,Non-technology,Education
-"Grades 1, 2, 3, or 4",1418,945,473,0.3185949400864398,29000.0,30000.0,22000.0,-26.66666666666667,Non-technology,Education
-Grades 5 or 6,3553,2274,1279,0.3323620554419767,30000.0,32000.0,23000.0,-28.125,Non-technology,Education
-Grades 7 or 8,3020,1930,1090,0.34513991341297257,30000.0,35000.0,25000.0,-28.57142857142857,Non-technology,Education
-High school diploma or equivalent,89094,51659,37435,0.40953560335317357,40000.0,46500.0,34000.0,-26.881720430107524,Non-technology,Education
-Master's degree,43640,17664,25976,0.5919910232929734,80000.0,100000.0,72000.0,-28.000000000000004,Non-technology,Education
-None or preschool,577,361,216,0.3477069985685433,30000.0,32000.0,24000.0,-25.0,Non-technology,Education
-Professional school degree,5858,2940,2918,0.5003265218412711,120000.0,140000.0,102000.0,-27.142857142857146,Non-technology,Education
-Some college but no degree,48638,24813,23825,0.4752366991119726,45000.0,53000.0,39000.0,-26.415094339622648,Non-technology,Education
-2019,53357,26667,26690,0.489770483729375,48000.0,52000.0,40800.0,-21.53846153846154,Non-technology,Wage year
-2020,54501,27570,26931,0.4856602340627063,48000.0,52000.0,42000.0,-19.23076923076923,Non-technology,Wage year
-2021,50740,25706,25034,0.4857787563195693,50000.0,55000.0,45000.0,-18.181818181818176,Non-technology,Wage year
-2022,48818,24655,24163,0.4843150075608143,53964.0,60000.0,48780.0,-18.700000000000006,Non-technology,Wage year
-2023,48690,24494,24196,0.48929306196090666,55000.0,60000.0,50000.0,-16.666666666666664,Non-technology,Wage year
-2024,48136,24235,23901,0.486738049293333,60000.0,65000.0,52000.0,-19.999999999999996,Non-technology,Wage year
-2025,45135,22554,22581,0.49670675794916397,60000.0,69000.0,54000.0,-21.739130434782606,Non-technology,Wage year
-25–34,96935,50898,46037,0.46691349073913774,48000.0,50000.0,44000.0,-12.0,All workers,Age band
-35–44,106859,54944,51915,0.47066090601129673,59000.0,65000.0,50000.0,-23.076923076923073,All workers,Age band
-45–54,90821,46010,44811,0.4872355893899359,60000.0,70000.0,50002.0,-28.56857142857143,All workers,Age band
-55–64,69142,34862,34280,0.49270028086218415,56000.0,65000.0,49000.0,-24.615384615384617,All workers,Age band
-Accountants and Auditors,4077,1470,2607,0.6199897400469506,75000.0,85000.0,70000.0,-17.647058823529417,All workers,Occupation
-Actors,66,36,30,0.4043536527135356,25000.0,30000.0,25000.0,-16.666666666666664,All workers,Occupation
-Actuaries,74,39,35,0.42872336080250073,125000.0,130000.0,120000.0,-7.692307692307687,All workers,Occupation
-Administrative Services Managers,542,325,217,0.4113624320308191,75000.0,80000.0,63000.0,-21.250000000000004,All workers,Occupation
-Advertising Sales Agents,271,129,142,0.540614757378583,79000.0,79000.0,75000.0,-5.063291139240511,All workers,Occupation
-Advertising and Promotions Managers,118,56,62,0.5383313591844776,98000.0,120000.0,85000.0,-29.166666666666664,All workers,Occupation
-Aerospace Engineers,390,334,56,0.13862153920025122,115000.0,115722.0,100000.0,-13.58600784639049,All workers,Occupation
-"Agents and Business Managers of Artists, Performers, and Athletes",88,39,49,0.47189536555374906,68000.0,80000.0,61000.0,-23.750000000000004,All workers,Occupation
-Agricultural and Food Science Technicians,120,68,52,0.4543596097029032,53000.0,53670.0,50752.0,-5.436929383268119,All workers,Occupation
-Agricultural and Food Scientists,77,44,33,0.44814530666007074,87000.0,100000.0,79000.0,-20.999999999999996,All workers,Occupation
-Aircraft Pilots and Flight Engineers,539,488,51,0.07195056002985532,150000.0,150000.0,112000.0,-25.33333333333333,All workers,Occupation
-Appraisers and Assessors of Real Estate,140,81,59,0.36940011793760175,60000.0,70000.0,50000.0,-28.57142857142857,All workers,Occupation
-"Architects, Except Naval",473,315,158,0.33020537386618476,93000.0,95000.0,85000.0,-10.526315789473683,All workers,Occupation
-Architectural and Engineering Managers,560,487,73,0.14215367694586564,150000.0,150000.0,160000.0,6.666666666666665,All workers,Occupation
-"Archivists, Curators, and Museum Technicians",214,78,136,0.677839255591124,54000.0,60000.0,53968.0,-10.053333333333336,All workers,Occupation
-Artists and Related Workers,285,149,136,0.49281127620331633,60000.0,64000.0,55000.0,-14.0625,All workers,Occupation
-"Athletes, Coaches, Umpires, and Related Workers",518,323,195,0.3743316875625621,42000.0,47000.0,35000.0,-25.531914893617024,All workers,Occupation
-Automotive Service Technicians and Mechanics,1830,1786,44,0.023144643039620202,49998.0,49100.0,50000.0,1.8329938900203624,All workers,Occupation
-"Baggage Porters, Bellhops, and Concierges",174,118,56,0.27179995109995103,36000.0,39600.0,27000.0,-31.818181818181824,All workers,Occupation
-"Bailiffs, Correctional Officers, and Jailers",906,664,242,0.2751256651954918,60000.0,65000.0,50000.0,-23.076923076923073,All workers,Occupation
-Bakers,483,175,308,0.6330818804853459,28000.0,30000.0,26500.0,-11.66666666666667,All workers,Occupation
-Barbers,139,101,38,0.25258469862154165,34500.0,30000.0,41000.0,36.66666666666667,All workers,Occupation
-Bartenders,939,445,494,0.5128479835049582,30000.0,35000.0,28000.0,-19.999999999999996,All workers,Occupation
-Bill and Account Collectors,260,75,185,0.6952004231951773,45000.0,44000.0,46000.0,4.545454545454541,All workers,Occupation
-Billing and Posting Clerks,1244,128,1116,0.8849497666349198,40000.0,45000.0,40000.0,-11.111111111111116,All workers,Occupation
-Biological Scientists,357,177,180,0.5539729398738491,74000.0,75000.0,72000.0,-4.0000000000000036,All workers,Occupation
-Biological Technicians,76,38,38,0.5573118274671425,55000.0,57426.0,51000.0,-11.190053285968027,All workers,Occupation
-"Bookkeeping, Accounting, and Auditing Clerks",2749,343,2406,0.8636986911482787,45000.0,52000.0,45000.0,-13.461538461538458,All workers,Occupation
-Budget Analysts,166,64,102,0.5983357403400047,93000.0,90000.0,95000.0,5.555555555555558,All workers,Occupation
-Bus Drivers,1185,524,661,0.5265577937728941,33501.0,40000.0,29000.0,-27.500000000000004,All workers,Occupation
-"Business Operations Specialists, All Other",1333,501,832,0.6272954969209901,70000.0,80000.0,62000.0,-22.499999999999996,All workers,Occupation
-"Butchers and Other Meat, Poultry, and Fish Processing Workers",662,493,169,0.21588213445335966,37500.0,40000.0,31000.0,-22.499999999999996,All workers,Occupation
-Carpenters,2404,2329,75,0.03486186001749575,41000.0,41000.0,46000.0,12.195121951219523,All workers,Occupation
-Cashiers,3741,799,2942,0.7598309516016226,23956.0,25000.0,22440.0,-10.240000000000006,All workers,Occupation
-Chefs and Head Cooks,1144,865,279,0.23061378217196168,40000.0,41000.0,40000.0,-2.4390243902439046,All workers,Occupation
-Chemical Engineers,193,155,38,0.18827603897512227,115000.0,120000.0,91000.0,-24.16666666666667,All workers,Occupation
-Chemical Technicians,125,84,41,0.3187039026829939,60000.0,68000.0,60000.0,-11.764705882352944,All workers,Occupation
-Chemists and Materials Scientists,243,147,96,0.40739696645649365,90000.0,101000.0,82000.0,-18.811881188118807,All workers,Occupation
-Chief executives and legislators,3578,2326,1252,0.3372821249951513,165000.0,180000.0,140000.0,-22.22222222222222,All workers,Occupation
-Childcare Workers,1465,69,1396,0.9494203055602819,23330.0,30000.0,23040.0,-23.2,All workers,Occupation
-Civil Engineers,1206,1019,187,0.17026989627647804,100000.0,100000.0,84000.0,-16.000000000000004,All workers,Occupation
-"Claims Adjusters, Appraisers, Examiners, and Investigators",859,330,529,0.6021820419120295,62000.0,72000.0,55000.0,-23.611111111111114,All workers,Occupation
-Cleaners of Vehicles and Equipment,612,469,143,0.20627001397943331,30000.0,30000.0,28000.0,-6.666666666666665,All workers,Occupation
-Clergy,1019,812,207,0.21113539438406603,53000.0,55000.0,45000.0,-18.181818181818176,All workers,Occupation
-Clinical Laboratory Technologists and Technicians,883,228,655,0.7414239633546682,55000.0,60000.0,55000.0,-8.333333333333337,All workers,Occupation
-"Combined Food Preparation and Serving Workers, Including Fast Food",696,209,487,0.6791671290447002,23000.0,25000.0,22000.0,-12.0,All workers,Occupation
-"Compensation, benefits, and job analysis specialists",185,51,134,0.7256254720206556,55000.0,65000.0,55000.0,-15.384615384615385,All workers,Occupation
-Compliance Officers,910,410,500,0.5264808715110265,75000.0,72500.0,75000.0,3.4482758620689724,All workers,Occupation
-Computer Hardware Engineers,213,180,33,0.1725370104360024,120000.0,131000.0,105000.0,-19.84732824427481,All workers,Occupation
-Computer Programmers,1008,797,211,0.20252224549244688,98000.0,100000.0,90000.0,-9.999999999999998,All workers,Occupation
-Computer Support Specialists,1703,1200,503,0.2822017528741096,70000.0,72000.0,66000.0,-8.333333333333337,All workers,Occupation
-Computer Systems Analysts,1308,783,525,0.3935063359188618,87000.0,88000.0,85000.0,-3.409090909090906,All workers,Occupation
-Computer and Information Systems Managers,2054,1500,554,0.2678189042523169,120000.0,125000.0,107000.0,-14.400000000000002,All workers,Occupation
-"Computer occupations, all other",2589,1918,671,0.25510026003797076,80000.0,82000.0,75000.0,-8.536585365853655,All workers,Occupation
-"Computer, Automated Teller, and Office Machine Repairers",380,326,54,0.1311561703769193,54000.0,54000.0,50000.0,-7.4074074074074066,All workers,Occupation
-Construction Laborers,4546,4335,211,0.04208137613845027,40000.0,40000.0,37000.0,-7.499999999999996,All workers,Occupation
-Construction Managers,1988,1796,192,0.09532838172232494,82000.0,84500.0,70000.0,-17.159763313609467,All workers,Occupation
-"Construction equipment operators except paving, surfacing, and tamping equipment operators",1106,1074,32,0.028764313555438015,54000.0,54000.0,40000.0,-25.92592592592593,All workers,Occupation
-Cooks,4263,2172,2091,0.4536561521890741,25000.0,28000.0,22100.0,-21.071428571428573,All workers,Occupation
-Correspondence clerks and order clerks,198,84,114,0.5909998310036264,40000.0,50000.0,38000.0,-24.0,All workers,Occupation
-Cost Estimators,334,261,73,0.2262512161822319,75000.0,76000.0,65000.0,-14.473684210526317,All workers,Occupation
-Counselors,2459,593,1866,0.7528133091958432,55000.0,53000.0,55000.0,3.7735849056603765,All workers,Occupation
-Counter and Rental Clerks,133,73,60,0.4322946346817525,35500.0,40000.0,32000.0,-19.999999999999996,All workers,Occupation
-Couriers and Messengers,1435,1064,371,0.23524143963477648,35000.0,40000.0,25000.0,-37.5,All workers,Occupation
-"Court, Municipal, and License Clerks",232,43,189,0.8128937045318293,49500.0,55000.0,47000.0,-14.54545454545455,All workers,Occupation
-Credit Analysts,93,44,49,0.5146494751244308,65000.0,70000.0,60000.0,-14.28571428571429,All workers,Occupation
-"Credit Authorizers, Checkers, and Clerks",94,30,64,0.6942428307695916,54500.0,70000.0,49000.0,-30.000000000000004,All workers,Occupation
-Credit Counselors and Loan Officers,1058,451,607,0.5534152389150947,70000.0,84000.0,60000.0,-28.57142857142857,All workers,Occupation
-Crossing Guards,104,52,52,0.4997663967984207,22000.0,31500.0,14000.0,-55.55555555555556,All workers,Occupation
-Customer Service Representatives,5727,1809,3918,0.6621697926026977,40000.0,46000.0,39500.0,-14.130434782608692,All workers,Occupation
-Data Entry Keyers,525,115,410,0.7740885212208716,40000.0,50000.0,40000.0,-19.999999999999996,All workers,Occupation
-Database Administrators,344,223,121,0.3565158362363997,105000.0,115000.0,83000.0,-27.826086956521735,All workers,Occupation
-Dental Assistants,735,40,695,0.9371430549383126,39000.0,40960.0,38000.0,-7.2265625,All workers,Occupation
-Dentists,263,141,122,0.4862864040624389,155000.0,170000.0,150000.0,-11.764705882352944,All workers,Occupation
-Designers,1842,884,958,0.5289167760786935,60000.0,70000.0,55000.0,-21.42857142857143,All workers,Occupation
-Detectives and Criminal Investigators,463,323,140,0.2979727128240019,95000.0,100000.0,80000.0,-19.999999999999996,All workers,Occupation
-Diagnostic Related Technologists and Technicians,1374,408,966,0.7031648052958603,70000.0,80000.0,65000.0,-18.75,All workers,Occupation
-"Directors, Religious Activities and Education",162,54,108,0.622897137887872,39000.0,60000.0,32800.0,-45.333333333333336,All workers,Occupation
-Dishwashers,418,301,117,0.23433618268224976,20000.0,20500.0,19200.0,-6.341463414634141,All workers,Occupation
-Dispatchers,700,285,415,0.5688462947234776,48600.0,52000.0,44369.0,-14.675000000000004,All workers,Occupation
-"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",153,63,90,0.5496757917263486,33063.0,50000.0,25000.0,-50.0,All workers,Occupation
-Drafters,342,265,77,0.20263746426632243,64000.0,67000.0,59000.0,-11.940298507462687,All workers,Occupation
-Driver/Sales Workers and Truck Drivers,8215,7598,617,0.07031510097660082,50000.0,51500.0,35000.0,-32.03883495145631,All workers,Occupation
-Economists,157,101,56,0.37632005368313104,113000.0,125000.0,113000.0,-9.599999999999998,All workers,Occupation
-Editors,217,84,133,0.5862481093091049,70000.0,78000.0,60000.0,-23.076923076923073,All workers,Occupation
-Education Administrators,2932,942,1990,0.6882089866598103,78000.0,92000.0,71000.0,-22.826086956521742,All workers,Occupation
-Electrical and Electronics Engineers,749,677,72,0.09954888290705817,110000.0,110000.0,100000.0,-9.090909090909093,All workers,Occupation
-"Electrical, Electronics, and Electromechanical Assemblers",286,142,144,0.48265701030628155,37500.0,39000.0,34000.0,-12.82051282051282,All workers,Occupation
-Electricians,2244,2179,65,0.02921443548324464,64000.0,65000.0,48000.0,-26.15384615384615,All workers,Occupation
-Elementary and Middle School Teachers,10345,2104,8241,0.7903703046870659,58000.0,61000.0,56000.0,-8.196721311475407,All workers,Occupation
-"Eligibility Interviewers, Government Programs",219,48,171,0.7315754192857733,48000.0,55000.0,45000.0,-18.181818181818176,All workers,Occupation
-Emergency Medical Technicians and Paramedics,613,424,189,0.31077865171442204,58240.0,62000.0,50000.0,-19.354838709677423,All workers,Occupation
-"Engineering Technicians, Except Drafters",1125,936,189,0.15388235428873825,65000.0,68000.0,55079.0,-19.001470588235293,All workers,Occupation
-Environmental Engineers,91,59,32,0.4102808669112552,100000.0,95000.0,102000.0,7.36842105263158,All workers,Occupation
-Environmental Scientists and Geoscientists,222,136,86,0.44817476477406626,82000.0,87000.0,78000.0,-10.344827586206895,All workers,Occupation
-"Farmers, Ranchers, and Other Agricultural Managers",434,332,102,0.2662653979238353,48000.0,50000.0,45000.0,-9.999999999999998,All workers,Occupation
-File Clerks,387,76,311,0.786512259884298,40000.0,41000.0,40000.0,-2.4390243902439046,All workers,Occupation
-Financial Analysts,851,462,389,0.4293300116585548,95000.0,100214.0,85000.0,-15.18151156525036,All workers,Occupation
-Financial Managers,3868,1664,2204,0.5536698637356899,93000.0,120000.0,77000.0,-35.83333333333333,All workers,Occupation
-"Financial Specialists, All Other",240,88,152,0.6690143885310836,75000.0,115000.0,63000.0,-45.21739130434783,All workers,Occupation
-"Financial clerks, all other",334,132,202,0.577287215796751,65000.0,85000.0,50000.0,-41.17647058823529,All workers,Occupation
-Firefighters,888,846,42,0.0446521742888406,81000.0,85000.0,61000.0,-28.235294117647058,All workers,Occupation
-First-Line Supervisors of Construction Trades and Extraction Workers,1860,1800,60,0.03741263893764653,73000.0,74000.0,60000.0,-18.918918918918916,All workers,Occupation
-First-Line Supervisors of Correctional Officers,160,111,49,0.3733591356848748,69000.0,70000.0,61000.0,-12.857142857142856,All workers,Occupation
-First-Line Supervisors of Food Preparation and Serving Workers,1153,470,683,0.565361329915644,35000.0,40000.0,32000.0,-19.999999999999996,All workers,Occupation
-First-Line Supervisors of Housekeeping and Janitorial Workers,575,320,255,0.438019596865228,45000.0,50000.0,35000.0,-30.000000000000004,All workers,Occupation
-"First-Line Supervisors of Mechanics, Installers, and Repairers",753,712,41,0.06144974471933068,73000.0,75000.0,56000.0,-25.33333333333333,All workers,Occupation
-First-Line Supervisors of Non-Retail Sales Workers,2358,1460,898,0.39170230865545796,72500.0,75900.0,65000.0,-14.361001317523058,All workers,Occupation
-First-Line Supervisors of Office and Administrative Support Workers,3558,1053,2505,0.6935319850317924,55000.0,65000.0,52700.0,-18.92307692307692,All workers,Occupation
-First-Line Supervisors of Personal Service Workers,254,91,163,0.6351110565722173,48926.0,50000.0,46000.0,-7.9999999999999964,All workers,Occupation
-First-Line Supervisors of Police and Detectives,307,265,42,0.1292526266042285,100000.0,102000.0,80000.0,-21.568627450980394,All workers,Occupation
-First-Line Supervisors of Production and Operating Workers,2216,1760,456,0.2080353166420363,64172.0,70000.0,45000.0,-35.71428571428571,All workers,Occupation
-"First-Line Supervisors of Protective Service Workers, All Other",224,160,64,0.2838728609113375,63000.0,68000.0,45000.0,-33.82352941176471,All workers,Occupation
-First-Line Supervisors of Retail Sales Workers,6678,3474,3204,0.46803998702826727,50000.0,56000.0,44000.0,-21.42857142857143,All workers,Occupation
-Flight Attendants,256,65,191,0.7461660243433901,56000.0,65000.0,50000.0,-23.076923076923073,All workers,Occupation
-Food Batchmakers,217,105,112,0.5279728254524707,35000.0,40000.0,26000.0,-35.0,All workers,Occupation
-Food Preparation Workers,1621,584,1037,0.5710821082900844,25000.0,27696.0,23800.0,-14.06701328711727,All workers,Occupation
-"Food Servers, Nonrestaurant",386,100,286,0.7236830994003703,26000.0,33000.0,25000.0,-24.242424242424242,All workers,Occupation
-Food Service Managers,2134,1051,1083,0.4851609268879201,42500.0,50000.0,38000.0,-24.0,All workers,Occupation
-"Food processing workers, all other",380,232,148,0.3791644584818273,40000.0,40000.0,32500.0,-18.75,All workers,Occupation
-Fundraisers,265,60,205,0.7767783505190999,70000.0,67000.0,70800.0,5.671641791044779,All workers,Occupation
-Gaming Services Workers,228,107,121,0.482700425408657,40000.0,40000.0,40000.0,0.0,All workers,Occupation
-General and Operations Managers,3382,2173,1209,0.3533655776122045,80000.0,90000.0,70000.0,-22.22222222222222,All workers,Occupation
-"Graders and Sorters, Agricultural Products",138,39,99,0.6766868383801564,26000.0,30000.0,25000.0,-16.666666666666664,All workers,Occupation
-Grounds Maintenance Workers,2150,1975,175,0.07959267348839416,30000.0,30240.0,20802.0,-31.210317460317462,All workers,Occupation
-"Hairdressers, Hairstylists, and Cosmetologists",886,76,810,0.8893539156347583,30000.0,31000.0,30000.0,-3.2258064516129004,All workers,Occupation
-Health Practitioner Support Technologists and Technicians,1793,349,1444,0.78964514566973,40000.0,43680.0,38000.0,-13.003663003663002,All workers,Occupation
-"Healthcare support workers, all other, including medical equipment preparers",488,156,332,0.6763618622533393,45000.0,53000.0,40000.0,-24.52830188679245,All workers,Occupation
-Helpers--Production Workers,91,54,37,0.38728198340985903,30000.0,30000.0,30000.0,0.0,All workers,Occupation
-"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop",192,30,162,0.8274192446517101,22000.0,30000.0,21000.0,-30.000000000000004,All workers,Occupation
-"Hotel, Motel, and Resort Desk Clerks",182,50,132,0.7018810176724478,27000.0,31000.0,25000.0,-19.354838709677423,All workers,Occupation
-Human Resources Managers,891,228,663,0.7501295342011937,95000.0,102740.0,91992.0,-10.46135876970995,All workers,Occupation
-Human Resources Workers,2478,584,1894,0.7723055084664777,67000.0,75000.0,65000.0,-13.33333333333333,All workers,Occupation
-"Human resources assistants, except payroll and timekeeping",199,40,159,0.8150977208838162,52000.0,52000.0,51500.0,-0.9615384615384581,All workers,Occupation
-"Industrial Engineers, including Health and Safety",658,520,138,0.20736583877697753,95000.0,95000.0,92000.0,-3.157894736842104,All workers,Occupation
-Industrial Production Managers,837,647,190,0.2283380050940191,90000.0,89000.0,92000.0,3.370786516853941,All workers,Occupation
-Industrial Truck and Tractor Operators,1490,1319,171,0.10966876141750392,40000.0,40000.0,42000.0,5.000000000000004,All workers,Occupation
-Industrial and Refractory Machinery Mechanics,1080,1037,43,0.041377812763148475,60000.0,60000.0,50000.0,-16.666666666666664,All workers,Occupation
-"Information and Record Clerks, All Other",271,68,203,0.6950770107695133,48000.0,60000.0,41000.0,-31.666666666666664,All workers,Occupation
-Information security analysts,526,450,76,0.14574624391529725,120000.0,120002.0,113000.0,-5.834902751620808,All workers,Occupation
-"Inspectors, Testers, Sorters, Samplers, and Weighers",2076,1240,836,0.3962914212154257,50000.0,55000.0,41280.0,-24.94545454545455,All workers,Occupation
-Insurance Claims and Policy Processing Clerks,699,120,579,0.8284802277064558,45000.0,47000.0,45000.0,-4.255319148936165,All workers,Occupation
-Insurance Sales Agents,1321,534,787,0.5926627111299391,58001.0,80000.0,50000.0,-37.5,All workers,Occupation
-Insurance Underwriters,290,111,179,0.6144805663047579,80000.0,90000.0,75000.0,-16.666666666666664,All workers,Occupation
-"Interviewers, Except Eligibility and Loan",450,91,359,0.7611200202699226,38000.0,35000.0,39000.0,11.428571428571432,All workers,Occupation
-Janitors and Building Cleaners,5167,3138,2029,0.37010415317829454,30000.0,35000.0,24000.0,-31.428571428571427,All workers,Occupation
-Jewelers and Precious Stone and Metal Workers,76,35,41,0.5242837707481864,40000.0,42000.0,32000.0,-23.809523809523814,All workers,Occupation
-"Laborers and Freight, Stock, and Material Movers, Hand",4576,3455,1121,0.22952709199265978,35000.0,36000.0,30000.0,-16.666666666666664,All workers,Occupation
-Laundry and Dry-Cleaning Workers,301,60,241,0.7657520959285122,24500.0,32000.0,23000.0,-28.125,All workers,Occupation
-"Lawyers, and judges, magistrates, and other judicial workers",2815,1480,1335,0.475826477533591,150000.0,163000.0,130000.0,-20.24539877300614,All workers,Occupation
-Librarians,486,82,404,0.8222629157730479,51000.0,54000.0,50000.0,-7.4074074074074066,All workers,Occupation
-Licensed Practical and Licensed Vocational Nurses,1523,151,1372,0.8911388728960443,49968.0,54000.0,48000.0,-11.111111111111116,All workers,Occupation
-"Lifeguards and Other Recreational, and All Other Protective Service Workers",159,75,84,0.5302337697673843,32000.0,48000.0,22000.0,-54.16666666666667,All workers,Occupation
-Loan Interviewers and Clerks,311,73,238,0.7091899592263824,53000.0,55000.0,50000.0,-9.090909090909093,All workers,Occupation
-Lodging Managers,260,128,132,0.5312537127219812,51500.0,60000.0,50000.0,-16.666666666666664,All workers,Occupation
-Logisticians,437,266,171,0.38776499658123026,65000.0,65000.0,62000.0,-4.61538461538461,All workers,Occupation
-"Machine tool cutting setters, operators, and tenders, metal and plastic",254,211,43,0.16179946874878348,43680.0,45000.0,40000.0,-11.111111111111116,All workers,Occupation
-Machinists,764,722,42,0.057465777648276095,55000.0,56000.0,45000.0,-19.64285714285714,All workers,Occupation
-Maids and housekeeping cleaners,3406,351,3055,0.8934300460903015,22500.0,30000.0,22000.0,-26.66666666666667,All workers,Occupation
-"Mail Clerks and Mail Machine Operators, Except Postal Service",126,55,71,0.5102224696977506,34000.0,34000.0,37000.0,8.823529411764696,All workers,Occupation
-"Maintenance and Repair Workers, General",1787,1703,84,0.04539109285200146,50000.0,52000.0,44089.0,-15.213461538461537,All workers,Occupation
-Management Analysts,2154,1150,1004,0.45822048285318184,98000.0,103000.0,87000.0,-15.533980582524276,All workers,Occupation
-Market Research Analysts and Marketing Specialists,973,375,598,0.6400088820095057,80000.0,92000.0,76000.0,-17.391304347826086,All workers,Occupation
-Marketing and Sales Managers,2879,1517,1362,0.47171229619711397,97000.0,120000.0,82500.0,-31.25,All workers,Occupation
-Massage Therapists,265,55,210,0.7712502891123951,36000.0,40000.0,35000.0,-12.5,All workers,Occupation
-Mechanical Engineers,996,921,75,0.07362691097308628,103000.0,104000.0,93000.0,-10.576923076923073,All workers,Occupation
-Medical Assistants,1553,146,1407,0.9054277124189463,38000.0,50000.0,37000.0,-26.0,All workers,Occupation
-Medical Records and Health Information Technicians,583,39,544,0.9216072206298774,46000.0,45000.0,46000.0,2.2222222222222143,All workers,Occupation
-Medical and Health Services Managers,2222,556,1666,0.7529428132421838,80000.0,106000.0,74000.0,-30.188679245283023,All workers,Occupation
-"Medical scientists, and life scientists, all other",394,182,212,0.5372042379828353,90000.0,90000.0,90000.0,0.0,All workers,Occupation
-"Medical, Dental, and Ophthalmic Laboratory Technicians",154,75,79,0.46206305804302467,41000.0,47500.0,32000.0,-32.631578947368425,All workers,Occupation
-"Meeting, Convention, and Event Planners",364,102,262,0.7107573879962601,55000.0,56000.0,54000.0,-3.57142857142857,All workers,Occupation
-"Military, Rank Not Specified",2111,1876,235,0.11114855040518147,60000.0,60000.0,60000.0,0.0,All workers,Occupation
-Miscellaneous Assemblers and Fabricators,2385,1473,912,0.36988078724841833,40000.0,44238.0,35000.0,-20.88249920882499,All workers,Occupation
-Miscellaneous Entertainment Attendants and Related Workers,240,111,129,0.49198914441621255,30000.0,35000.0,28000.0,-19.999999999999996,All workers,Occupation
-Miscellaneous Health Technologists and Technicians,331,130,201,0.6168430075578294,45000.0,51000.0,40000.0,-21.568627450980394,All workers,Occupation
-Miscellaneous Legal Support Workers,462,127,335,0.700530754188445,60000.0,90489.0,55000.0,-39.219131607156676,All workers,Occupation
-Miscellaneous Media and Communication Workers,238,68,170,0.7188399738266644,45000.0,49000.0,42000.0,-14.28571428571429,All workers,Occupation
-Miscellaneous Personal Appearance Workers,725,78,647,0.8936138771813471,26000.0,28000.0,25000.0,-10.71428571428571,All workers,Occupation
-"Miscellaneous agricultural workers, including animal breeders",2098,1567,531,0.25492030441746655,30000.0,31200.0,21080.0,-32.43589743589743,All workers,Occupation
-"Miscellaneous community and social service specialists, including health educators and community health workers",286,76,210,0.7350986321160673,50000.0,54000.0,48200.0,-10.74074074074074,All workers,Occupation
-"Miscellaneous engineers, including nuclear engineers",1669,1424,245,0.15570071723990295,110000.0,110000.0,102000.0,-7.272727272727275,All workers,Occupation
-"Miscellaneous food preparation and serving related workers, including dining room and cafeteria attendants and bartender helpers",451,175,276,0.5632033243971057,20000.0,23000.0,18000.0,-21.739130434782606,All workers,Occupation
-"Miscellaneous life, physical, and social science technicians, including social science research assistants",778,378,400,0.5305422552880263,59000.0,60000.0,57000.0,-5.000000000000004,All workers,Occupation
-"Miscellaneous managers, including funeral service managers and postmasters and mail superintendents",14107,7992,6115,0.43875085179674994,90000.0,100000.0,80000.0,-19.999999999999996,All workers,Occupation
-"Miscellaneous mathematical science occupations, including mathematicians and statisticians",968,541,427,0.4230356957594968,90000.0,100000.0,78000.0,-21.999999999999996,All workers,Occupation
-"Miscellaneous metal workers and plastic workers, including multiple machine tool setters",897,698,199,0.20293804041039307,44000.0,45000.0,35000.0,-22.22222222222222,All workers,Occupation
-"Miscellaneous office and administrative support workers, including desktop publishers",1541,367,1174,0.7628797284419174,50000.0,52000.0,48000.0,-7.692307692307687,All workers,Occupation
-"Miscellaneous production workers, including semiconductor processors",2978,2104,874,0.2844404435188097,42000.0,45639.0,35000.0,-23.31120313766735,All workers,Occupation
-"Miscellaneous social scientists, including survey researchers and sociologists",186,77,109,0.5947785149287483,80000.0,75000.0,85000.0,13.33333333333333,All workers,Occupation
-"Miscellaneous transportation workers, including bridge and lock tenders and traffic technicians",221,184,37,0.17489292803859263,75000.0,75000.0,47840.0,-36.21333333333333,All workers,Occupation
-"Morticians, undertakers, and funeral directors",80,48,32,0.44283625339060645,60000.0,65000.0,46000.0,-29.230769230769226,All workers,Occupation
-"Motor Vehicle Operators, All Other",315,233,82,0.24761318678808422,35000.0,39520.0,25000.0,-36.74089068825911,All workers,Occupation
-"Musicians, Singers, and Related Workers",154,100,54,0.3520181076332678,40000.0,50000.0,38000.0,-24.0,All workers,Occupation
-Natural Sciences Managers,94,46,48,0.5773308281430473,96000.0,116000.0,82000.0,-29.31034482758621,All workers,Occupation
-Network and Computer Systems Administrators,565,462,103,0.1853065473793455,90000.0,90000.0,78000.0,-13.33333333333333,All workers,Occupation
-"News Analysts, Reporters and Correspondents",202,110,92,0.4238023832786618,70000.0,65000.0,70000.0,7.692307692307687,All workers,Occupation
-Nonfarm Animal Caretakers,355,83,272,0.772137062729468,32000.0,40000.0,30000.0,-25.0,All workers,Occupation
-Nurse practitioners and nurse midwives,801,87,714,0.8935984469992362,110000.0,120000.0,110000.0,-8.333333333333337,All workers,Occupation
-"Nursing, Psychiatric, and Home Health Aides",4645,512,4133,0.8835035527088405,31000.0,35000.0,30000.0,-14.28571428571429,All workers,Occupation
-Occupational Therapists,393,53,340,0.870472996522819,75000.0,80000.0,72000.0,-9.999999999999998,All workers,Occupation
-"Office Clerks, General",2939,439,2500,0.8297381896984346,40000.0,50000.0,38000.0,-24.0,All workers,Occupation
-Operations Research Analysts,469,211,258,0.5635356542135028,93000.0,100000.0,89000.0,-10.999999999999998,All workers,Occupation
-Optometrists,93,30,63,0.6936434165277964,135000.0,170000.0,120000.0,-29.411764705882348,All workers,Occupation
-"Other Education, Training, and Library Workers",431,83,348,0.8126839890493365,60600.0,65000.0,60000.0,-7.692307692307687,All workers,Occupation
-Other Healthcare Practitioners and Technical Occupations,430,196,234,0.5570872527740947,70000.0,70000.0,70000.0,0.0,All workers,Occupation
-Other Teachers and Instructors,1992,674,1318,0.6475581380596551,46500.0,60000.0,40000.0,-33.333333333333336,All workers,Occupation
-"Other therapists, including exercise physiologists",557,113,444,0.7901330888048864,55000.0,59800.0,53400.0,-10.70234113712375,All workers,Occupation
-Packaging and Filling Machine Operators and Tenders,681,292,389,0.5395299683020602,32500.0,35000.0,30000.0,-14.28571428571429,All workers,Occupation
-"Packers and Packagers, Hand",1357,500,857,0.5883859943358871,30000.0,31200.0,28000.0,-10.256410256410254,All workers,Occupation
-Painters and paperhangers,957,878,79,0.0798336425663559,35000.0,35000.0,29000.0,-17.14285714285714,All workers,Occupation
-Painting Workers,417,364,53,0.10480557940352965,50000.0,50000.0,39000.0,-21.999999999999996,All workers,Occupation
-Paralegals and Legal Assistants,1051,157,894,0.8608532871063093,55000.0,55000.0,55000.0,0.0,All workers,Occupation
-Parts Salespersons,296,248,48,0.14866402321215264,42000.0,42240.0,35000.0,-17.140151515151516,All workers,Occupation
-Payroll and Timekeeping Clerks,343,45,298,0.8435718763954274,50000.0,46500.0,50000.0,7.526881720430101,All workers,Occupation
-Personal Care Aides,3515,599,2916,0.8142895297072039,26000.0,30000.0,25002.0,-16.659999999999997,All workers,Occupation
-"Personal Care and Service Workers, All Other",172,58,114,0.6374676941896473,30000.0,36002.0,25000.0,-30.559413365924115,All workers,Occupation
-Personal Financial Advisors,1129,655,474,0.40385985517461387,100000.0,120000.0,77000.0,-35.83333333333333,All workers,Occupation
-Pharmacists,944,341,603,0.6575402008241049,123000.0,130000.0,120000.0,-7.692307692307687,All workers,Occupation
-Phlebotomists,295,41,254,0.8312042180102834,39000.0,39000.0,38000.0,-2.564102564102566,All workers,Occupation
-Photographers,195,123,72,0.3524637672762986,44000.0,52000.0,40000.0,-23.076923076923073,All workers,Occupation
-"Physical Scientists, All Other",1094,632,462,0.4230337038517016,90000.0,91000.0,84000.0,-7.692307692307687,All workers,Occupation
-Physical Therapist Assistants and Aides,210,70,140,0.6344756091295493,52000.0,60000.0,43000.0,-28.333333333333332,All workers,Occupation
-Physical Therapists,862,279,583,0.6814284424407376,77000.0,82000.0,75000.0,-8.536585365853655,All workers,Occupation
-Physician Assistants,462,136,326,0.7285031346637448,105000.0,129000.0,103000.0,-20.155038759689926,All workers,Occupation
-Physicians and Surgeons,2593,1427,1166,0.4519285656610548,200000.0,240000.0,180000.0,-25.0,All workers,Occupation
-Police officers,1954,1682,272,0.1512003295777957,80000.0,80000.0,70000.0,-12.5,All workers,Occupation
-Postal Service Clerks,253,100,153,0.6182200369166257,57000.0,59000.0,55000.0,-6.779661016949157,All workers,Occupation
-Postal Service Mail Carriers,919,569,350,0.3878155245745102,60000.0,60000.0,52513.0,-12.478333333333335,All workers,Occupation
-"Postal Service Mail Sorters, Processors, and Processing Machine Operators",155,64,91,0.5989004197993434,50000.0,58000.0,48000.0,-17.24137931034483,All workers,Occupation
-Postsecondary Teachers,3037,1448,1589,0.5185330359222857,80000.0,86600.0,70000.0,-19.16859122401847,All workers,Occupation
-Preschool and Kindergarten Teachers,1726,33,1693,0.9817984091900193,32520.0,50000.0,32000.0,-36.0,All workers,Occupation
-Printing Press Operators,305,225,80,0.2303315615026465,41000.0,45000.0,30000.0,-33.333333333333336,All workers,Occupation
-Private Detectives and Investigators,319,171,148,0.4496072600318857,65000.0,68500.0,62000.0,-9.48905109489051,All workers,Occupation
-Probation officers and correctional treatment specialists,229,112,117,0.5348696668976054,65000.0,71000.0,60000.0,-15.492957746478876,All workers,Occupation
-Procurement Clerks,106,50,56,0.4227504036560922,65000.0,70000.0,57000.0,-18.571428571428573,All workers,Occupation
-Producers and Directors,375,196,179,0.472317959414757,80000.0,75000.0,90000.0,19.999999999999996,All workers,Occupation
-"Production, Planning, and Expediting Clerks",546,305,241,0.4477466649657288,65000.0,70000.0,59771.0,-14.612857142857138,All workers,Occupation
-"Property, Real Estate, and Community Association Managers",1343,550,793,0.5828318783465278,60000.0,70000.0,57000.0,-18.571428571428573,All workers,Occupation
-Psychologists,397,68,329,0.8423568106437049,79000.0,93500.0,75000.0,-19.786096256684495,All workers,Occupation
-Public Relations Specialists,387,146,241,0.6672641550264709,94997.0,100002.0,89000.0,-11.001779964400715,All workers,Occupation
-Public Relations and Fundraising Managers,398,137,261,0.688357997237298,85000.0,100000.0,82000.0,-18.000000000000004,All workers,Occupation
-"Purchasing Agents, Except Wholesale, Retail, and Farm Products",699,327,372,0.5446015733729498,65720.0,73000.0,60000.0,-17.808219178082197,All workers,Occupation
-Purchasing Managers,631,339,292,0.4702929122205283,90000.0,100000.0,84000.0,-16.000000000000004,All workers,Occupation
-Radio and Telecommunications Equipment Installers and Repairers,327,289,38,0.1280098903326177,65000.0,67300.0,50000.0,-25.705794947994054,All workers,Occupation
-Real Estate Brokers and Sales Agents,1451,595,856,0.5790910966640656,65000.0,80000.0,60000.0,-25.0,All workers,Occupation
-Receptionists and Information Clerks,2758,277,2481,0.8892575789316614,34084.0,37500.0,33000.0,-12.0,All workers,Occupation
-Recreation and Fitness Workers,647,217,430,0.626517992633355,31200.0,40000.0,30000.0,-25.0,All workers,Occupation
-Refuse and Recyclable Material Collectors,257,218,39,0.12384997849141394,35000.0,36000.0,32000.0,-11.111111111111116,All workers,Occupation
-Registered Nurses,9665,1176,8489,0.8732337010309418,75000.0,85002.0,72000.0,-15.29611067974871,All workers,Occupation
-"Religious Workers, All Other",156,51,105,0.6608932224531044,35000.0,48000.0,34000.0,-29.166666666666664,All workers,Occupation
-Reservation and Transportation Ticket Agents and Travel Clerks,244,108,136,0.528085337647147,45000.0,50000.0,38000.0,-24.0,All workers,Occupation
-Respiratory Therapists,268,79,189,0.6577632682066754,65000.0,70000.0,61000.0,-12.857142857142856,All workers,Occupation
-Retail Salespersons,4808,2595,2213,0.4412946069429536,35000.0,45000.0,28000.0,-37.77777777777778,All workers,Occupation
-"Sales Representatives, Services, All Other",1431,976,455,0.30937997786617627,80000.0,85000.0,70000.0,-17.647058823529417,All workers,Occupation
-"Sales Representatives, Wholesale and Manufacturing",2863,2057,806,0.29241290025286387,78000.0,85000.0,64000.0,-24.705882352941178,All workers,Occupation
-"Sales and Related Workers, All Other",728,329,399,0.5404432189808482,50000.0,65000.0,37900.0,-41.69230769230769,All workers,Occupation
-Secondary School Teachers,2719,1118,1601,0.5860035819513026,60700.0,65000.0,60000.0,-7.692307692307687,All workers,Occupation
-Secretaries and Administrative Assistants,5951,414,5537,0.9230277579682881,45000.0,55000.0,45000.0,-18.181818181818176,All workers,Occupation
-"Securities, Commodities, and Financial Services Sales Agents",409,300,109,0.24765684804553303,115000.0,120000.0,90000.0,-25.0,All workers,Occupation
-Security Guards and Gaming Surveillance Officers,1961,1494,467,0.22684152180163505,38000.0,38000.0,36000.0,-5.263157894736848,All workers,Occupation
-Sewing Machine Operators,289,97,192,0.6543829197051982,28000.0,30000.0,27001.0,-9.996666666666664,All workers,Occupation
-"Shipping, Receiving, and Traffic Clerks",1386,888,498,0.3481557084944072,39000.0,40000.0,35000.0,-12.5,All workers,Occupation
-Social Workers,2335,395,1940,0.8300415304102113,55000.0,55000.0,55000.0,0.0,All workers,Occupation
-Social and Community Service Managers,1359,367,992,0.7389115191109182,65000.0,75000.0,63000.0,-16.000000000000004,All workers,Occupation
-Social and human service assistants,629,111,518,0.7916863444610008,45000.0,50000.0,43000.0,-14.000000000000002,All workers,Occupation
-"Software Developers, Applications and Systems Software",5653,4481,1172,0.2126165301190683,120500.0,125000.0,113000.0,-9.599999999999998,All workers,Occupation
-Special Education Teachers,1005,148,857,0.8553568349181906,56000.0,60000.0,55000.0,-8.333333333333337,All workers,Occupation
-Statistical Assistants,95,47,48,0.4821392163847253,75000.0,90000.0,65000.0,-27.77777777777778,All workers,Occupation
-Stock Clerks and Order Fillers,3165,1851,1314,0.38471630279360475,30000.0,32000.0,29000.0,-9.375,All workers,Occupation
-Supervisors of Transportation and Material Moving Workers,848,619,229,0.274480839218471,60000.0,64000.0,48000.0,-25.0,All workers,Occupation
-"Tax Examiners and Collectors, and Revenue Agents",157,57,100,0.597563110706675,62500.0,75000.0,58000.0,-22.666666666666668,All workers,Occupation
-Tax Preparers,189,56,133,0.6064931302196521,57000.0,63000.0,44700.0,-29.047619047619044,All workers,Occupation
-Taxi Drivers and Chauffeurs,775,614,161,0.18325682486901568,32000.0,35000.0,23000.0,-34.285714285714285,All workers,Occupation
-Teacher Assistants,3516,549,2967,0.8255087571344272,25000.0,30000.0,25000.0,-16.666666666666664,All workers,Occupation
-Technical Writers,146,59,87,0.6190000300117473,90000.0,100000.0,85000.0,-15.000000000000002,All workers,Occupation
-"Television, Video, and Motion Picture Camera Operators and Editors",193,146,47,0.23956479766643013,74000.0,76600.0,70000.0,-8.616187989556135,All workers,Occupation
-Tellers,524,85,439,0.8116370800292593,35000.0,39000.0,34000.0,-12.82051282051282,All workers,Occupation
-Tour and Travel Guides,111,62,49,0.3826384867919573,30000.0,30000.0,30000.0,0.0,All workers,Occupation
-Training and development managers,166,77,89,0.5318538411138611,85500.0,79000.0,88000.0,11.392405063291132,All workers,Occupation
-Training and development specialists,434,185,249,0.5641030012680135,67000.0,70000.0,65000.0,-7.14285714285714,All workers,Occupation
-Transportation security screeners,138,85,53,0.39076718479442224,50000.0,50000.0,50000.0,0.0,All workers,Occupation
-"Transportation, Storage, and Distribution Managers",937,723,214,0.22863344314514014,60000.0,60000.0,53278.0,-11.203333333333331,All workers,Occupation
-Urban and Regional Planners,98,48,50,0.5558224327413507,80000.0,80000.0,80000.0,0.0,All workers,Occupation
-Veterinarians,195,57,138,0.7247338044829822,114000.0,145000.0,110000.0,-24.13793103448276,All workers,Occupation
-Veterinary assistants and laboratory animal caretakers,130,33,97,0.7399183765276868,33000.0,40000.0,30000.0,-25.0,All workers,Occupation
-Waiters and Waitresses,2755,822,1933,0.6633953916655457,26000.0,30000.0,25000.0,-16.666666666666664,All workers,Occupation
-Web Developers,329,210,119,0.3691504563831099,80000.0,80000.0,80000.0,0.0,All workers,Occupation
-"Weighers, Measurers, Checkers, and Samplers, Recordkeeping",187,94,93,0.45608048905235865,45600.0,50000.0,40000.0,-19.999999999999996,All workers,Occupation
-"Welding, Soldering, and Brazing Workers",1504,1426,78,0.051575345506909454,50000.0,50000.0,45000.0,-9.999999999999998,All workers,Occupation
-"Wholesale and Retail Buyers, Except Farm Products",406,181,225,0.5610148448434863,47200.0,50000.0,45000.0,-9.999999999999998,All workers,Occupation
-Writers and Authors,325,143,182,0.5563674493831344,75000.0,75000.0,75000.0,0.0,All workers,Occupation
-"12th grade, no diploma",3516,2129,1387,0.3850999276182242,34000.0,38000.0,27040.0,-28.84210526315789,All workers,Education
-"Associate's degree, academic program",24009,10714,13295,0.541664161232096,50000.0,60000.0,43000.0,-28.333333333333332,All workers,Education
-"Associate's degree, occupational/vocational program",17581,9074,8507,0.48380323682013443,50000.0,60000.0,41600.0,-30.666666666666664,All workers,Education
-Bachelor's degree,97487,47024,50463,0.5085196050530189,70000.0,80000.0,60000.0,-25.0,All workers,Education
-Doctorate degree,9612,4918,4694,0.49041496038990856,110000.0,125000.0,100000.0,-19.999999999999996,All workers,Education
-Grade 10,2958,1763,1195,0.3745609193060078,31000.0,37440.0,24024.0,-35.83333333333333,All workers,Education
-Grade 11,3770,2241,1529,0.38735564717603477,30000.0,37000.0,25000.0,-32.432432432432435,All workers,Education
-Grade 9,3223,1987,1236,0.37250326589702376,30000.0,35000.0,23502.0,-32.85142857142858,All workers,Education
-"Grades 1, 2, 3, or 4",1421,948,473,0.3180102392282335,29321.0,30000.0,22000.0,-26.66666666666667,All workers,Education
-Grades 5 or 6,3558,2279,1279,0.3317182002706832,30000.0,32000.0,23000.0,-28.125,All workers,Education
-Grades 7 or 8,3022,1932,1090,0.3449732672694393,30000.0,35000.0,25000.0,-28.57142857142857,All workers,Education
-High school diploma or equivalent,89939,52311,37628,0.407556562951662,40000.0,47000.0,34000.0,-27.6595744680851,All workers,Education
-Master's degree,47253,20230,27023,0.5672416209689704,85000.0,101000.0,73000.0,-27.722772277227726,All workers,Education
-None or preschool,577,361,216,0.3477069985685433,30000.0,32000.0,24000.0,-25.0,All workers,Education
-Professional school degree,5935,3001,2934,0.496750691015453,120000.0,140000.0,102000.0,-27.142857142857146,All workers,Education
-Some college but no degree,49896,25802,24094,0.4677852082948972,46000.0,54298.0,39000.0,-28.174150060775716,All workers,Education
-2019,55463,28252,27211,0.4796209170667533,49000.0,55000.0,42000.0,-23.636363636363633,All workers,Wage year
-2020,56609,29171,27438,0.47557811425690844,50000.0,55000.0,43000.0,-21.818181818181813,All workers,Wage year
-2021,52786,27238,25548,0.47606209096521634,50000.0,58000.0,45002.0,-22.410344827586204,All workers,Wage year
-2022,50919,26231,24688,0.4738651699623096,55000.0,60000.0,50000.0,-16.666666666666664,All workers,Wage year
-2023,50763,26074,24689,0.4786297536658524,57160.0,65000.0,50000.0,-23.076923076923073,All workers,Wage year
-2024,50168,25730,24438,0.4767235791303678,60000.0,67289.0,52000.0,-22.721395770482545,All workers,Wage year
-2025,47049,24018,23031,0.4848177475662589,61200.0,70000.0,55000.0,-21.42857142857143,All workers,Wage year
+25–34,4310,3211,1099,0.2522637300594953,90000,90000,90000,0.0,Technology,Age band
+35–44,4589,3529,1060,0.22757872011305905,105000,110000,95000,-13.636363636363635,Technology,Age band
+45–54,3338,2553,785,0.23816345515947115,108827,115000,93000,-19.130434782608695,Technology,Age band
+55–64,2143,1540,603,0.2763485916893021,108000,112453,92000,-18.188043004633048,Technology,Age band
+Computer Programmers,1008,797,211,0.20252224549244688,98000,100000,90000,-9.999999999999998,Technology,Occupation
+Computer Support Specialists,1703,1200,503,0.2822017528741096,70000,72000,66000,-8.333333333333337,Technology,Occupation
+Computer Systems Analysts,1308,783,525,0.3935063359188618,87000,88000,85000,-3.409090909090906,Technology,Occupation
+"Computer occupations, all other",2589,1918,671,0.25510026003797076,80000,82000,75000,-8.536585365853655,Technology,Occupation
+Database Administrators,344,223,121,0.3565158362363997,105000,115000,83000,-27.826086956521735,Technology,Occupation
+Information security analysts,526,450,76,0.14574624391529725,120000,120002,113000,-5.834902751620808,Technology,Occupation
+Network and Computer Systems Administrators,565,462,103,0.1853065473793455,90000,90000,78000,-13.33333333333333,Technology,Occupation
+"Software Developers, Applications and Systems Software",5653,4481,1172,0.2126165301190683,120500,125000,113000,-9.599999999999998,Technology,Occupation
+Web Developers,329,210,119,0.3691504563831099,80000,80000,80000,0.0,Technology,Occupation
+"Associate's degree, academic program",835,661,174,0.18513841353966576,75000,75000,65000,-13.33333333333333,Technology,Education
+"Associate's degree, occupational/vocational program",401,325,76,0.18732985934007954,76000,80000,55000,-31.25,Technology,Education
+Bachelor's degree,7010,5314,1696,0.24506498345343172,100000,106000,90000,-15.094339622641506,Technology,Education
+Doctorate degree,300,233,67,0.22244449979577033,150000,150000,140000,-6.666666666666665,Technology,Education
+High school diploma or equivalent,845,652,193,0.20213176531530738,72000,75000,55000,-26.66666666666667,Technology,Education
+Master's degree,3613,2566,1047,0.2932319184636538,120000,128000,108000,-15.625,Technology,Education
+Some college but no degree,1258,989,269,0.2015971270838027,75000,75000,68000,-9.333333333333337,Technology,Education
+2019,2106,1585,521,0.24094507983868385,85000,88741,80000,-9.850012959060638,Technology,Wage year
+2020,2108,1601,507,0.23758861662641567,95000,99999,84000,-15.999159991599921,Technology,Wage year
+2021,2046,1532,514,0.25270258694037045,100000,100000,90000,-9.999999999999998,Technology,Wage year
+2022,2101,1576,525,0.2533415145064234,100000,105000,89481,-14.780000000000005,Technology,Wage year
+2023,2073,1580,493,0.24121686591068395,105002,113000,90000,-20.353982300884955,Technology,Wage year
+2024,2032,1495,537,0.2589602740118686,110000,112000,100000,-10.71428571428571,Technology,Wage year
+2025,1914,1464,450,0.23414518229626147,115000,115000,112000,-2.608695652173909,Technology,Wage year
+25–34,92625,47687,44938,0.47796101024148785,46000,50000,43000,-14.000000000000002,Non-technology,Age band
+35–44,102270,51415,50855,0.48254670238395936,56000,62000,50000,-19.354838709677423,Non-technology,Age band
+45–54,87483,43457,44026,0.49739671331558655,60000,65770,50000,-23.977497339212405,Non-technology,Age band
+55–64,66999,33322,33677,0.5002617901879346,55000,64750,48000,-25.86872586872587,Non-technology,Age band
+Accountants and Auditors,4077,1470,2607,0.6199897400469506,75000,85000,70000,-17.647058823529417,Non-technology,Occupation
+Actors,66,36,30,0.4043536527135356,25000,30000,25000,-16.666666666666664,Non-technology,Occupation
+Actuaries,74,39,35,0.42872336080250073,125000,130000,120000,-7.692307692307687,Non-technology,Occupation
+Administrative Services Managers,542,325,217,0.4113624320308191,75000,80000,63000,-21.250000000000004,Non-technology,Occupation
+Advertising Sales Agents,271,129,142,0.540614757378583,79000,79000,75000,-5.063291139240511,Non-technology,Occupation
+Advertising and Promotions Managers,118,56,62,0.5383313591844776,98000,120000,85000,-29.166666666666664,Non-technology,Occupation
+Aerospace Engineers,390,334,56,0.13862153920025122,115000,115722,100000,-13.58600784639049,Non-technology,Occupation
+"Agents and Business Managers of Artists, Performers, and Athletes",88,39,49,0.47189536555374906,68000,80000,61000,-23.750000000000004,Non-technology,Occupation
+Agricultural and Food Science Technicians,120,68,52,0.4543596097029032,53000,53670,50752,-5.436929383268119,Non-technology,Occupation
+Agricultural and Food Scientists,77,44,33,0.44814530666007074,87000,100000,79000,-20.999999999999996,Non-technology,Occupation
+Aircraft Pilots and Flight Engineers,539,488,51,0.07195056002985532,150000,150000,112000,-25.33333333333333,Non-technology,Occupation
+Appraisers and Assessors of Real Estate,140,81,59,0.36940011793760175,60000,70000,50000,-28.57142857142857,Non-technology,Occupation
+"Architects, Except Naval",473,315,158,0.33020537386618476,93000,95000,85000,-10.526315789473683,Non-technology,Occupation
+Architectural and Engineering Managers,560,487,73,0.14215367694586564,150000,150000,160000,6.666666666666665,Non-technology,Occupation
+"Archivists, Curators, and Museum Technicians",214,78,136,0.677839255591124,54000,60000,53968,-10.053333333333336,Non-technology,Occupation
+Artists and Related Workers,285,149,136,0.49281127620331633,60000,64000,55000,-14.0625,Non-technology,Occupation
+"Athletes, Coaches, Umpires, and Related Workers",518,323,195,0.3743316875625621,42000,47000,35000,-25.531914893617024,Non-technology,Occupation
+Automotive Service Technicians and Mechanics,1830,1786,44,0.023144643039620202,49998,49100,50000,1.8329938900203624,Non-technology,Occupation
+"Baggage Porters, Bellhops, and Concierges",174,118,56,0.27179995109995103,36000,39600,27000,-31.818181818181824,Non-technology,Occupation
+"Bailiffs, Correctional Officers, and Jailers",906,664,242,0.2751256651954918,60000,65000,50000,-23.076923076923073,Non-technology,Occupation
+Bakers,483,175,308,0.6330818804853459,28000,30000,26500,-11.66666666666667,Non-technology,Occupation
+Barbers,139,101,38,0.25258469862154165,34500,30000,41000,36.66666666666667,Non-technology,Occupation
+Bartenders,939,445,494,0.5128479835049582,30000,35000,28000,-19.999999999999996,Non-technology,Occupation
+Bill and Account Collectors,260,75,185,0.6952004231951773,45000,44000,46000,4.545454545454541,Non-technology,Occupation
+Billing and Posting Clerks,1244,128,1116,0.8849497666349198,40000,45000,40000,-11.111111111111116,Non-technology,Occupation
+Biological Scientists,357,177,180,0.5539729398738491,74000,75000,72000,-4.0000000000000036,Non-technology,Occupation
+Biological Technicians,76,38,38,0.5573118274671425,55000,57426,51000,-11.190053285968027,Non-technology,Occupation
+"Bookkeeping, Accounting, and Auditing Clerks",2749,343,2406,0.8636986911482787,45000,52000,45000,-13.461538461538458,Non-technology,Occupation
+Budget Analysts,166,64,102,0.5983357403400047,93000,90000,95000,5.555555555555558,Non-technology,Occupation
+Bus Drivers,1185,524,661,0.5265577937728941,33501,40000,29000,-27.500000000000004,Non-technology,Occupation
+"Business Operations Specialists, All Other",1333,501,832,0.6272954969209901,70000,80000,62000,-22.499999999999996,Non-technology,Occupation
+"Butchers and Other Meat, Poultry, and Fish Processing Workers",662,493,169,0.21588213445335966,37500,40000,31000,-22.499999999999996,Non-technology,Occupation
+Carpenters,2404,2329,75,0.03486186001749575,41000,41000,46000,12.195121951219523,Non-technology,Occupation
+Cashiers,3741,799,2942,0.7598309516016226,23956,25000,22440,-10.240000000000006,Non-technology,Occupation
+Chefs and Head Cooks,1144,865,279,0.23061378217196168,40000,41000,40000,-2.4390243902439046,Non-technology,Occupation
+Chemical Engineers,193,155,38,0.18827603897512227,115000,120000,91000,-24.16666666666667,Non-technology,Occupation
+Chemical Technicians,125,84,41,0.3187039026829939,60000,68000,60000,-11.764705882352944,Non-technology,Occupation
+Chemists and Materials Scientists,243,147,96,0.40739696645649365,90000,101000,82000,-18.811881188118807,Non-technology,Occupation
+Chief executives and legislators,3578,2326,1252,0.3372821249951513,165000,180000,140000,-22.22222222222222,Non-technology,Occupation
+Childcare Workers,1465,69,1396,0.9494203055602819,23330,30000,23040,-23.2,Non-technology,Occupation
+Civil Engineers,1206,1019,187,0.17026989627647804,100000,100000,84000,-16.000000000000004,Non-technology,Occupation
+"Claims Adjusters, Appraisers, Examiners, and Investigators",859,330,529,0.6021820419120295,62000,72000,55000,-23.611111111111114,Non-technology,Occupation
+Cleaners of Vehicles and Equipment,612,469,143,0.20627001397943331,30000,30000,28000,-6.666666666666665,Non-technology,Occupation
+Clergy,1019,812,207,0.21113539438406603,53000,55000,45000,-18.181818181818176,Non-technology,Occupation
+Clinical Laboratory Technologists and Technicians,883,228,655,0.7414239633546682,55000,60000,55000,-8.333333333333337,Non-technology,Occupation
+"Combined Food Preparation and Serving Workers, Including Fast Food",696,209,487,0.6791671290447002,23000,25000,22000,-12.0,Non-technology,Occupation
+"Compensation, benefits, and job analysis specialists",185,51,134,0.7256254720206556,55000,65000,55000,-15.384615384615385,Non-technology,Occupation
+Compliance Officers,910,410,500,0.5264808715110265,75000,72500,75000,3.4482758620689724,Non-technology,Occupation
+Computer Hardware Engineers,213,180,33,0.1725370104360024,120000,131000,105000,-19.84732824427481,Non-technology,Occupation
+Computer and Information Systems Managers,2054,1500,554,0.2678189042523169,120000,125000,107000,-14.400000000000002,Non-technology,Occupation
+"Computer, Automated Teller, and Office Machine Repairers",380,326,54,0.1311561703769193,54000,54000,50000,-7.4074074074074066,Non-technology,Occupation
+Construction Laborers,4546,4335,211,0.04208137613845027,40000,40000,37000,-7.499999999999996,Non-technology,Occupation
+Construction Managers,1988,1796,192,0.09532838172232494,82000,84500,70000,-17.159763313609467,Non-technology,Occupation
+"Construction equipment operators except paving, surfacing, and tamping equipment operators",1106,1074,32,0.028764313555438015,54000,54000,40000,-25.92592592592593,Non-technology,Occupation
+Cooks,4263,2172,2091,0.4536561521890741,25000,28000,22100,-21.071428571428573,Non-technology,Occupation
+Correspondence clerks and order clerks,198,84,114,0.5909998310036264,40000,50000,38000,-24.0,Non-technology,Occupation
+Cost Estimators,334,261,73,0.2262512161822319,75000,76000,65000,-14.473684210526317,Non-technology,Occupation
+Counselors,2459,593,1866,0.7528133091958432,55000,53000,55000,3.7735849056603765,Non-technology,Occupation
+Counter and Rental Clerks,133,73,60,0.4322946346817525,35500,40000,32000,-19.999999999999996,Non-technology,Occupation
+Couriers and Messengers,1435,1064,371,0.23524143963477648,35000,40000,25000,-37.5,Non-technology,Occupation
+"Court, Municipal, and License Clerks",232,43,189,0.8128937045318293,49500,55000,47000,-14.54545454545455,Non-technology,Occupation
+Credit Analysts,93,44,49,0.5146494751244308,65000,70000,60000,-14.28571428571429,Non-technology,Occupation
+"Credit Authorizers, Checkers, and Clerks",94,30,64,0.6942428307695916,54500,70000,49000,-30.000000000000004,Non-technology,Occupation
+Credit Counselors and Loan Officers,1058,451,607,0.5534152389150947,70000,84000,60000,-28.57142857142857,Non-technology,Occupation
+Crossing Guards,104,52,52,0.4997663967984207,22000,31500,14000,-55.55555555555556,Non-technology,Occupation
+Customer Service Representatives,5727,1809,3918,0.6621697926026977,40000,46000,39500,-14.130434782608692,Non-technology,Occupation
+Data Entry Keyers,525,115,410,0.7740885212208716,40000,50000,40000,-19.999999999999996,Non-technology,Occupation
+Dental Assistants,735,40,695,0.9371430549383126,39000,40960,38000,-7.2265625,Non-technology,Occupation
+Dentists,263,141,122,0.4862864040624389,155000,170000,150000,-11.764705882352944,Non-technology,Occupation
+Designers,1842,884,958,0.5289167760786935,60000,70000,55000,-21.42857142857143,Non-technology,Occupation
+Detectives and Criminal Investigators,463,323,140,0.2979727128240019,95000,100000,80000,-19.999999999999996,Non-technology,Occupation
+Diagnostic Related Technologists and Technicians,1374,408,966,0.7031648052958603,70000,80000,65000,-18.75,Non-technology,Occupation
+"Directors, Religious Activities and Education",162,54,108,0.622897137887872,39000,60000,32800,-45.333333333333336,Non-technology,Occupation
+Dishwashers,418,301,117,0.23433618268224976,20000,20500,19200,-6.341463414634141,Non-technology,Occupation
+Dispatchers,700,285,415,0.5688462947234776,48600,52000,44369,-14.675000000000004,Non-technology,Occupation
+"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",153,63,90,0.5496757917263486,33063,50000,25000,-50.0,Non-technology,Occupation
+Drafters,342,265,77,0.20263746426632243,64000,67000,59000,-11.940298507462687,Non-technology,Occupation
+Driver/Sales Workers and Truck Drivers,8215,7598,617,0.07031510097660082,50000,51500,35000,-32.03883495145631,Non-technology,Occupation
+Economists,157,101,56,0.37632005368313104,113000,125000,113000,-9.599999999999998,Non-technology,Occupation
+Editors,217,84,133,0.5862481093091049,70000,78000,60000,-23.076923076923073,Non-technology,Occupation
+Education Administrators,2932,942,1990,0.6882089866598103,78000,92000,71000,-22.826086956521742,Non-technology,Occupation
+Electrical and Electronics Engineers,749,677,72,0.09954888290705817,110000,110000,100000,-9.090909090909093,Non-technology,Occupation
+"Electrical, Electronics, and Electromechanical Assemblers",286,142,144,0.48265701030628155,37500,39000,34000,-12.82051282051282,Non-technology,Occupation
+Electricians,2244,2179,65,0.02921443548324464,64000,65000,48000,-26.15384615384615,Non-technology,Occupation
+Elementary and Middle School Teachers,10345,2104,8241,0.7903703046870659,58000,61000,56000,-8.196721311475407,Non-technology,Occupation
+"Eligibility Interviewers, Government Programs",219,48,171,0.7315754192857733,48000,55000,45000,-18.181818181818176,Non-technology,Occupation
+Emergency Medical Technicians and Paramedics,613,424,189,0.31077865171442204,58240,62000,50000,-19.354838709677423,Non-technology,Occupation
+"Engineering Technicians, Except Drafters",1125,936,189,0.15388235428873825,65000,68000,55079,-19.001470588235293,Non-technology,Occupation
+Environmental Engineers,91,59,32,0.4102808669112552,100000,95000,102000,7.36842105263158,Non-technology,Occupation
+Environmental Scientists and Geoscientists,222,136,86,0.44817476477406626,82000,87000,78000,-10.344827586206895,Non-technology,Occupation
+"Farmers, Ranchers, and Other Agricultural Managers",434,332,102,0.2662653979238353,48000,50000,45000,-9.999999999999998,Non-technology,Occupation
+File Clerks,387,76,311,0.786512259884298,40000,41000,40000,-2.4390243902439046,Non-technology,Occupation
+Financial Analysts,851,462,389,0.4293300116585548,95000,100214,85000,-15.18151156525036,Non-technology,Occupation
+Financial Managers,3868,1664,2204,0.5536698637356899,93000,120000,77000,-35.83333333333333,Non-technology,Occupation
+"Financial Specialists, All Other",240,88,152,0.6690143885310836,75000,115000,63000,-45.21739130434783,Non-technology,Occupation
+"Financial clerks, all other",334,132,202,0.577287215796751,65000,85000,50000,-41.17647058823529,Non-technology,Occupation
+Firefighters,888,846,42,0.0446521742888406,81000,85000,61000,-28.235294117647058,Non-technology,Occupation
+First-Line Supervisors of Construction Trades and Extraction Workers,1860,1800,60,0.03741263893764653,73000,74000,60000,-18.918918918918916,Non-technology,Occupation
+First-Line Supervisors of Correctional Officers,160,111,49,0.3733591356848748,69000,70000,61000,-12.857142857142856,Non-technology,Occupation
+First-Line Supervisors of Food Preparation and Serving Workers,1153,470,683,0.565361329915644,35000,40000,32000,-19.999999999999996,Non-technology,Occupation
+First-Line Supervisors of Housekeeping and Janitorial Workers,575,320,255,0.438019596865228,45000,50000,35000,-30.000000000000004,Non-technology,Occupation
+"First-Line Supervisors of Mechanics, Installers, and Repairers",753,712,41,0.06144974471933068,73000,75000,56000,-25.33333333333333,Non-technology,Occupation
+First-Line Supervisors of Non-Retail Sales Workers,2358,1460,898,0.39170230865545796,72500,75900,65000,-14.361001317523058,Non-technology,Occupation
+First-Line Supervisors of Office and Administrative Support Workers,3558,1053,2505,0.6935319850317924,55000,65000,52700,-18.92307692307692,Non-technology,Occupation
+First-Line Supervisors of Personal Service Workers,254,91,163,0.6351110565722173,48926,50000,46000,-7.9999999999999964,Non-technology,Occupation
+First-Line Supervisors of Police and Detectives,307,265,42,0.1292526266042285,100000,102000,80000,-21.568627450980394,Non-technology,Occupation
+First-Line Supervisors of Production and Operating Workers,2216,1760,456,0.2080353166420363,64172,70000,45000,-35.71428571428571,Non-technology,Occupation
+"First-Line Supervisors of Protective Service Workers, All Other",224,160,64,0.2838728609113375,63000,68000,45000,-33.82352941176471,Non-technology,Occupation
+First-Line Supervisors of Retail Sales Workers,6678,3474,3204,0.46803998702826727,50000,56000,44000,-21.42857142857143,Non-technology,Occupation
+Flight Attendants,256,65,191,0.7461660243433901,56000,65000,50000,-23.076923076923073,Non-technology,Occupation
+Food Batchmakers,217,105,112,0.5279728254524707,35000,40000,26000,-35.0,Non-technology,Occupation
+Food Preparation Workers,1621,584,1037,0.5710821082900844,25000,27696,23800,-14.06701328711727,Non-technology,Occupation
+"Food Servers, Nonrestaurant",386,100,286,0.7236830994003703,26000,33000,25000,-24.242424242424242,Non-technology,Occupation
+Food Service Managers,2134,1051,1083,0.4851609268879201,42500,50000,38000,-24.0,Non-technology,Occupation
+"Food processing workers, all other",380,232,148,0.3791644584818273,40000,40000,32500,-18.75,Non-technology,Occupation
+Fundraisers,265,60,205,0.7767783505190999,70000,67000,70800,5.671641791044779,Non-technology,Occupation
+Gaming Services Workers,228,107,121,0.482700425408657,40000,40000,40000,0.0,Non-technology,Occupation
+General and Operations Managers,3382,2173,1209,0.3533655776122045,80000,90000,70000,-22.22222222222222,Non-technology,Occupation
+"Graders and Sorters, Agricultural Products",138,39,99,0.6766868383801564,26000,30000,25000,-16.666666666666664,Non-technology,Occupation
+Grounds Maintenance Workers,2150,1975,175,0.07959267348839416,30000,30240,20802,-31.210317460317462,Non-technology,Occupation
+"Hairdressers, Hairstylists, and Cosmetologists",886,76,810,0.8893539156347583,30000,31000,30000,-3.2258064516129004,Non-technology,Occupation
+Health Practitioner Support Technologists and Technicians,1793,349,1444,0.78964514566973,40000,43680,38000,-13.003663003663002,Non-technology,Occupation
+"Healthcare support workers, all other, including medical equipment preparers",488,156,332,0.6763618622533393,45000,53000,40000,-24.52830188679245,Non-technology,Occupation
+Helpers--Production Workers,91,54,37,0.38728198340985903,30000,30000,30000,0.0,Non-technology,Occupation
+"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop",192,30,162,0.8274192446517101,22000,30000,21000,-30.000000000000004,Non-technology,Occupation
+"Hotel, Motel, and Resort Desk Clerks",182,50,132,0.7018810176724478,27000,31000,25000,-19.354838709677423,Non-technology,Occupation
+Human Resources Managers,891,228,663,0.7501295342011937,95000,102740,91992,-10.46135876970995,Non-technology,Occupation
+Human Resources Workers,2478,584,1894,0.7723055084664777,67000,75000,65000,-13.33333333333333,Non-technology,Occupation
+"Human resources assistants, except payroll and timekeeping",199,40,159,0.8150977208838162,52000,52000,51500,-0.9615384615384581,Non-technology,Occupation
+"Industrial Engineers, including Health and Safety",658,520,138,0.20736583877697753,95000,95000,92000,-3.157894736842104,Non-technology,Occupation
+Industrial Production Managers,837,647,190,0.2283380050940191,90000,89000,92000,3.370786516853941,Non-technology,Occupation
+Industrial Truck and Tractor Operators,1490,1319,171,0.10966876141750392,40000,40000,42000,5.000000000000004,Non-technology,Occupation
+Industrial and Refractory Machinery Mechanics,1080,1037,43,0.041377812763148475,60000,60000,50000,-16.666666666666664,Non-technology,Occupation
+"Information and Record Clerks, All Other",271,68,203,0.6950770107695133,48000,60000,41000,-31.666666666666664,Non-technology,Occupation
+"Inspectors, Testers, Sorters, Samplers, and Weighers",2076,1240,836,0.3962914212154257,50000,55000,41280,-24.94545454545455,Non-technology,Occupation
+Insurance Claims and Policy Processing Clerks,699,120,579,0.8284802277064558,45000,47000,45000,-4.255319148936165,Non-technology,Occupation
+Insurance Sales Agents,1321,534,787,0.5926627111299391,58001,80000,50000,-37.5,Non-technology,Occupation
+Insurance Underwriters,290,111,179,0.6144805663047579,80000,90000,75000,-16.666666666666664,Non-technology,Occupation
+"Interviewers, Except Eligibility and Loan",450,91,359,0.7611200202699226,38000,35000,39000,11.428571428571432,Non-technology,Occupation
+Janitors and Building Cleaners,5167,3138,2029,0.37010415317829454,30000,35000,24000,-31.428571428571427,Non-technology,Occupation
+Jewelers and Precious Stone and Metal Workers,76,35,41,0.5242837707481864,40000,42000,32000,-23.809523809523814,Non-technology,Occupation
+"Laborers and Freight, Stock, and Material Movers, Hand",4576,3455,1121,0.22952709199265978,35000,36000,30000,-16.666666666666664,Non-technology,Occupation
+Laundry and Dry-Cleaning Workers,301,60,241,0.7657520959285122,24500,32000,23000,-28.125,Non-technology,Occupation
+"Lawyers, and judges, magistrates, and other judicial workers",2815,1480,1335,0.475826477533591,150000,163000,130000,-20.24539877300614,Non-technology,Occupation
+Librarians,486,82,404,0.8222629157730479,51000,54000,50000,-7.4074074074074066,Non-technology,Occupation
+Licensed Practical and Licensed Vocational Nurses,1523,151,1372,0.8911388728960443,49968,54000,48000,-11.111111111111116,Non-technology,Occupation
+"Lifeguards and Other Recreational, and All Other Protective Service Workers",159,75,84,0.5302337697673843,32000,48000,22000,-54.16666666666667,Non-technology,Occupation
+Loan Interviewers and Clerks,311,73,238,0.7091899592263824,53000,55000,50000,-9.090909090909093,Non-technology,Occupation
+Lodging Managers,260,128,132,0.5312537127219812,51500,60000,50000,-16.666666666666664,Non-technology,Occupation
+Logisticians,437,266,171,0.38776499658123026,65000,65000,62000,-4.61538461538461,Non-technology,Occupation
+"Machine tool cutting setters, operators, and tenders, metal and plastic",254,211,43,0.16179946874878348,43680,45000,40000,-11.111111111111116,Non-technology,Occupation
+Machinists,764,722,42,0.057465777648276095,55000,56000,45000,-19.64285714285714,Non-technology,Occupation
+Maids and housekeeping cleaners,3406,351,3055,0.8934300460903015,22500,30000,22000,-26.66666666666667,Non-technology,Occupation
+"Mail Clerks and Mail Machine Operators, Except Postal Service",126,55,71,0.5102224696977506,34000,34000,37000,8.823529411764696,Non-technology,Occupation
+"Maintenance and Repair Workers, General",1787,1703,84,0.04539109285200146,50000,52000,44089,-15.213461538461537,Non-technology,Occupation
+Management Analysts,2154,1150,1004,0.45822048285318184,98000,103000,87000,-15.533980582524276,Non-technology,Occupation
+Market Research Analysts and Marketing Specialists,973,375,598,0.6400088820095057,80000,92000,76000,-17.391304347826086,Non-technology,Occupation
+Marketing and Sales Managers,2879,1517,1362,0.47171229619711397,97000,120000,82500,-31.25,Non-technology,Occupation
+Massage Therapists,265,55,210,0.7712502891123951,36000,40000,35000,-12.5,Non-technology,Occupation
+Mechanical Engineers,996,921,75,0.07362691097308628,103000,104000,93000,-10.576923076923073,Non-technology,Occupation
+Medical Assistants,1553,146,1407,0.9054277124189463,38000,50000,37000,-26.0,Non-technology,Occupation
+Medical Records and Health Information Technicians,583,39,544,0.9216072206298774,46000,45000,46000,2.2222222222222143,Non-technology,Occupation
+Medical and Health Services Managers,2222,556,1666,0.7529428132421838,80000,106000,74000,-30.188679245283023,Non-technology,Occupation
+"Medical scientists, and life scientists, all other",394,182,212,0.5372042379828353,90000,90000,90000,0.0,Non-technology,Occupation
+"Medical, Dental, and Ophthalmic Laboratory Technicians",154,75,79,0.46206305804302467,41000,47500,32000,-32.631578947368425,Non-technology,Occupation
+"Meeting, Convention, and Event Planners",364,102,262,0.7107573879962601,55000,56000,54000,-3.57142857142857,Non-technology,Occupation
+"Military, Rank Not Specified",2111,1876,235,0.11114855040518147,60000,60000,60000,0.0,Non-technology,Occupation
+Miscellaneous Assemblers and Fabricators,2385,1473,912,0.36988078724841833,40000,44238,35000,-20.88249920882499,Non-technology,Occupation
+Miscellaneous Entertainment Attendants and Related Workers,240,111,129,0.49198914441621255,30000,35000,28000,-19.999999999999996,Non-technology,Occupation
+Miscellaneous Health Technologists and Technicians,331,130,201,0.6168430075578294,45000,51000,40000,-21.568627450980394,Non-technology,Occupation
+Miscellaneous Legal Support Workers,462,127,335,0.700530754188445,60000,90489,55000,-39.219131607156676,Non-technology,Occupation
+Miscellaneous Media and Communication Workers,238,68,170,0.7188399738266644,45000,49000,42000,-14.28571428571429,Non-technology,Occupation
+Miscellaneous Personal Appearance Workers,725,78,647,0.8936138771813471,26000,28000,25000,-10.71428571428571,Non-technology,Occupation
+"Miscellaneous agricultural workers, including animal breeders",2098,1567,531,0.25492030441746655,30000,31200,21080,-32.43589743589743,Non-technology,Occupation
+"Miscellaneous community and social service specialists, including health educators and community health workers",286,76,210,0.7350986321160673,50000,54000,48200,-10.74074074074074,Non-technology,Occupation
+"Miscellaneous engineers, including nuclear engineers",1669,1424,245,0.15570071723990295,110000,110000,102000,-7.272727272727275,Non-technology,Occupation
+"Miscellaneous food preparation and serving related workers, including dining room and cafeteria attendants and bartender helpers",451,175,276,0.5632033243971057,20000,23000,18000,-21.739130434782606,Non-technology,Occupation
+"Miscellaneous life, physical, and social science technicians, including social science research assistants",778,378,400,0.5305422552880263,59000,60000,57000,-5.000000000000004,Non-technology,Occupation
+"Miscellaneous managers, including funeral service managers and postmasters and mail superintendents",14107,7992,6115,0.43875085179674994,90000,100000,80000,-19.999999999999996,Non-technology,Occupation
+"Miscellaneous mathematical science occupations, including mathematicians and statisticians",968,541,427,0.4230356957594968,90000,100000,78000,-21.999999999999996,Non-technology,Occupation
+"Miscellaneous metal workers and plastic workers, including multiple machine tool setters",897,698,199,0.20293804041039307,44000,45000,35000,-22.22222222222222,Non-technology,Occupation
+"Miscellaneous office and administrative support workers, including desktop publishers",1541,367,1174,0.7628797284419174,50000,52000,48000,-7.692307692307687,Non-technology,Occupation
+"Miscellaneous production workers, including semiconductor processors",2978,2104,874,0.2844404435188097,42000,45639,35000,-23.31120313766735,Non-technology,Occupation
+"Miscellaneous social scientists, including survey researchers and sociologists",186,77,109,0.5947785149287483,80000,75000,85000,13.33333333333333,Non-technology,Occupation
+"Miscellaneous transportation workers, including bridge and lock tenders and traffic technicians",221,184,37,0.17489292803859263,75000,75000,47840,-36.21333333333333,Non-technology,Occupation
+"Morticians, undertakers, and funeral directors",80,48,32,0.44283625339060645,60000,65000,46000,-29.230769230769226,Non-technology,Occupation
+"Motor Vehicle Operators, All Other",315,233,82,0.24761318678808422,35000,39520,25000,-36.74089068825911,Non-technology,Occupation
+"Musicians, Singers, and Related Workers",154,100,54,0.3520181076332678,40000,50000,38000,-24.0,Non-technology,Occupation
+Natural Sciences Managers,94,46,48,0.5773308281430473,96000,116000,82000,-29.31034482758621,Non-technology,Occupation
+"News Analysts, Reporters and Correspondents",202,110,92,0.4238023832786618,70000,65000,70000,7.692307692307687,Non-technology,Occupation
+Nonfarm Animal Caretakers,355,83,272,0.772137062729468,32000,40000,30000,-25.0,Non-technology,Occupation
+Nurse practitioners and nurse midwives,801,87,714,0.8935984469992362,110000,120000,110000,-8.333333333333337,Non-technology,Occupation
+"Nursing, Psychiatric, and Home Health Aides",4645,512,4133,0.8835035527088405,31000,35000,30000,-14.28571428571429,Non-technology,Occupation
+Occupational Therapists,393,53,340,0.870472996522819,75000,80000,72000,-9.999999999999998,Non-technology,Occupation
+"Office Clerks, General",2939,439,2500,0.8297381896984346,40000,50000,38000,-24.0,Non-technology,Occupation
+Operations Research Analysts,469,211,258,0.5635356542135028,93000,100000,89000,-10.999999999999998,Non-technology,Occupation
+Optometrists,93,30,63,0.6936434165277964,135000,170000,120000,-29.411764705882348,Non-technology,Occupation
+"Other Education, Training, and Library Workers",431,83,348,0.8126839890493365,60600,65000,60000,-7.692307692307687,Non-technology,Occupation
+Other Healthcare Practitioners and Technical Occupations,430,196,234,0.5570872527740947,70000,70000,70000,0.0,Non-technology,Occupation
+Other Teachers and Instructors,1992,674,1318,0.6475581380596551,46500,60000,40000,-33.333333333333336,Non-technology,Occupation
+"Other therapists, including exercise physiologists",557,113,444,0.7901330888048864,55000,59800,53400,-10.70234113712375,Non-technology,Occupation
+Packaging and Filling Machine Operators and Tenders,681,292,389,0.5395299683020602,32500,35000,30000,-14.28571428571429,Non-technology,Occupation
+"Packers and Packagers, Hand",1357,500,857,0.5883859943358871,30000,31200,28000,-10.256410256410254,Non-technology,Occupation
+Painters and paperhangers,957,878,79,0.0798336425663559,35000,35000,29000,-17.14285714285714,Non-technology,Occupation
+Painting Workers,417,364,53,0.10480557940352965,50000,50000,39000,-21.999999999999996,Non-technology,Occupation
+Paralegals and Legal Assistants,1051,157,894,0.8608532871063093,55000,55000,55000,0.0,Non-technology,Occupation
+Parts Salespersons,296,248,48,0.14866402321215264,42000,42240,35000,-17.140151515151516,Non-technology,Occupation
+Payroll and Timekeeping Clerks,343,45,298,0.8435718763954274,50000,46500,50000,7.526881720430101,Non-technology,Occupation
+Personal Care Aides,3515,599,2916,0.8142895297072039,26000,30000,25002,-16.659999999999997,Non-technology,Occupation
+"Personal Care and Service Workers, All Other",172,58,114,0.6374676941896473,30000,36002,25000,-30.559413365924115,Non-technology,Occupation
+Personal Financial Advisors,1129,655,474,0.40385985517461387,100000,120000,77000,-35.83333333333333,Non-technology,Occupation
+Pharmacists,944,341,603,0.6575402008241049,123000,130000,120000,-7.692307692307687,Non-technology,Occupation
+Phlebotomists,295,41,254,0.8312042180102834,39000,39000,38000,-2.564102564102566,Non-technology,Occupation
+Photographers,195,123,72,0.3524637672762986,44000,52000,40000,-23.076923076923073,Non-technology,Occupation
+"Physical Scientists, All Other",1094,632,462,0.4230337038517016,90000,91000,84000,-7.692307692307687,Non-technology,Occupation
+Physical Therapist Assistants and Aides,210,70,140,0.6344756091295493,52000,60000,43000,-28.333333333333332,Non-technology,Occupation
+Physical Therapists,862,279,583,0.6814284424407376,77000,82000,75000,-8.536585365853655,Non-technology,Occupation
+Physician Assistants,462,136,326,0.7285031346637448,105000,129000,103000,-20.155038759689926,Non-technology,Occupation
+Physicians and Surgeons,2593,1427,1166,0.4519285656610548,200000,240000,180000,-25.0,Non-technology,Occupation
+Police officers,1954,1682,272,0.1512003295777957,80000,80000,70000,-12.5,Non-technology,Occupation
+Postal Service Clerks,253,100,153,0.6182200369166257,57000,59000,55000,-6.779661016949157,Non-technology,Occupation
+Postal Service Mail Carriers,919,569,350,0.3878155245745102,60000,60000,52513,-12.478333333333335,Non-technology,Occupation
+"Postal Service Mail Sorters, Processors, and Processing Machine Operators",155,64,91,0.5989004197993434,50000,58000,48000,-17.24137931034483,Non-technology,Occupation
+Postsecondary Teachers,3037,1448,1589,0.5185330359222857,80000,86600,70000,-19.16859122401847,Non-technology,Occupation
+Preschool and Kindergarten Teachers,1726,33,1693,0.9817984091900193,32520,50000,32000,-36.0,Non-technology,Occupation
+Printing Press Operators,305,225,80,0.2303315615026465,41000,45000,30000,-33.333333333333336,Non-technology,Occupation
+Private Detectives and Investigators,319,171,148,0.4496072600318857,65000,68500,62000,-9.48905109489051,Non-technology,Occupation
+Probation officers and correctional treatment specialists,229,112,117,0.5348696668976054,65000,71000,60000,-15.492957746478876,Non-technology,Occupation
+Procurement Clerks,106,50,56,0.4227504036560922,65000,70000,57000,-18.571428571428573,Non-technology,Occupation
+Producers and Directors,375,196,179,0.472317959414757,80000,75000,90000,19.999999999999996,Non-technology,Occupation
+"Production, Planning, and Expediting Clerks",546,305,241,0.4477466649657288,65000,70000,59771,-14.612857142857138,Non-technology,Occupation
+"Property, Real Estate, and Community Association Managers",1343,550,793,0.5828318783465278,60000,70000,57000,-18.571428571428573,Non-technology,Occupation
+Psychologists,397,68,329,0.8423568106437049,79000,93500,75000,-19.786096256684495,Non-technology,Occupation
+Public Relations Specialists,387,146,241,0.6672641550264709,94997,100002,89000,-11.001779964400715,Non-technology,Occupation
+Public Relations and Fundraising Managers,398,137,261,0.688357997237298,85000,100000,82000,-18.000000000000004,Non-technology,Occupation
+"Purchasing Agents, Except Wholesale, Retail, and Farm Products",699,327,372,0.5446015733729498,65720,73000,60000,-17.808219178082197,Non-technology,Occupation
+Purchasing Managers,631,339,292,0.4702929122205283,90000,100000,84000,-16.000000000000004,Non-technology,Occupation
+Radio and Telecommunications Equipment Installers and Repairers,327,289,38,0.1280098903326177,65000,67300,50000,-25.705794947994054,Non-technology,Occupation
+Real Estate Brokers and Sales Agents,1451,595,856,0.5790910966640656,65000,80000,60000,-25.0,Non-technology,Occupation
+Receptionists and Information Clerks,2758,277,2481,0.8892575789316614,34084,37500,33000,-12.0,Non-technology,Occupation
+Recreation and Fitness Workers,647,217,430,0.626517992633355,31200,40000,30000,-25.0,Non-technology,Occupation
+Refuse and Recyclable Material Collectors,257,218,39,0.12384997849141394,35000,36000,32000,-11.111111111111116,Non-technology,Occupation
+Registered Nurses,9665,1176,8489,0.8732337010309418,75000,85002,72000,-15.29611067974871,Non-technology,Occupation
+"Religious Workers, All Other",156,51,105,0.6608932224531044,35000,48000,34000,-29.166666666666664,Non-technology,Occupation
+Reservation and Transportation Ticket Agents and Travel Clerks,244,108,136,0.528085337647147,45000,50000,38000,-24.0,Non-technology,Occupation
+Respiratory Therapists,268,79,189,0.6577632682066754,65000,70000,61000,-12.857142857142856,Non-technology,Occupation
+Retail Salespersons,4808,2595,2213,0.4412946069429536,35000,45000,28000,-37.77777777777778,Non-technology,Occupation
+"Sales Representatives, Services, All Other",1431,976,455,0.30937997786617627,80000,85000,70000,-17.647058823529417,Non-technology,Occupation
+"Sales Representatives, Wholesale and Manufacturing",2863,2057,806,0.29241290025286387,78000,85000,64000,-24.705882352941178,Non-technology,Occupation
+"Sales and Related Workers, All Other",728,329,399,0.5404432189808482,50000,65000,37900,-41.69230769230769,Non-technology,Occupation
+Secondary School Teachers,2719,1118,1601,0.5860035819513026,60700,65000,60000,-7.692307692307687,Non-technology,Occupation
+Secretaries and Administrative Assistants,5951,414,5537,0.9230277579682881,45000,55000,45000,-18.181818181818176,Non-technology,Occupation
+"Securities, Commodities, and Financial Services Sales Agents",409,300,109,0.24765684804553303,115000,120000,90000,-25.0,Non-technology,Occupation
+Security Guards and Gaming Surveillance Officers,1961,1494,467,0.22684152180163505,38000,38000,36000,-5.263157894736848,Non-technology,Occupation
+Sewing Machine Operators,289,97,192,0.6543829197051982,28000,30000,27001,-9.996666666666664,Non-technology,Occupation
+"Shipping, Receiving, and Traffic Clerks",1386,888,498,0.3481557084944072,39000,40000,35000,-12.5,Non-technology,Occupation
+Social Workers,2335,395,1940,0.8300415304102113,55000,55000,55000,0.0,Non-technology,Occupation
+Social and Community Service Managers,1359,367,992,0.7389115191109182,65000,75000,63000,-16.000000000000004,Non-technology,Occupation
+Social and human service assistants,629,111,518,0.7916863444610008,45000,50000,43000,-14.000000000000002,Non-technology,Occupation
+Special Education Teachers,1005,148,857,0.8553568349181906,56000,60000,55000,-8.333333333333337,Non-technology,Occupation
+Statistical Assistants,95,47,48,0.4821392163847253,75000,90000,65000,-27.77777777777778,Non-technology,Occupation
+Stock Clerks and Order Fillers,3165,1851,1314,0.38471630279360475,30000,32000,29000,-9.375,Non-technology,Occupation
+Supervisors of Transportation and Material Moving Workers,848,619,229,0.274480839218471,60000,64000,48000,-25.0,Non-technology,Occupation
+"Tax Examiners and Collectors, and Revenue Agents",157,57,100,0.597563110706675,62500,75000,58000,-22.666666666666668,Non-technology,Occupation
+Tax Preparers,189,56,133,0.6064931302196521,57000,63000,44700,-29.047619047619044,Non-technology,Occupation
+Taxi Drivers and Chauffeurs,775,614,161,0.18325682486901568,32000,35000,23000,-34.285714285714285,Non-technology,Occupation
+Teacher Assistants,3516,549,2967,0.8255087571344272,25000,30000,25000,-16.666666666666664,Non-technology,Occupation
+Technical Writers,146,59,87,0.6190000300117473,90000,100000,85000,-15.000000000000002,Non-technology,Occupation
+"Television, Video, and Motion Picture Camera Operators and Editors",193,146,47,0.23956479766643013,74000,76600,70000,-8.616187989556135,Non-technology,Occupation
+Tellers,524,85,439,0.8116370800292593,35000,39000,34000,-12.82051282051282,Non-technology,Occupation
+Tour and Travel Guides,111,62,49,0.3826384867919573,30000,30000,30000,0.0,Non-technology,Occupation
+Training and development managers,166,77,89,0.5318538411138611,85500,79000,88000,11.392405063291132,Non-technology,Occupation
+Training and development specialists,434,185,249,0.5641030012680135,67000,70000,65000,-7.14285714285714,Non-technology,Occupation
+Transportation security screeners,138,85,53,0.39076718479442224,50000,50000,50000,0.0,Non-technology,Occupation
+"Transportation, Storage, and Distribution Managers",937,723,214,0.22863344314514014,60000,60000,53278,-11.203333333333331,Non-technology,Occupation
+Urban and Regional Planners,98,48,50,0.5558224327413507,80000,80000,80000,0.0,Non-technology,Occupation
+Veterinarians,195,57,138,0.7247338044829822,114000,145000,110000,-24.13793103448276,Non-technology,Occupation
+Veterinary assistants and laboratory animal caretakers,130,33,97,0.7399183765276868,33000,40000,30000,-25.0,Non-technology,Occupation
+Waiters and Waitresses,2755,822,1933,0.6633953916655457,26000,30000,25000,-16.666666666666664,Non-technology,Occupation
+"Weighers, Measurers, Checkers, and Samplers, Recordkeeping",187,94,93,0.45608048905235865,45600,50000,40000,-19.999999999999996,Non-technology,Occupation
+"Welding, Soldering, and Brazing Workers",1504,1426,78,0.051575345506909454,50000,50000,45000,-9.999999999999998,Non-technology,Occupation
+"Wholesale and Retail Buyers, Except Farm Products",406,181,225,0.5610148448434863,47200,50000,45000,-9.999999999999998,Non-technology,Occupation
+Writers and Authors,325,143,182,0.5563674493831344,75000,75000,75000,0.0,Non-technology,Occupation
+"12th grade, no diploma",3505,2121,1384,0.3857824460070706,34000,38000,27000,-28.947368421052634,Non-technology,Education
+"Associate's degree, academic program",23174,10053,13121,0.5550205543434191,50000,60000,43000,-28.333333333333332,Non-technology,Education
+"Associate's degree, occupational/vocational program",17180,8749,8431,0.49106182783278207,50000,60000,41000,-31.666666666666664,Non-technology,Education
+Bachelor's degree,90477,41710,48767,0.5304401772418463,66631,80000,60000,-25.0,Non-technology,Education
+Doctorate degree,9312,4685,4627,0.5007538252543706,110000,125000,100000,-19.999999999999996,Non-technology,Education
+Grade 10,2953,1759,1194,0.3750702154150858,31000,37000,24024,-35.070270270270264,Non-technology,Education
+Grade 11,3759,2234,1525,0.3876926859326822,30000,37000,25000,-32.432432432432435,Non-technology,Education
+Grade 9,3219,1984,1235,0.3724605004927008,30000,35000,23502,-32.85142857142858,Non-technology,Education
+"Grades 1, 2, 3, or 4",1418,945,473,0.3185949400864398,29000,30000,22000,-26.66666666666667,Non-technology,Education
+Grades 5 or 6,3553,2274,1279,0.3323620554419767,30000,32000,23000,-28.125,Non-technology,Education
+Grades 7 or 8,3020,1930,1090,0.34513991341297257,30000,35000,25000,-28.57142857142857,Non-technology,Education
+High school diploma or equivalent,89094,51659,37435,0.40953560335317357,40000,46500,34000,-26.881720430107524,Non-technology,Education
+Master's degree,43640,17664,25976,0.5919910232929734,80000,100000,72000,-28.000000000000004,Non-technology,Education
+None or preschool,577,361,216,0.3477069985685433,30000,32000,24000,-25.0,Non-technology,Education
+Professional school degree,5858,2940,2918,0.5003265218412711,120000,140000,102000,-27.142857142857146,Non-technology,Education
+Some college but no degree,48638,24813,23825,0.4752366991119726,45000,53000,39000,-26.415094339622648,Non-technology,Education
+2019,53357,26667,26690,0.489770483729375,48000,52000,40800,-21.53846153846154,Non-technology,Wage year
+2020,54501,27570,26931,0.4856602340627063,48000,52000,42000,-19.23076923076923,Non-technology,Wage year
+2021,50740,25706,25034,0.4857787563195693,50000,55000,45000,-18.181818181818176,Non-technology,Wage year
+2022,48818,24655,24163,0.4843150075608143,53964,60000,48780,-18.700000000000006,Non-technology,Wage year
+2023,48690,24494,24196,0.48929306196090666,55000,60000,50000,-16.666666666666664,Non-technology,Wage year
+2024,48136,24235,23901,0.486738049293333,60000,65000,52000,-19.999999999999996,Non-technology,Wage year
+2025,45135,22554,22581,0.49670675794916397,60000,69000,54000,-21.739130434782606,Non-technology,Wage year
+25–34,96935,50898,46037,0.46691349073913774,48000,50000,44000,-12.0,All workers,Age band
+35–44,106859,54944,51915,0.47066090601129673,59000,65000,50000,-23.076923076923073,All workers,Age band
+45–54,90821,46010,44811,0.4872355893899359,60000,70000,50002,-28.56857142857143,All workers,Age band
+55–64,69142,34862,34280,0.49270028086218415,56000,65000,49000,-24.615384615384617,All workers,Age band
+Accountants and Auditors,4077,1470,2607,0.6199897400469506,75000,85000,70000,-17.647058823529417,All workers,Occupation
+Actors,66,36,30,0.4043536527135356,25000,30000,25000,-16.666666666666664,All workers,Occupation
+Actuaries,74,39,35,0.42872336080250073,125000,130000,120000,-7.692307692307687,All workers,Occupation
+Administrative Services Managers,542,325,217,0.4113624320308191,75000,80000,63000,-21.250000000000004,All workers,Occupation
+Advertising Sales Agents,271,129,142,0.540614757378583,79000,79000,75000,-5.063291139240511,All workers,Occupation
+Advertising and Promotions Managers,118,56,62,0.5383313591844776,98000,120000,85000,-29.166666666666664,All workers,Occupation
+Aerospace Engineers,390,334,56,0.13862153920025122,115000,115722,100000,-13.58600784639049,All workers,Occupation
+"Agents and Business Managers of Artists, Performers, and Athletes",88,39,49,0.47189536555374906,68000,80000,61000,-23.750000000000004,All workers,Occupation
+Agricultural and Food Science Technicians,120,68,52,0.4543596097029032,53000,53670,50752,-5.436929383268119,All workers,Occupation
+Agricultural and Food Scientists,77,44,33,0.44814530666007074,87000,100000,79000,-20.999999999999996,All workers,Occupation
+Aircraft Pilots and Flight Engineers,539,488,51,0.07195056002985532,150000,150000,112000,-25.33333333333333,All workers,Occupation
+Appraisers and Assessors of Real Estate,140,81,59,0.36940011793760175,60000,70000,50000,-28.57142857142857,All workers,Occupation
+"Architects, Except Naval",473,315,158,0.33020537386618476,93000,95000,85000,-10.526315789473683,All workers,Occupation
+Architectural and Engineering Managers,560,487,73,0.14215367694586564,150000,150000,160000,6.666666666666665,All workers,Occupation
+"Archivists, Curators, and Museum Technicians",214,78,136,0.677839255591124,54000,60000,53968,-10.053333333333336,All workers,Occupation
+Artists and Related Workers,285,149,136,0.49281127620331633,60000,64000,55000,-14.0625,All workers,Occupation
+"Athletes, Coaches, Umpires, and Related Workers",518,323,195,0.3743316875625621,42000,47000,35000,-25.531914893617024,All workers,Occupation
+Automotive Service Technicians and Mechanics,1830,1786,44,0.023144643039620202,49998,49100,50000,1.8329938900203624,All workers,Occupation
+"Baggage Porters, Bellhops, and Concierges",174,118,56,0.27179995109995103,36000,39600,27000,-31.818181818181824,All workers,Occupation
+"Bailiffs, Correctional Officers, and Jailers",906,664,242,0.2751256651954918,60000,65000,50000,-23.076923076923073,All workers,Occupation
+Bakers,483,175,308,0.6330818804853459,28000,30000,26500,-11.66666666666667,All workers,Occupation
+Barbers,139,101,38,0.25258469862154165,34500,30000,41000,36.66666666666667,All workers,Occupation
+Bartenders,939,445,494,0.5128479835049582,30000,35000,28000,-19.999999999999996,All workers,Occupation
+Bill and Account Collectors,260,75,185,0.6952004231951773,45000,44000,46000,4.545454545454541,All workers,Occupation
+Billing and Posting Clerks,1244,128,1116,0.8849497666349198,40000,45000,40000,-11.111111111111116,All workers,Occupation
+Biological Scientists,357,177,180,0.5539729398738491,74000,75000,72000,-4.0000000000000036,All workers,Occupation
+Biological Technicians,76,38,38,0.5573118274671425,55000,57426,51000,-11.190053285968027,All workers,Occupation
+"Bookkeeping, Accounting, and Auditing Clerks",2749,343,2406,0.8636986911482787,45000,52000,45000,-13.461538461538458,All workers,Occupation
+Budget Analysts,166,64,102,0.5983357403400047,93000,90000,95000,5.555555555555558,All workers,Occupation
+Bus Drivers,1185,524,661,0.5265577937728941,33501,40000,29000,-27.500000000000004,All workers,Occupation
+"Business Operations Specialists, All Other",1333,501,832,0.6272954969209901,70000,80000,62000,-22.499999999999996,All workers,Occupation
+"Butchers and Other Meat, Poultry, and Fish Processing Workers",662,493,169,0.21588213445335966,37500,40000,31000,-22.499999999999996,All workers,Occupation
+Carpenters,2404,2329,75,0.03486186001749575,41000,41000,46000,12.195121951219523,All workers,Occupation
+Cashiers,3741,799,2942,0.7598309516016226,23956,25000,22440,-10.240000000000006,All workers,Occupation
+Chefs and Head Cooks,1144,865,279,0.23061378217196168,40000,41000,40000,-2.4390243902439046,All workers,Occupation
+Chemical Engineers,193,155,38,0.18827603897512227,115000,120000,91000,-24.16666666666667,All workers,Occupation
+Chemical Technicians,125,84,41,0.3187039026829939,60000,68000,60000,-11.764705882352944,All workers,Occupation
+Chemists and Materials Scientists,243,147,96,0.40739696645649365,90000,101000,82000,-18.811881188118807,All workers,Occupation
+Chief executives and legislators,3578,2326,1252,0.3372821249951513,165000,180000,140000,-22.22222222222222,All workers,Occupation
+Childcare Workers,1465,69,1396,0.9494203055602819,23330,30000,23040,-23.2,All workers,Occupation
+Civil Engineers,1206,1019,187,0.17026989627647804,100000,100000,84000,-16.000000000000004,All workers,Occupation
+"Claims Adjusters, Appraisers, Examiners, and Investigators",859,330,529,0.6021820419120295,62000,72000,55000,-23.611111111111114,All workers,Occupation
+Cleaners of Vehicles and Equipment,612,469,143,0.20627001397943331,30000,30000,28000,-6.666666666666665,All workers,Occupation
+Clergy,1019,812,207,0.21113539438406603,53000,55000,45000,-18.181818181818176,All workers,Occupation
+Clinical Laboratory Technologists and Technicians,883,228,655,0.7414239633546682,55000,60000,55000,-8.333333333333337,All workers,Occupation
+"Combined Food Preparation and Serving Workers, Including Fast Food",696,209,487,0.6791671290447002,23000,25000,22000,-12.0,All workers,Occupation
+"Compensation, benefits, and job analysis specialists",185,51,134,0.7256254720206556,55000,65000,55000,-15.384615384615385,All workers,Occupation
+Compliance Officers,910,410,500,0.5264808715110265,75000,72500,75000,3.4482758620689724,All workers,Occupation
+Computer Hardware Engineers,213,180,33,0.1725370104360024,120000,131000,105000,-19.84732824427481,All workers,Occupation
+Computer Programmers,1008,797,211,0.20252224549244688,98000,100000,90000,-9.999999999999998,All workers,Occupation
+Computer Support Specialists,1703,1200,503,0.2822017528741096,70000,72000,66000,-8.333333333333337,All workers,Occupation
+Computer Systems Analysts,1308,783,525,0.3935063359188618,87000,88000,85000,-3.409090909090906,All workers,Occupation
+Computer and Information Systems Managers,2054,1500,554,0.2678189042523169,120000,125000,107000,-14.400000000000002,All workers,Occupation
+"Computer occupations, all other",2589,1918,671,0.25510026003797076,80000,82000,75000,-8.536585365853655,All workers,Occupation
+"Computer, Automated Teller, and Office Machine Repairers",380,326,54,0.1311561703769193,54000,54000,50000,-7.4074074074074066,All workers,Occupation
+Construction Laborers,4546,4335,211,0.04208137613845027,40000,40000,37000,-7.499999999999996,All workers,Occupation
+Construction Managers,1988,1796,192,0.09532838172232494,82000,84500,70000,-17.159763313609467,All workers,Occupation
+"Construction equipment operators except paving, surfacing, and tamping equipment operators",1106,1074,32,0.028764313555438015,54000,54000,40000,-25.92592592592593,All workers,Occupation
+Cooks,4263,2172,2091,0.4536561521890741,25000,28000,22100,-21.071428571428573,All workers,Occupation
+Correspondence clerks and order clerks,198,84,114,0.5909998310036264,40000,50000,38000,-24.0,All workers,Occupation
+Cost Estimators,334,261,73,0.2262512161822319,75000,76000,65000,-14.473684210526317,All workers,Occupation
+Counselors,2459,593,1866,0.7528133091958432,55000,53000,55000,3.7735849056603765,All workers,Occupation
+Counter and Rental Clerks,133,73,60,0.4322946346817525,35500,40000,32000,-19.999999999999996,All workers,Occupation
+Couriers and Messengers,1435,1064,371,0.23524143963477648,35000,40000,25000,-37.5,All workers,Occupation
+"Court, Municipal, and License Clerks",232,43,189,0.8128937045318293,49500,55000,47000,-14.54545454545455,All workers,Occupation
+Credit Analysts,93,44,49,0.5146494751244308,65000,70000,60000,-14.28571428571429,All workers,Occupation
+"Credit Authorizers, Checkers, and Clerks",94,30,64,0.6942428307695916,54500,70000,49000,-30.000000000000004,All workers,Occupation
+Credit Counselors and Loan Officers,1058,451,607,0.5534152389150947,70000,84000,60000,-28.57142857142857,All workers,Occupation
+Crossing Guards,104,52,52,0.4997663967984207,22000,31500,14000,-55.55555555555556,All workers,Occupation
+Customer Service Representatives,5727,1809,3918,0.6621697926026977,40000,46000,39500,-14.130434782608692,All workers,Occupation
+Data Entry Keyers,525,115,410,0.7740885212208716,40000,50000,40000,-19.999999999999996,All workers,Occupation
+Database Administrators,344,223,121,0.3565158362363997,105000,115000,83000,-27.826086956521735,All workers,Occupation
+Dental Assistants,735,40,695,0.9371430549383126,39000,40960,38000,-7.2265625,All workers,Occupation
+Dentists,263,141,122,0.4862864040624389,155000,170000,150000,-11.764705882352944,All workers,Occupation
+Designers,1842,884,958,0.5289167760786935,60000,70000,55000,-21.42857142857143,All workers,Occupation
+Detectives and Criminal Investigators,463,323,140,0.2979727128240019,95000,100000,80000,-19.999999999999996,All workers,Occupation
+Diagnostic Related Technologists and Technicians,1374,408,966,0.7031648052958603,70000,80000,65000,-18.75,All workers,Occupation
+"Directors, Religious Activities and Education",162,54,108,0.622897137887872,39000,60000,32800,-45.333333333333336,All workers,Occupation
+Dishwashers,418,301,117,0.23433618268224976,20000,20500,19200,-6.341463414634141,All workers,Occupation
+Dispatchers,700,285,415,0.5688462947234776,48600,52000,44369,-14.675000000000004,All workers,Occupation
+"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",153,63,90,0.5496757917263486,33063,50000,25000,-50.0,All workers,Occupation
+Drafters,342,265,77,0.20263746426632243,64000,67000,59000,-11.940298507462687,All workers,Occupation
+Driver/Sales Workers and Truck Drivers,8215,7598,617,0.07031510097660082,50000,51500,35000,-32.03883495145631,All workers,Occupation
+Economists,157,101,56,0.37632005368313104,113000,125000,113000,-9.599999999999998,All workers,Occupation
+Editors,217,84,133,0.5862481093091049,70000,78000,60000,-23.076923076923073,All workers,Occupation
+Education Administrators,2932,942,1990,0.6882089866598103,78000,92000,71000,-22.826086956521742,All workers,Occupation
+Electrical and Electronics Engineers,749,677,72,0.09954888290705817,110000,110000,100000,-9.090909090909093,All workers,Occupation
+"Electrical, Electronics, and Electromechanical Assemblers",286,142,144,0.48265701030628155,37500,39000,34000,-12.82051282051282,All workers,Occupation
+Electricians,2244,2179,65,0.02921443548324464,64000,65000,48000,-26.15384615384615,All workers,Occupation
+Elementary and Middle School Teachers,10345,2104,8241,0.7903703046870659,58000,61000,56000,-8.196721311475407,All workers,Occupation
+"Eligibility Interviewers, Government Programs",219,48,171,0.7315754192857733,48000,55000,45000,-18.181818181818176,All workers,Occupation
+Emergency Medical Technicians and Paramedics,613,424,189,0.31077865171442204,58240,62000,50000,-19.354838709677423,All workers,Occupation
+"Engineering Technicians, Except Drafters",1125,936,189,0.15388235428873825,65000,68000,55079,-19.001470588235293,All workers,Occupation
+Environmental Engineers,91,59,32,0.4102808669112552,100000,95000,102000,7.36842105263158,All workers,Occupation
+Environmental Scientists and Geoscientists,222,136,86,0.44817476477406626,82000,87000,78000,-10.344827586206895,All workers,Occupation
+"Farmers, Ranchers, and Other Agricultural Managers",434,332,102,0.2662653979238353,48000,50000,45000,-9.999999999999998,All workers,Occupation
+File Clerks,387,76,311,0.786512259884298,40000,41000,40000,-2.4390243902439046,All workers,Occupation
+Financial Analysts,851,462,389,0.4293300116585548,95000,100214,85000,-15.18151156525036,All workers,Occupation
+Financial Managers,3868,1664,2204,0.5536698637356899,93000,120000,77000,-35.83333333333333,All workers,Occupation
+"Financial Specialists, All Other",240,88,152,0.6690143885310836,75000,115000,63000,-45.21739130434783,All workers,Occupation
+"Financial clerks, all other",334,132,202,0.577287215796751,65000,85000,50000,-41.17647058823529,All workers,Occupation
+Firefighters,888,846,42,0.0446521742888406,81000,85000,61000,-28.235294117647058,All workers,Occupation
+First-Line Supervisors of Construction Trades and Extraction Workers,1860,1800,60,0.03741263893764653,73000,74000,60000,-18.918918918918916,All workers,Occupation
+First-Line Supervisors of Correctional Officers,160,111,49,0.3733591356848748,69000,70000,61000,-12.857142857142856,All workers,Occupation
+First-Line Supervisors of Food Preparation and Serving Workers,1153,470,683,0.565361329915644,35000,40000,32000,-19.999999999999996,All workers,Occupation
+First-Line Supervisors of Housekeeping and Janitorial Workers,575,320,255,0.438019596865228,45000,50000,35000,-30.000000000000004,All workers,Occupation
+"First-Line Supervisors of Mechanics, Installers, and Repairers",753,712,41,0.06144974471933068,73000,75000,56000,-25.33333333333333,All workers,Occupation
+First-Line Supervisors of Non-Retail Sales Workers,2358,1460,898,0.39170230865545796,72500,75900,65000,-14.361001317523058,All workers,Occupation
+First-Line Supervisors of Office and Administrative Support Workers,3558,1053,2505,0.6935319850317924,55000,65000,52700,-18.92307692307692,All workers,Occupation
+First-Line Supervisors of Personal Service Workers,254,91,163,0.6351110565722173,48926,50000,46000,-7.9999999999999964,All workers,Occupation
+First-Line Supervisors of Police and Detectives,307,265,42,0.1292526266042285,100000,102000,80000,-21.568627450980394,All workers,Occupation
+First-Line Supervisors of Production and Operating Workers,2216,1760,456,0.2080353166420363,64172,70000,45000,-35.71428571428571,All workers,Occupation
+"First-Line Supervisors of Protective Service Workers, All Other",224,160,64,0.2838728609113375,63000,68000,45000,-33.82352941176471,All workers,Occupation
+First-Line Supervisors of Retail Sales Workers,6678,3474,3204,0.46803998702826727,50000,56000,44000,-21.42857142857143,All workers,Occupation
+Flight Attendants,256,65,191,0.7461660243433901,56000,65000,50000,-23.076923076923073,All workers,Occupation
+Food Batchmakers,217,105,112,0.5279728254524707,35000,40000,26000,-35.0,All workers,Occupation
+Food Preparation Workers,1621,584,1037,0.5710821082900844,25000,27696,23800,-14.06701328711727,All workers,Occupation
+"Food Servers, Nonrestaurant",386,100,286,0.7236830994003703,26000,33000,25000,-24.242424242424242,All workers,Occupation
+Food Service Managers,2134,1051,1083,0.4851609268879201,42500,50000,38000,-24.0,All workers,Occupation
+"Food processing workers, all other",380,232,148,0.3791644584818273,40000,40000,32500,-18.75,All workers,Occupation
+Fundraisers,265,60,205,0.7767783505190999,70000,67000,70800,5.671641791044779,All workers,Occupation
+Gaming Services Workers,228,107,121,0.482700425408657,40000,40000,40000,0.0,All workers,Occupation
+General and Operations Managers,3382,2173,1209,0.3533655776122045,80000,90000,70000,-22.22222222222222,All workers,Occupation
+"Graders and Sorters, Agricultural Products",138,39,99,0.6766868383801564,26000,30000,25000,-16.666666666666664,All workers,Occupation
+Grounds Maintenance Workers,2150,1975,175,0.07959267348839416,30000,30240,20802,-31.210317460317462,All workers,Occupation
+"Hairdressers, Hairstylists, and Cosmetologists",886,76,810,0.8893539156347583,30000,31000,30000,-3.2258064516129004,All workers,Occupation
+Health Practitioner Support Technologists and Technicians,1793,349,1444,0.78964514566973,40000,43680,38000,-13.003663003663002,All workers,Occupation
+"Healthcare support workers, all other, including medical equipment preparers",488,156,332,0.6763618622533393,45000,53000,40000,-24.52830188679245,All workers,Occupation
+Helpers--Production Workers,91,54,37,0.38728198340985903,30000,30000,30000,0.0,All workers,Occupation
+"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop",192,30,162,0.8274192446517101,22000,30000,21000,-30.000000000000004,All workers,Occupation
+"Hotel, Motel, and Resort Desk Clerks",182,50,132,0.7018810176724478,27000,31000,25000,-19.354838709677423,All workers,Occupation
+Human Resources Managers,891,228,663,0.7501295342011937,95000,102740,91992,-10.46135876970995,All workers,Occupation
+Human Resources Workers,2478,584,1894,0.7723055084664777,67000,75000,65000,-13.33333333333333,All workers,Occupation
+"Human resources assistants, except payroll and timekeeping",199,40,159,0.8150977208838162,52000,52000,51500,-0.9615384615384581,All workers,Occupation
+"Industrial Engineers, including Health and Safety",658,520,138,0.20736583877697753,95000,95000,92000,-3.157894736842104,All workers,Occupation
+Industrial Production Managers,837,647,190,0.2283380050940191,90000,89000,92000,3.370786516853941,All workers,Occupation
+Industrial Truck and Tractor Operators,1490,1319,171,0.10966876141750392,40000,40000,42000,5.000000000000004,All workers,Occupation
+Industrial and Refractory Machinery Mechanics,1080,1037,43,0.041377812763148475,60000,60000,50000,-16.666666666666664,All workers,Occupation
+"Information and Record Clerks, All Other",271,68,203,0.6950770107695133,48000,60000,41000,-31.666666666666664,All workers,Occupation
+Information security analysts,526,450,76,0.14574624391529725,120000,120002,113000,-5.834902751620808,All workers,Occupation
+"Inspectors, Testers, Sorters, Samplers, and Weighers",2076,1240,836,0.3962914212154257,50000,55000,41280,-24.94545454545455,All workers,Occupation
+Insurance Claims and Policy Processing Clerks,699,120,579,0.8284802277064558,45000,47000,45000,-4.255319148936165,All workers,Occupation
+Insurance Sales Agents,1321,534,787,0.5926627111299391,58001,80000,50000,-37.5,All workers,Occupation
+Insurance Underwriters,290,111,179,0.6144805663047579,80000,90000,75000,-16.666666666666664,All workers,Occupation
+"Interviewers, Except Eligibility and Loan",450,91,359,0.7611200202699226,38000,35000,39000,11.428571428571432,All workers,Occupation
+Janitors and Building Cleaners,5167,3138,2029,0.37010415317829454,30000,35000,24000,-31.428571428571427,All workers,Occupation
+Jewelers and Precious Stone and Metal Workers,76,35,41,0.5242837707481864,40000,42000,32000,-23.809523809523814,All workers,Occupation
+"Laborers and Freight, Stock, and Material Movers, Hand",4576,3455,1121,0.22952709199265978,35000,36000,30000,-16.666666666666664,All workers,Occupation
+Laundry and Dry-Cleaning Workers,301,60,241,0.7657520959285122,24500,32000,23000,-28.125,All workers,Occupation
+"Lawyers, and judges, magistrates, and other judicial workers",2815,1480,1335,0.475826477533591,150000,163000,130000,-20.24539877300614,All workers,Occupation
+Librarians,486,82,404,0.8222629157730479,51000,54000,50000,-7.4074074074074066,All workers,Occupation
+Licensed Practical and Licensed Vocational Nurses,1523,151,1372,0.8911388728960443,49968,54000,48000,-11.111111111111116,All workers,Occupation
+"Lifeguards and Other Recreational, and All Other Protective Service Workers",159,75,84,0.5302337697673843,32000,48000,22000,-54.16666666666667,All workers,Occupation
+Loan Interviewers and Clerks,311,73,238,0.7091899592263824,53000,55000,50000,-9.090909090909093,All workers,Occupation
+Lodging Managers,260,128,132,0.5312537127219812,51500,60000,50000,-16.666666666666664,All workers,Occupation
+Logisticians,437,266,171,0.38776499658123026,65000,65000,62000,-4.61538461538461,All workers,Occupation
+"Machine tool cutting setters, operators, and tenders, metal and plastic",254,211,43,0.16179946874878348,43680,45000,40000,-11.111111111111116,All workers,Occupation
+Machinists,764,722,42,0.057465777648276095,55000,56000,45000,-19.64285714285714,All workers,Occupation
+Maids and housekeeping cleaners,3406,351,3055,0.8934300460903015,22500,30000,22000,-26.66666666666667,All workers,Occupation
+"Mail Clerks and Mail Machine Operators, Except Postal Service",126,55,71,0.5102224696977506,34000,34000,37000,8.823529411764696,All workers,Occupation
+"Maintenance and Repair Workers, General",1787,1703,84,0.04539109285200146,50000,52000,44089,-15.213461538461537,All workers,Occupation
+Management Analysts,2154,1150,1004,0.45822048285318184,98000,103000,87000,-15.533980582524276,All workers,Occupation
+Market Research Analysts and Marketing Specialists,973,375,598,0.6400088820095057,80000,92000,76000,-17.391304347826086,All workers,Occupation
+Marketing and Sales Managers,2879,1517,1362,0.47171229619711397,97000,120000,82500,-31.25,All workers,Occupation
+Massage Therapists,265,55,210,0.7712502891123951,36000,40000,35000,-12.5,All workers,Occupation
+Mechanical Engineers,996,921,75,0.07362691097308628,103000,104000,93000,-10.576923076923073,All workers,Occupation
+Medical Assistants,1553,146,1407,0.9054277124189463,38000,50000,37000,-26.0,All workers,Occupation
+Medical Records and Health Information Technicians,583,39,544,0.9216072206298774,46000,45000,46000,2.2222222222222143,All workers,Occupation
+Medical and Health Services Managers,2222,556,1666,0.7529428132421838,80000,106000,74000,-30.188679245283023,All workers,Occupation
+"Medical scientists, and life scientists, all other",394,182,212,0.5372042379828353,90000,90000,90000,0.0,All workers,Occupation
+"Medical, Dental, and Ophthalmic Laboratory Technicians",154,75,79,0.46206305804302467,41000,47500,32000,-32.631578947368425,All workers,Occupation
+"Meeting, Convention, and Event Planners",364,102,262,0.7107573879962601,55000,56000,54000,-3.57142857142857,All workers,Occupation
+"Military, Rank Not Specified",2111,1876,235,0.11114855040518147,60000,60000,60000,0.0,All workers,Occupation
+Miscellaneous Assemblers and Fabricators,2385,1473,912,0.36988078724841833,40000,44238,35000,-20.88249920882499,All workers,Occupation
+Miscellaneous Entertainment Attendants and Related Workers,240,111,129,0.49198914441621255,30000,35000,28000,-19.999999999999996,All workers,Occupation
+Miscellaneous Health Technologists and Technicians,331,130,201,0.6168430075578294,45000,51000,40000,-21.568627450980394,All workers,Occupation
+Miscellaneous Legal Support Workers,462,127,335,0.700530754188445,60000,90489,55000,-39.219131607156676,All workers,Occupation
+Miscellaneous Media and Communication Workers,238,68,170,0.7188399738266644,45000,49000,42000,-14.28571428571429,All workers,Occupation
+Miscellaneous Personal Appearance Workers,725,78,647,0.8936138771813471,26000,28000,25000,-10.71428571428571,All workers,Occupation
+"Miscellaneous agricultural workers, including animal breeders",2098,1567,531,0.25492030441746655,30000,31200,21080,-32.43589743589743,All workers,Occupation
+"Miscellaneous community and social service specialists, including health educators and community health workers",286,76,210,0.7350986321160673,50000,54000,48200,-10.74074074074074,All workers,Occupation
+"Miscellaneous engineers, including nuclear engineers",1669,1424,245,0.15570071723990295,110000,110000,102000,-7.272727272727275,All workers,Occupation
+"Miscellaneous food preparation and serving related workers, including dining room and cafeteria attendants and bartender helpers",451,175,276,0.5632033243971057,20000,23000,18000,-21.739130434782606,All workers,Occupation
+"Miscellaneous life, physical, and social science technicians, including social science research assistants",778,378,400,0.5305422552880263,59000,60000,57000,-5.000000000000004,All workers,Occupation
+"Miscellaneous managers, including funeral service managers and postmasters and mail superintendents",14107,7992,6115,0.43875085179674994,90000,100000,80000,-19.999999999999996,All workers,Occupation
+"Miscellaneous mathematical science occupations, including mathematicians and statisticians",968,541,427,0.4230356957594968,90000,100000,78000,-21.999999999999996,All workers,Occupation
+"Miscellaneous metal workers and plastic workers, including multiple machine tool setters",897,698,199,0.20293804041039307,44000,45000,35000,-22.22222222222222,All workers,Occupation
+"Miscellaneous office and administrative support workers, including desktop publishers",1541,367,1174,0.7628797284419174,50000,52000,48000,-7.692307692307687,All workers,Occupation
+"Miscellaneous production workers, including semiconductor processors",2978,2104,874,0.2844404435188097,42000,45639,35000,-23.31120313766735,All workers,Occupation
+"Miscellaneous social scientists, including survey researchers and sociologists",186,77,109,0.5947785149287483,80000,75000,85000,13.33333333333333,All workers,Occupation
+"Miscellaneous transportation workers, including bridge and lock tenders and traffic technicians",221,184,37,0.17489292803859263,75000,75000,47840,-36.21333333333333,All workers,Occupation
+"Morticians, undertakers, and funeral directors",80,48,32,0.44283625339060645,60000,65000,46000,-29.230769230769226,All workers,Occupation
+"Motor Vehicle Operators, All Other",315,233,82,0.24761318678808422,35000,39520,25000,-36.74089068825911,All workers,Occupation
+"Musicians, Singers, and Related Workers",154,100,54,0.3520181076332678,40000,50000,38000,-24.0,All workers,Occupation
+Natural Sciences Managers,94,46,48,0.5773308281430473,96000,116000,82000,-29.31034482758621,All workers,Occupation
+Network and Computer Systems Administrators,565,462,103,0.1853065473793455,90000,90000,78000,-13.33333333333333,All workers,Occupation
+"News Analysts, Reporters and Correspondents",202,110,92,0.4238023832786618,70000,65000,70000,7.692307692307687,All workers,Occupation
+Nonfarm Animal Caretakers,355,83,272,0.772137062729468,32000,40000,30000,-25.0,All workers,Occupation
+Nurse practitioners and nurse midwives,801,87,714,0.8935984469992362,110000,120000,110000,-8.333333333333337,All workers,Occupation
+"Nursing, Psychiatric, and Home Health Aides",4645,512,4133,0.8835035527088405,31000,35000,30000,-14.28571428571429,All workers,Occupation
+Occupational Therapists,393,53,340,0.870472996522819,75000,80000,72000,-9.999999999999998,All workers,Occupation
+"Office Clerks, General",2939,439,2500,0.8297381896984346,40000,50000,38000,-24.0,All workers,Occupation
+Operations Research Analysts,469,211,258,0.5635356542135028,93000,100000,89000,-10.999999999999998,All workers,Occupation
+Optometrists,93,30,63,0.6936434165277964,135000,170000,120000,-29.411764705882348,All workers,Occupation
+"Other Education, Training, and Library Workers",431,83,348,0.8126839890493365,60600,65000,60000,-7.692307692307687,All workers,Occupation
+Other Healthcare Practitioners and Technical Occupations,430,196,234,0.5570872527740947,70000,70000,70000,0.0,All workers,Occupation
+Other Teachers and Instructors,1992,674,1318,0.6475581380596551,46500,60000,40000,-33.333333333333336,All workers,Occupation
+"Other therapists, including exercise physiologists",557,113,444,0.7901330888048864,55000,59800,53400,-10.70234113712375,All workers,Occupation
+Packaging and Filling Machine Operators and Tenders,681,292,389,0.5395299683020602,32500,35000,30000,-14.28571428571429,All workers,Occupation
+"Packers and Packagers, Hand",1357,500,857,0.5883859943358871,30000,31200,28000,-10.256410256410254,All workers,Occupation
+Painters and paperhangers,957,878,79,0.0798336425663559,35000,35000,29000,-17.14285714285714,All workers,Occupation
+Painting Workers,417,364,53,0.10480557940352965,50000,50000,39000,-21.999999999999996,All workers,Occupation
+Paralegals and Legal Assistants,1051,157,894,0.8608532871063093,55000,55000,55000,0.0,All workers,Occupation
+Parts Salespersons,296,248,48,0.14866402321215264,42000,42240,35000,-17.140151515151516,All workers,Occupation
+Payroll and Timekeeping Clerks,343,45,298,0.8435718763954274,50000,46500,50000,7.526881720430101,All workers,Occupation
+Personal Care Aides,3515,599,2916,0.8142895297072039,26000,30000,25002,-16.659999999999997,All workers,Occupation
+"Personal Care and Service Workers, All Other",172,58,114,0.6374676941896473,30000,36002,25000,-30.559413365924115,All workers,Occupation
+Personal Financial Advisors,1129,655,474,0.40385985517461387,100000,120000,77000,-35.83333333333333,All workers,Occupation
+Pharmacists,944,341,603,0.6575402008241049,123000,130000,120000,-7.692307692307687,All workers,Occupation
+Phlebotomists,295,41,254,0.8312042180102834,39000,39000,38000,-2.564102564102566,All workers,Occupation
+Photographers,195,123,72,0.3524637672762986,44000,52000,40000,-23.076923076923073,All workers,Occupation
+"Physical Scientists, All Other",1094,632,462,0.4230337038517016,90000,91000,84000,-7.692307692307687,All workers,Occupation
+Physical Therapist Assistants and Aides,210,70,140,0.6344756091295493,52000,60000,43000,-28.333333333333332,All workers,Occupation
+Physical Therapists,862,279,583,0.6814284424407376,77000,82000,75000,-8.536585365853655,All workers,Occupation
+Physician Assistants,462,136,326,0.7285031346637448,105000,129000,103000,-20.155038759689926,All workers,Occupation
+Physicians and Surgeons,2593,1427,1166,0.4519285656610548,200000,240000,180000,-25.0,All workers,Occupation
+Police officers,1954,1682,272,0.1512003295777957,80000,80000,70000,-12.5,All workers,Occupation
+Postal Service Clerks,253,100,153,0.6182200369166257,57000,59000,55000,-6.779661016949157,All workers,Occupation
+Postal Service Mail Carriers,919,569,350,0.3878155245745102,60000,60000,52513,-12.478333333333335,All workers,Occupation
+"Postal Service Mail Sorters, Processors, and Processing Machine Operators",155,64,91,0.5989004197993434,50000,58000,48000,-17.24137931034483,All workers,Occupation
+Postsecondary Teachers,3037,1448,1589,0.5185330359222857,80000,86600,70000,-19.16859122401847,All workers,Occupation
+Preschool and Kindergarten Teachers,1726,33,1693,0.9817984091900193,32520,50000,32000,-36.0,All workers,Occupation
+Printing Press Operators,305,225,80,0.2303315615026465,41000,45000,30000,-33.333333333333336,All workers,Occupation
+Private Detectives and Investigators,319,171,148,0.4496072600318857,65000,68500,62000,-9.48905109489051,All workers,Occupation
+Probation officers and correctional treatment specialists,229,112,117,0.5348696668976054,65000,71000,60000,-15.492957746478876,All workers,Occupation
+Procurement Clerks,106,50,56,0.4227504036560922,65000,70000,57000,-18.571428571428573,All workers,Occupation
+Producers and Directors,375,196,179,0.472317959414757,80000,75000,90000,19.999999999999996,All workers,Occupation
+"Production, Planning, and Expediting Clerks",546,305,241,0.4477466649657288,65000,70000,59771,-14.612857142857138,All workers,Occupation
+"Property, Real Estate, and Community Association Managers",1343,550,793,0.5828318783465278,60000,70000,57000,-18.571428571428573,All workers,Occupation
+Psychologists,397,68,329,0.8423568106437049,79000,93500,75000,-19.786096256684495,All workers,Occupation
+Public Relations Specialists,387,146,241,0.6672641550264709,94997,100002,89000,-11.001779964400715,All workers,Occupation
+Public Relations and Fundraising Managers,398,137,261,0.688357997237298,85000,100000,82000,-18.000000000000004,All workers,Occupation
+"Purchasing Agents, Except Wholesale, Retail, and Farm Products",699,327,372,0.5446015733729498,65720,73000,60000,-17.808219178082197,All workers,Occupation
+Purchasing Managers,631,339,292,0.4702929122205283,90000,100000,84000,-16.000000000000004,All workers,Occupation
+Radio and Telecommunications Equipment Installers and Repairers,327,289,38,0.1280098903326177,65000,67300,50000,-25.705794947994054,All workers,Occupation
+Real Estate Brokers and Sales Agents,1451,595,856,0.5790910966640656,65000,80000,60000,-25.0,All workers,Occupation
+Receptionists and Information Clerks,2758,277,2481,0.8892575789316614,34084,37500,33000,-12.0,All workers,Occupation
+Recreation and Fitness Workers,647,217,430,0.626517992633355,31200,40000,30000,-25.0,All workers,Occupation
+Refuse and Recyclable Material Collectors,257,218,39,0.12384997849141394,35000,36000,32000,-11.111111111111116,All workers,Occupation
+Registered Nurses,9665,1176,8489,0.8732337010309418,75000,85002,72000,-15.29611067974871,All workers,Occupation
+"Religious Workers, All Other",156,51,105,0.6608932224531044,35000,48000,34000,-29.166666666666664,All workers,Occupation
+Reservation and Transportation Ticket Agents and Travel Clerks,244,108,136,0.528085337647147,45000,50000,38000,-24.0,All workers,Occupation
+Respiratory Therapists,268,79,189,0.6577632682066754,65000,70000,61000,-12.857142857142856,All workers,Occupation
+Retail Salespersons,4808,2595,2213,0.4412946069429536,35000,45000,28000,-37.77777777777778,All workers,Occupation
+"Sales Representatives, Services, All Other",1431,976,455,0.30937997786617627,80000,85000,70000,-17.647058823529417,All workers,Occupation
+"Sales Representatives, Wholesale and Manufacturing",2863,2057,806,0.29241290025286387,78000,85000,64000,-24.705882352941178,All workers,Occupation
+"Sales and Related Workers, All Other",728,329,399,0.5404432189808482,50000,65000,37900,-41.69230769230769,All workers,Occupation
+Secondary School Teachers,2719,1118,1601,0.5860035819513026,60700,65000,60000,-7.692307692307687,All workers,Occupation
+Secretaries and Administrative Assistants,5951,414,5537,0.9230277579682881,45000,55000,45000,-18.181818181818176,All workers,Occupation
+"Securities, Commodities, and Financial Services Sales Agents",409,300,109,0.24765684804553303,115000,120000,90000,-25.0,All workers,Occupation
+Security Guards and Gaming Surveillance Officers,1961,1494,467,0.22684152180163505,38000,38000,36000,-5.263157894736848,All workers,Occupation
+Sewing Machine Operators,289,97,192,0.6543829197051982,28000,30000,27001,-9.996666666666664,All workers,Occupation
+"Shipping, Receiving, and Traffic Clerks",1386,888,498,0.3481557084944072,39000,40000,35000,-12.5,All workers,Occupation
+Social Workers,2335,395,1940,0.8300415304102113,55000,55000,55000,0.0,All workers,Occupation
+Social and Community Service Managers,1359,367,992,0.7389115191109182,65000,75000,63000,-16.000000000000004,All workers,Occupation
+Social and human service assistants,629,111,518,0.7916863444610008,45000,50000,43000,-14.000000000000002,All workers,Occupation
+"Software Developers, Applications and Systems Software",5653,4481,1172,0.2126165301190683,120500,125000,113000,-9.599999999999998,All workers,Occupation
+Special Education Teachers,1005,148,857,0.8553568349181906,56000,60000,55000,-8.333333333333337,All workers,Occupation
+Statistical Assistants,95,47,48,0.4821392163847253,75000,90000,65000,-27.77777777777778,All workers,Occupation
+Stock Clerks and Order Fillers,3165,1851,1314,0.38471630279360475,30000,32000,29000,-9.375,All workers,Occupation
+Supervisors of Transportation and Material Moving Workers,848,619,229,0.274480839218471,60000,64000,48000,-25.0,All workers,Occupation
+"Tax Examiners and Collectors, and Revenue Agents",157,57,100,0.597563110706675,62500,75000,58000,-22.666666666666668,All workers,Occupation
+Tax Preparers,189,56,133,0.6064931302196521,57000,63000,44700,-29.047619047619044,All workers,Occupation
+Taxi Drivers and Chauffeurs,775,614,161,0.18325682486901568,32000,35000,23000,-34.285714285714285,All workers,Occupation
+Teacher Assistants,3516,549,2967,0.8255087571344272,25000,30000,25000,-16.666666666666664,All workers,Occupation
+Technical Writers,146,59,87,0.6190000300117473,90000,100000,85000,-15.000000000000002,All workers,Occupation
+"Television, Video, and Motion Picture Camera Operators and Editors",193,146,47,0.23956479766643013,74000,76600,70000,-8.616187989556135,All workers,Occupation
+Tellers,524,85,439,0.8116370800292593,35000,39000,34000,-12.82051282051282,All workers,Occupation
+Tour and Travel Guides,111,62,49,0.3826384867919573,30000,30000,30000,0.0,All workers,Occupation
+Training and development managers,166,77,89,0.5318538411138611,85500,79000,88000,11.392405063291132,All workers,Occupation
+Training and development specialists,434,185,249,0.5641030012680135,67000,70000,65000,-7.14285714285714,All workers,Occupation
+Transportation security screeners,138,85,53,0.39076718479442224,50000,50000,50000,0.0,All workers,Occupation
+"Transportation, Storage, and Distribution Managers",937,723,214,0.22863344314514014,60000,60000,53278,-11.203333333333331,All workers,Occupation
+Urban and Regional Planners,98,48,50,0.5558224327413507,80000,80000,80000,0.0,All workers,Occupation
+Veterinarians,195,57,138,0.7247338044829822,114000,145000,110000,-24.13793103448276,All workers,Occupation
+Veterinary assistants and laboratory animal caretakers,130,33,97,0.7399183765276868,33000,40000,30000,-25.0,All workers,Occupation
+Waiters and Waitresses,2755,822,1933,0.6633953916655457,26000,30000,25000,-16.666666666666664,All workers,Occupation
+Web Developers,329,210,119,0.3691504563831099,80000,80000,80000,0.0,All workers,Occupation
+"Weighers, Measurers, Checkers, and Samplers, Recordkeeping",187,94,93,0.45608048905235865,45600,50000,40000,-19.999999999999996,All workers,Occupation
+"Welding, Soldering, and Brazing Workers",1504,1426,78,0.051575345506909454,50000,50000,45000,-9.999999999999998,All workers,Occupation
+"Wholesale and Retail Buyers, Except Farm Products",406,181,225,0.5610148448434863,47200,50000,45000,-9.999999999999998,All workers,Occupation
+Writers and Authors,325,143,182,0.5563674493831344,75000,75000,75000,0.0,All workers,Occupation
+"12th grade, no diploma",3516,2129,1387,0.3850999276182242,34000,38000,27040,-28.84210526315789,All workers,Education
+"Associate's degree, academic program",24009,10714,13295,0.541664161232096,50000,60000,43000,-28.333333333333332,All workers,Education
+"Associate's degree, occupational/vocational program",17581,9074,8507,0.48380323682013443,50000,60000,41600,-30.666666666666664,All workers,Education
+Bachelor's degree,97487,47024,50463,0.5085196050530189,70000,80000,60000,-25.0,All workers,Education
+Doctorate degree,9612,4918,4694,0.49041496038990856,110000,125000,100000,-19.999999999999996,All workers,Education
+Grade 10,2958,1763,1195,0.3745609193060078,31000,37440,24024,-35.83333333333333,All workers,Education
+Grade 11,3770,2241,1529,0.38735564717603477,30000,37000,25000,-32.432432432432435,All workers,Education
+Grade 9,3223,1987,1236,0.37250326589702376,30000,35000,23502,-32.85142857142858,All workers,Education
+"Grades 1, 2, 3, or 4",1421,948,473,0.3180102392282335,29321,30000,22000,-26.66666666666667,All workers,Education
+Grades 5 or 6,3558,2279,1279,0.3317182002706832,30000,32000,23000,-28.125,All workers,Education
+Grades 7 or 8,3022,1932,1090,0.3449732672694393,30000,35000,25000,-28.57142857142857,All workers,Education
+High school diploma or equivalent,89939,52311,37628,0.407556562951662,40000,47000,34000,-27.6595744680851,All workers,Education
+Master's degree,47253,20230,27023,0.5672416209689704,85000,101000,73000,-27.722772277227726,All workers,Education
+None or preschool,577,361,216,0.3477069985685433,30000,32000,24000,-25.0,All workers,Education
+Professional school degree,5935,3001,2934,0.496750691015453,120000,140000,102000,-27.142857142857146,All workers,Education
+Some college but no degree,49896,25802,24094,0.4677852082948972,46000,54298,39000,-28.174150060775716,All workers,Education
+2019,55463,28252,27211,0.4796209170667533,49000,55000,42000,-23.636363636363633,All workers,Wage year
+2020,56609,29171,27438,0.47557811425690844,50000,55000,43000,-21.818181818181813,All workers,Wage year
+2021,52786,27238,25548,0.47606209096521634,50000,58000,45002,-22.410344827586204,All workers,Wage year
+2022,50919,26231,24688,0.4738651699623096,55000,60000,50000,-16.666666666666664,All workers,Wage year
+2023,50763,26074,24689,0.4786297536658524,57160,65000,50000,-23.076923076923073,All workers,Wage year
+2024,50168,25730,24438,0.4767235791303678,60000,67289,52000,-22.721395770482545,All workers,Wage year
+2025,47049,24018,23031,0.4848177475662589,61200,70000,55000,-21.42857142857143,All workers,Wage year
