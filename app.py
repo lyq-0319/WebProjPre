@@ -248,12 +248,53 @@ def fairness():
         st.caption('Market model: geometric-average ratio of predicted (1+wage) for female vs male inputs. Not a causal effect.')
     st.markdown('**Interpretation:** accuracy differences, residual gaps and sensitivity to sex are distinct measures. None alone establishes whether an allocation decision is fair.')
 
+@st.cache_resource(show_spinner='Loading the model...')
+def load_model():
+    import json, joblib
+    model_file = next((p for p in [ROOT/'best_salary_ensemble.joblib', OUT.parent/'best_salary_ensemble.joblib'] if p.is_file()), None)
+    options_file = OUT/'dropdown_options.json'
+    if model_file is None or not options_file.is_file():
+        return None, None
+    return joblib.load(model_file), json.loads(options_file.read_text())
+
 def predictor():
     heading('06 / Salary predictor','Compare model estimates','Explore historical wage predictions for the same profile. This is a research demonstration, not a salary offer or a recommendation.')
-    st.info('This version focuses on statistical visualizations. The salary predictor will be connected after the model bundle and dropdown options are available.')
-    for p in [OUT/'dropdown_options.json',OUT.parent/'best_salary_ensemble.joblib',ROOT/'best_salary_ensemble.joblib']:
-        st.write(('✓ Available: ' if p.is_file() else 'Not found: ')+p.name)
-    st.caption('The next step is to reuse Phase 11 prediction functions and load the saved model, without retraining.')
+    bundle, opt = load_model()
+    if bundle is None:
+        st.info('The model file (best_salary_ensemble.joblib) or outputs/dropdown_options.json is not in the repository yet.')
+        return
+    from predict import predict_all
+
+    def pick(label, key):
+        items = opt[key]
+        names = [i['label'] for i in items]
+        return items[names.index(st.selectbox(label, names, key='pred_'+key))]['code']
+
+    c1, c2 = st.columns(2)
+    with c1:
+        occ = pick('Occupation', 'OCC10LY')
+        ind = pick('Industry', 'IND90LY')
+        educ = pick('Education', 'EDUC')
+        cls = pick('Type of employer', 'CLASSWKR')
+        fullpart = pick('Full-time or part-time', 'FULLPART')
+    with c2:
+        state = pick('State', 'STATEFIP')
+        marst = pick('Marital status', 'MARST')
+        race = pick('Race', 'RACE')
+        age = st.slider('Age', opt['AGE']['min'], opt['AGE']['max'], 35)
+        weeks = st.slider('Weeks worked in the year', 1, 52, 52)
+        hours = st.slider('Usual hours per week', opt['UHRSWORKLY']['min'], min(opt['UHRSWORKLY']['max'], 80), 40)
+    if st.button('Estimate', type='primary'):
+        person = {'YEAR': 2026, 'STATEFIP': state, 'AGE': age, 'RACE': race, 'MARST': marst, 'CLASSWKR': cls,
+                  'EDUC': educ, 'IND90LY': ind, 'OCC10LY': occ, 'WKSWORK1': weeks, 'UHRSWORKLY': hours, 'FULLPART': fullpart}
+        r = predict_all(person, bundle)
+        a, b, c = st.columns(3)
+        a.metric('As a woman', money(r['as_woman']['median_estimate']))
+        b.metric('As a man', money(r['as_man']['median_estimate']))
+        c.metric('If sex did not matter', money(r['ignoring_sex']['median_estimate']))
+        st.caption(f"Same profile, woman vs man: {r['woman_vs_man_pct']:+.1f}%. Median estimates of annual wage and salary in nominal US dollars. "
+                   'The first two show what the labour market has paid each group; the third comes from the gender-blind model. '
+                   'Typical error is large (see Methodology). Associations, not causal effects.')
 
 def methodology():
     heading('07 / Methodology','Data, methods and limitations','A transparent summary of the research design.')
