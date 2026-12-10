@@ -1,0 +1,24 @@
+field,workers,predicted_ratio_women_vs_men
+Management,7118,0.8641335646908505
+Production,3019,0.8651424505263908
+Sales,4078,0.8760800189616865
+Building and grounds cleaning,1753,0.8794885418966162
+Transportation and material moving,3395,0.8808810397842557
+Business and financial operations,3149,0.8840782736265602
+Protective service,1217,0.8882033538154704
+"Installation, maintenance and repair",1833,0.8913584357944051
+Legal,637,0.8918551772825609
+Food preparation and serving,2137,0.8922279409689703
+"Education, training and library",3806,0.8924554514697813
+Office and administrative support,6186,0.8935277169706858
+Construction and extraction,2784,0.8940868742949334
+Architecture and engineering,1339,0.9022826653884495
+Computer and mathematical,2303,0.9048892385358903
+Healthcare practitioners,3891,0.9052506117726538
+"Farming, fishing and forestry",392,0.9074210495922596
+Healthcare support,1300,0.9106449200414622
+Personal care and service,1369,0.9163762513777322
+"Arts, design, entertainment, sports and media",813,0.9176279124550372
+Military,324,0.9238748933868315
+Community and social service,1063,0.9343826040543681
+"Life, physical and social science",702,0.9376327689269618
