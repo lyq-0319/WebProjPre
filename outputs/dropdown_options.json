@@ -1,0 +1,3168 @@
+{
+ "STATEFIP": [
+  {
+   "code": 1,
+   "label": "Alabama"
+  },
+  {
+   "code": 2,
+   "label": "Alaska"
+  },
+  {
+   "code": 4,
+   "label": "Arizona"
+  },
+  {
+   "code": 5,
+   "label": "Arkansas"
+  },
+  {
+   "code": 6,
+   "label": "California"
+  },
+  {
+   "code": 8,
+   "label": "Colorado"
+  },
+  {
+   "code": 9,
+   "label": "Connecticut"
+  },
+  {
+   "code": 10,
+   "label": "Delaware"
+  },
+  {
+   "code": 11,
+   "label": "District of Columbia"
+  },
+  {
+   "code": 12,
+   "label": "Florida"
+  },
+  {
+   "code": 13,
+   "label": "Georgia"
+  },
+  {
+   "code": 15,
+   "label": "Hawaii"
+  },
+  {
+   "code": 16,
+   "label": "Idaho"
+  },
+  {
+   "code": 17,
+   "label": "Illinois"
+  },
+  {
+   "code": 18,
+   "label": "Indiana"
+  },
+  {
+   "code": 19,
+   "label": "Iowa"
+  },
+  {
+   "code": 20,
+   "label": "Kansas"
+  },
+  {
+   "code": 21,
+   "label": "Kentucky"
+  },
+  {
+   "code": 22,
+   "label": "Louisiana"
+  },
+  {
+   "code": 23,
+   "label": "Maine"
+  },
+  {
+   "code": 24,
+   "label": "Maryland"
+  },
+  {
+   "code": 25,
+   "label": "Massachusetts"
+  },
+  {
+   "code": 26,
+   "label": "Michigan"
+  },
+  {
+   "code": 27,
+   "label": "Minnesota"
+  },
+  {
+   "code": 28,
+   "label": "Mississippi"
+  },
+  {
+   "code": 29,
+   "label": "Missouri"
+  },
+  {
+   "code": 30,
+   "label": "Montana"
+  },
+  {
+   "code": 31,
+   "label": "Nebraska"
+  },
+  {
+   "code": 32,
+   "label": "Nevada"
+  },
+  {
+   "code": 33,
+   "label": "New Hampshire"
+  },
+  {
+   "code": 34,
+   "label": "New Jersey"
+  },
+  {
+   "code": 35,
+   "label": "New Mexico"
+  },
+  {
+   "code": 36,
+   "label": "New York"
+  },
+  {
+   "code": 37,
+   "label": "North Carolina"
+  },
+  {
+   "code": 38,
+   "label": "North Dakota"
+  },
+  {
+   "code": 39,
+   "label": "Ohio"
+  },
+  {
+   "code": 40,
+   "label": "Oklahoma"
+  },
+  {
+   "code": 41,
+   "label": "Oregon"
+  },
+  {
+   "code": 42,
+   "label": "Pennsylvania"
+  },
+  {
+   "code": 44,
+   "label": "Rhode Island"
+  },
+  {
+   "code": 45,
+   "label": "South Carolina"
+  },
+  {
+   "code": 46,
+   "label": "South Dakota"
+  },
+  {
+   "code": 47,
+   "label": "Tennessee"
+  },
+  {
+   "code": 48,
+   "label": "Texas"
+  },
+  {
+   "code": 49,
+   "label": "Utah"
+  },
+  {
+   "code": 50,
+   "label": "Vermont"
+  },
+  {
+   "code": 51,
+   "label": "Virginia"
+  },
+  {
+   "code": 53,
+   "label": "Washington"
+  },
+  {
+   "code": 54,
+   "label": "West Virginia"
+  },
+  {
+   "code": 55,
+   "label": "Wisconsin"
+  },
+  {
+   "code": 56,
+   "label": "Wyoming"
+  }
+ ],
+ "SEX": [
+  {
+   "code": 1,
+   "label": "Male"
+  },
+  {
+   "code": 2,
+   "label": "Female"
+  }
+ ],
+ "RACE": [
+  {
+   "code": 100,
+   "label": "White"
+  },
+  {
+   "code": 200,
+   "label": "Black"
+  },
+  {
+   "code": 300,
+   "label": "American Indian/Aleut/Eskimo"
+  },
+  {
+   "code": 651,
+   "label": "Asian only"
+  },
+  {
+   "code": 652,
+   "label": "Hawaiian/Pacific Islander only"
+  },
+  {
+   "code": 801,
+   "label": "White-Black"
+  },
+  {
+   "code": 802,
+   "label": "White-American Indian"
+  },
+  {
+   "code": 803,
+   "label": "White-Asian"
+  },
+  {
+   "code": 804,
+   "label": "White-Hawaiian/Pacific Islander"
+  },
+  {
+   "code": 805,
+   "label": "Black-American Indian"
+  },
+  {
+   "code": 806,
+   "label": "Black-Asian"
+  },
+  {
+   "code": 807,
+   "label": "Black-Hawaiian/Pacific Islander"
+  },
+  {
+   "code": 808,
+   "label": "American Indian-Asian"
+  },
+  {
+   "code": 809,
+   "label": "Asian-Hawaiian/Pacific Islander"
+  },
+  {
+   "code": 810,
+   "label": "White-Black-American Indian"
+  },
+  {
+   "code": 811,
+   "label": "White-Black-Asian"
+  },
+  {
+   "code": 812,
+   "label": "White-American Indian-Asian"
+  },
+  {
+   "code": 813,
+   "label": "White-Asian-Hawaiian/Pacific Islander"
+  },
+  {
+   "code": 814,
+   "label": "White-Black-American Indian-Asian"
+  },
+  {
+   "code": 815,
+   "label": "American Indian-Hawaiian/Pacific Islander"
+  },
+  {
+   "code": 816,
+   "label": "White-Black--Hawaiian/Pacific Islander"
+  },
+  {
+   "code": 817,
+   "label": "White-American Indian-Hawaiian/Pacific Islander"
+  },
+  {
+   "code": 818,
+   "label": "Black-American Indian-Asian"
+  },
+  {
+   "code": 819,
+   "label": "White-American Indian-Asian-Hawaiian/Pacific Islander"
+  },
+  {
+   "code": 820,
+   "label": "Two or three races, unspecified"
+  },
+  {
+   "code": 830,
+   "label": "Four or five races, unspecified"
+  }
+ ],
+ "MARST": [
+  {
+   "code": 1,
+   "label": "Married, spouse present"
+  },
+  {
+   "code": 2,
+   "label": "Married, spouse absent"
+  },
+  {
+   "code": 3,
+   "label": "Separated"
+  },
+  {
+   "code": 4,
+   "label": "Divorced"
+  },
+  {
+   "code": 5,
+   "label": "Widowed"
+  },
+  {
+   "code": 6,
+   "label": "Never married/single"
+  }
+ ],
+ "CLASSWKR": [
+  {
+   "code": 21,
+   "label": "Wage/salary, private"
+  },
+  {
+   "code": 25,
+   "label": "Federal government employee"
+  },
+  {
+   "code": 26,
+   "label": "Armed forces"
+  },
+  {
+   "code": 27,
+   "label": "State government employee"
+  },
+  {
+   "code": 28,
+   "label": "Local government employee"
+  }
+ ],
+ "EDUC": [
+  {
+   "code": 2,
+   "label": "None or preschool"
+  },
+  {
+   "code": 10,
+   "label": "Grades 1, 2, 3, or 4"
+  },
+  {
+   "code": 20,
+   "label": "Grades 5 or 6"
+  },
+  {
+   "code": 30,
+   "label": "Grades 7 or 8"
+  },
+  {
+   "code": 40,
+   "label": "Grade 9"
+  },
+  {
+   "code": 50,
+   "label": "Grade 10"
+  },
+  {
+   "code": 60,
+   "label": "Grade 11"
+  },
+  {
+   "code": 71,
+   "label": "12th grade, no diploma"
+  },
+  {
+   "code": 73,
+   "label": "High school diploma or equivalent"
+  },
+  {
+   "code": 81,
+   "label": "Some college but no degree"
+  },
+  {
+   "code": 91,
+   "label": "Associate's degree, occupational/vocational program"
+  },
+  {
+   "code": 92,
+   "label": "Associate's degree, academic program"
+  },
+  {
+   "code": 111,
+   "label": "Bachelor's degree"
+  },
+  {
+   "code": 123,
+   "label": "Master's degree"
+  },
+  {
+   "code": 124,
+   "label": "Professional school degree"
+  },
+  {
+   "code": 125,
+   "label": "Doctorate degree"
+  }
+ ],
+ "IND90LY": [
+  {
+   "code": 10,
+   "label": "Agricultural production, crops"
+  },
+  {
+   "code": 11,
+   "label": "Agricultural production, livestock"
+  },
+  {
+   "code": 12,
+   "label": "Veterinary services"
+  },
+  {
+   "code": 20,
+   "label": "Landscape and horticultural services"
+  },
+  {
+   "code": 31,
+   "label": "Forestry"
+  },
+  {
+   "code": 32,
+   "label": "Fishing, hunting, and trapping"
+  },
+  {
+   "code": 40,
+   "label": "Metal mining"
+  },
+  {
+   "code": 41,
+   "label": "Coal mining"
+  },
+  {
+   "code": 42,
+   "label": "Oil and gas extraction"
+  },
+  {
+   "code": 50,
+   "label": "Nonmetallic mining and quarrying, except fuels"
+  },
+  {
+   "code": 60,
+   "label": "All construction"
+  },
+  {
+   "code": 100,
+   "label": "Meat products"
+  },
+  {
+   "code": 101,
+   "label": "Dairy products"
+  },
+  {
+   "code": 102,
+   "label": "Canned, frozen, and preserved fruits and vegetables"
+  },
+  {
+   "code": 110,
+   "label": "Grain mill products"
+  },
+  {
+   "code": 111,
+   "label": "Bakery products"
+  },
+  {
+   "code": 112,
+   "label": "Sugar and confectionery products"
+  },
+  {
+   "code": 120,
+   "label": "Beverage industries"
+  },
+  {
+   "code": 121,
+   "label": "Misc. food preparations and kindred products"
+  },
+  {
+   "code": 122,
+   "label": "Food industries, n.s."
+  },
+  {
+   "code": 130,
+   "label": "Tobacco manufactures"
+  },
+  {
+   "code": 132,
+   "label": "Knitting mills"
+  },
+  {
+   "code": 140,
+   "label": "Dyeing and finishing textiles, except wool and knit goods"
+  },
+  {
+   "code": 141,
+   "label": "Carpets and rugs"
+  },
+  {
+   "code": 142,
+   "label": "Yarn, thread, and fabric mills"
+  },
+  {
+   "code": 150,
+   "label": "Miscellaneous textile mill products"
+  },
+  {
+   "code": 151,
+   "label": "Apparel and accessories, except knit"
+  },
+  {
+   "code": 160,
+   "label": "Pulp, paper, and paperboard mills"
+  },
+  {
+   "code": 161,
+   "label": "Miscellaneous paper and pulp products"
+  },
+  {
+   "code": 162,
+   "label": "Paperboard containers and boxes"
+  },
+  {
+   "code": 171,
+   "label": "Newspaper publishing and printing"
+  },
+  {
+   "code": 172,
+   "label": "Printing, publishing, and allied industries, except newspapers"
+  },
+  {
+   "code": 180,
+   "label": "Plastics, synthetics, and resins"
+  },
+  {
+   "code": 181,
+   "label": "Drugs"
+  },
+  {
+   "code": 182,
+   "label": "Soaps and cosmetics"
+  },
+  {
+   "code": 190,
+   "label": "Paints, varnishes, and related products"
+  },
+  {
+   "code": 191,
+   "label": "Agricultural chemicals"
+  },
+  {
+   "code": 192,
+   "label": "Industrial and miscellaneous chemicals"
+  },
+  {
+   "code": 200,
+   "label": "Petroleum refining"
+  },
+  {
+   "code": 201,
+   "label": "Miscellaneous petroleum and coal products"
+  },
+  {
+   "code": 210,
+   "label": "Tires and inner tubes"
+  },
+  {
+   "code": 211,
+   "label": "Other rubber products, and plastics footwear and belting"
+  },
+  {
+   "code": 220,
+   "label": "Leather tanning and finishing"
+  },
+  {
+   "code": 221,
+   "label": "Footwear, except rubber and plastic"
+  },
+  {
+   "code": 230,
+   "label": "Logging"
+  },
+  {
+   "code": 231,
+   "label": "Sawmills, planing mills, and millwork"
+  },
+  {
+   "code": 232,
+   "label": "Wood buildings and mobile homes"
+  },
+  {
+   "code": 241,
+   "label": "Miscellaneous wood products"
+  },
+  {
+   "code": 242,
+   "label": "Furniture and fixtures"
+  },
+  {
+   "code": 250,
+   "label": "Glass and glass products"
+  },
+  {
+   "code": 251,
+   "label": "Cement, concrete, gypsum, and plaster products"
+  },
+  {
+   "code": 252,
+   "label": "Structural clay products"
+  },
+  {
+   "code": 261,
+   "label": "Pottery and related products"
+  },
+  {
+   "code": 262,
+   "label": "Misc. nonmetallic mineral and stone products"
+  },
+  {
+   "code": 270,
+   "label": "Blast furnaces, steelworks, rolling and finishing mills"
+  },
+  {
+   "code": 271,
+   "label": "Iron and steel foundries"
+  },
+  {
+   "code": 272,
+   "label": "Primary aluminum industries"
+  },
+  {
+   "code": 280,
+   "label": "Other primary metal industries"
+  },
+  {
+   "code": 281,
+   "label": "Cutlery, handtools, and general hardware"
+  },
+  {
+   "code": 282,
+   "label": "Fabricated structural metal products"
+  },
+  {
+   "code": 290,
+   "label": "Screw machine products"
+  },
+  {
+   "code": 291,
+   "label": "Metal forgings and stampings"
+  },
+  {
+   "code": 292,
+   "label": "Ordnance"
+  },
+  {
+   "code": 300,
+   "label": "Miscellaneous fabricated metal products"
+  },
+  {
+   "code": 301,
+   "label": "Metal industries, n.s."
+  },
+  {
+   "code": 310,
+   "label": "Engines and turbines"
+  },
+  {
+   "code": 311,
+   "label": "Farm machinery and equipment"
+  },
+  {
+   "code": 312,
+   "label": "Construction and material handling machines"
+  },
+  {
+   "code": 320,
+   "label": "Metalworking machinery"
+  },
+  {
+   "code": 322,
+   "label": "Computers and related equipment"
+  },
+  {
+   "code": 331,
+   "label": "Machinery, except electrical, n.e.c."
+  },
+  {
+   "code": 332,
+   "label": "Machinery, n.s."
+  },
+  {
+   "code": 340,
+   "label": "Household appliances"
+  },
+  {
+   "code": 341,
+   "label": "Radio, TV, and communication equipment"
+  },
+  {
+   "code": 342,
+   "label": "Electrical machinery, equipment, and supplies, n.e.c."
+  },
+  {
+   "code": 351,
+   "label": "Motor vehicles and motor vehicle equipment"
+  },
+  {
+   "code": 352,
+   "label": "Aircraft and parts"
+  },
+  {
+   "code": 360,
+   "label": "Ship and boat building and repairing"
+  },
+  {
+   "code": 361,
+   "label": "Railroad locomotives and equipment"
+  },
+  {
+   "code": 362,
+   "label": "Guided missiles, space vehicles, and parts"
+  },
+  {
+   "code": 370,
+   "label": "Cycles and miscellaneous transportation equipment"
+  },
+  {
+   "code": 371,
+   "label": "Scientific and controlling instruments"
+  },
+  {
+   "code": 372,
+   "label": "Medical, dental, and optical instruments and supplies"
+  },
+  {
+   "code": 390,
+   "label": "Toys, amusement, and sporting goods"
+  },
+  {
+   "code": 391,
+   "label": "Miscellaneous manufacturing industries"
+  },
+  {
+   "code": 392,
+   "label": "Manufacturing industries, n.s."
+  },
+  {
+   "code": 400,
+   "label": "Railroads"
+  },
+  {
+   "code": 401,
+   "label": "Bus service and urban transit"
+  },
+  {
+   "code": 402,
+   "label": "Taxicab service"
+  },
+  {
+   "code": 410,
+   "label": "Trucking service"
+  },
+  {
+   "code": 411,
+   "label": "Warehousing and storage"
+  },
+  {
+   "code": 412,
+   "label": "U.S. Postal Service"
+  },
+  {
+   "code": 420,
+   "label": "Water transportation"
+  },
+  {
+   "code": 421,
+   "label": "Air transportation"
+  },
+  {
+   "code": 422,
+   "label": "Pipe lines, except natural gas"
+  },
+  {
+   "code": 432,
+   "label": "Services incidental to transportation"
+  },
+  {
+   "code": 440,
+   "label": "Radio and television broadcasting and cable"
+  },
+  {
+   "code": 441,
+   "label": "Wired communications"
+  },
+  {
+   "code": 442,
+   "label": "Telegraph and miscellaneous communications services"
+  },
+  {
+   "code": 450,
+   "label": "Electric light and power"
+  },
+  {
+   "code": 451,
+   "label": "Gas and steam supply systems"
+  },
+  {
+   "code": 452,
+   "label": "Electric and gas, and other combinations"
+  },
+  {
+   "code": 470,
+   "label": "Water supply and irrigation"
+  },
+  {
+   "code": 471,
+   "label": "Sanitary services"
+  },
+  {
+   "code": 472,
+   "label": "Utilities, n.s."
+  },
+  {
+   "code": 500,
+   "label": "Motor vehicles and equipment"
+  },
+  {
+   "code": 501,
+   "label": "Furniture and home furnishings"
+  },
+  {
+   "code": 502,
+   "label": "Lumber and construction materials"
+  },
+  {
+   "code": 510,
+   "label": "Professional and commercial equipment and supplies"
+  },
+  {
+   "code": 511,
+   "label": "Metals and minerals, except petroleum"
+  },
+  {
+   "code": 512,
+   "label": "Electrical goods"
+  },
+  {
+   "code": 521,
+   "label": "Hardware, plumbing and heating supplies"
+  },
+  {
+   "code": 530,
+   "label": "Machinery, equipment, and supplies"
+  },
+  {
+   "code": 531,
+   "label": "Scrap and waste materials"
+  },
+  {
+   "code": 532,
+   "label": "Miscellaneous wholesale, durable goods"
+  },
+  {
+   "code": 540,
+   "label": "Paper and paper products"
+  },
+  {
+   "code": 541,
+   "label": "Drugs, chemicals, and allied products"
+  },
+  {
+   "code": 542,
+   "label": "Apparel, fabrics, and notions"
+  },
+  {
+   "code": 550,
+   "label": "Groceries and related products"
+  },
+  {
+   "code": 551,
+   "label": "Farm-product raw materials"
+  },
+  {
+   "code": 552,
+   "label": "Petroleum products"
+  },
+  {
+   "code": 560,
+   "label": "Alcoholic beverages"
+  },
+  {
+   "code": 561,
+   "label": "Farm supplies"
+  },
+  {
+   "code": 562,
+   "label": "Miscellaneous wholesale, nondurable goods"
+  },
+  {
+   "code": 580,
+   "label": "Lumber and building material retailing"
+  },
+  {
+   "code": 581,
+   "label": "Hardware stores"
+  },
+  {
+   "code": 582,
+   "label": "Retail nurseries and garden stores"
+  },
+  {
+   "code": 591,
+   "label": "Department stores"
+  },
+  {
+   "code": 601,
+   "label": "Grocery stores"
+  },
+  {
+   "code": 610,
+   "label": "Retail bakeries"
+  },
+  {
+   "code": 611,
+   "label": "Food stores, n.e.c."
+  },
+  {
+   "code": 612,
+   "label": "Motor vehicle dealers"
+  },
+  {
+   "code": 620,
+   "label": "Auto and home supply stores"
+  },
+  {
+   "code": 621,
+   "label": "Gasoline service stations"
+  },
+  {
+   "code": 622,
+   "label": "Miscellaneous vehicle dealers"
+  },
+  {
+   "code": 623,
+   "label": "Apparel and accessory stores, except shoe"
+  },
+  {
+   "code": 630,
+   "label": "Shoe stores"
+  },
+  {
+   "code": 631,
+   "label": "Furniture and home furnishings stores"
+  },
+  {
+   "code": 632,
+   "label": "Household appliance stores"
+  },
+  {
+   "code": 633,
+   "label": "Radio, TV, and computer stores"
+  },
+  {
+   "code": 640,
+   "label": "Music stores"
+  },
+  {
+   "code": 641,
+   "label": "Eating and drinking places"
+  },
+  {
+   "code": 642,
+   "label": "Drug stores"
+  },
+  {
+   "code": 650,
+   "label": "Liquor stores"
+  },
+  {
+   "code": 651,
+   "label": "Sporting goods, bicycles, and hobby stores"
+  },
+  {
+   "code": 652,
+   "label": "Book and stationery stores"
+  },
+  {
+   "code": 660,
+   "label": "Jewelry stores"
+  },
+  {
+   "code": 661,
+   "label": "Gift, novelty, and souvenir shops"
+  },
+  {
+   "code": 662,
+   "label": "Sewing, needlework, and piece goods stores"
+  },
+  {
+   "code": 663,
+   "label": "Catalog and mail order houses"
+  },
+  {
+   "code": 670,
+   "label": "Vending machine operators"
+  },
+  {
+   "code": 671,
+   "label": "Direct selling establishments"
+  },
+  {
+   "code": 672,
+   "label": "Fuel dealers"
+  },
+  {
+   "code": 681,
+   "label": "Retail florists"
+  },
+  {
+   "code": 682,
+   "label": "Miscellaneous retail stores"
+  },
+  {
+   "code": 691,
+   "label": "Retail trade, n.s."
+  },
+  {
+   "code": 700,
+   "label": "Banking"
+  },
+  {
+   "code": 701,
+   "label": "Savings institutions, including credit unions"
+  },
+  {
+   "code": 702,
+   "label": "Credit agencies, n.e.c."
+  },
+  {
+   "code": 710,
+   "label": "Security, commodity brokerage, and investment companies"
+  },
+  {
+   "code": 711,
+   "label": "Insurance"
+  },
+  {
+   "code": 712,
+   "label": "Real estate, including real estate-insurance offices"
+  },
+  {
+   "code": 721,
+   "label": "Advertising"
+  },
+  {
+   "code": 722,
+   "label": "Services to dwellings and other buildings"
+  },
+  {
+   "code": 731,
+   "label": "Personnel supply services"
+  },
+  {
+   "code": 732,
+   "label": "Computer and data processing services"
+  },
+  {
+   "code": 740,
+   "label": "Detective and protective services"
+  },
+  {
+   "code": 741,
+   "label": "Business services, n.e.c."
+  },
+  {
+   "code": 742,
+   "label": "Automotive rental and leasing, without drivers"
+  },
+  {
+   "code": 750,
+   "label": "Automobile parking and carwashes"
+  },
+  {
+   "code": 751,
+   "label": "Automotive repair and related services"
+  },
+  {
+   "code": 752,
+   "label": "Electrical repair shops"
+  },
+  {
+   "code": 760,
+   "label": "Miscellaneous repair services"
+  },
+  {
+   "code": 761,
+   "label": "Private households"
+  },
+  {
+   "code": 762,
+   "label": "Hotels and motels"
+  },
+  {
+   "code": 770,
+   "label": "Lodging places, except hotels and motels"
+  },
+  {
+   "code": 771,
+   "label": "Laundry, cleaning, and garment services"
+  },
+  {
+   "code": 772,
+   "label": "Beauty shops"
+  },
+  {
+   "code": 780,
+   "label": "Barber shops"
+  },
+  {
+   "code": 781,
+   "label": "Funeral service and crematories"
+  },
+  {
+   "code": 791,
+   "label": "Miscellaneous personal services"
+  },
+  {
+   "code": 800,
+   "label": "Theaters and motion pictures"
+  },
+  {
+   "code": 802,
+   "label": "Bowling centers"
+  },
+  {
+   "code": 810,
+   "label": "Miscellaneous entertainment and recreation services"
+  },
+  {
+   "code": 812,
+   "label": "Offices and clinics of physicians"
+  },
+  {
+   "code": 820,
+   "label": "Offices and clinics of dentists"
+  },
+  {
+   "code": 821,
+   "label": "Offices and clinics of chiropractors"
+  },
+  {
+   "code": 822,
+   "label": "Offices and clinics of optometrists"
+  },
+  {
+   "code": 830,
+   "label": "Offices and clinics of health practitioners, n.e.c."
+  },
+  {
+   "code": 831,
+   "label": "Hospitals"
+  },
+  {
+   "code": 832,
+   "label": "Nursing and personal care facilities"
+  },
+  {
+   "code": 840,
+   "label": "Health services, n.e.c."
+  },
+  {
+   "code": 841,
+   "label": "Legal services"
+  },
+  {
+   "code": 842,
+   "label": "Elementary and secondary schools"
+  },
+  {
+   "code": 850,
+   "label": "Colleges and universities"
+  },
+  {
+   "code": 851,
+   "label": "Vocational schools"
+  },
+  {
+   "code": 852,
+   "label": "Libraries"
+  },
+  {
+   "code": 860,
+   "label": "Educational services, n.e.c."
+  },
+  {
+   "code": 861,
+   "label": "Job training and vocational rehabilitation services"
+  },
+  {
+   "code": 862,
+   "label": "Child day care services"
+  },
+  {
+   "code": 870,
+   "label": "Residential care facilities, without nursing"
+  },
+  {
+   "code": 871,
+   "label": "Social services, n.e.c."
+  },
+  {
+   "code": 872,
+   "label": "Museums, art galleries, and zoos"
+  },
+  {
+   "code": 873,
+   "label": "Labor unions"
+  },
+  {
+   "code": 880,
+   "label": "Religious organizations"
+  },
+  {
+   "code": 881,
+   "label": "Membership organizations, n.e.c."
+  },
+  {
+   "code": 882,
+   "label": "Engineering, architectural, and surveying services"
+  },
+  {
+   "code": 890,
+   "label": "Accounting, auditing, and bookkeeping services"
+  },
+  {
+   "code": 891,
+   "label": "Research, development, and testing services"
+  },
+  {
+   "code": 892,
+   "label": "Management and public relations services"
+  },
+  {
+   "code": 900,
+   "label": "Executive and legislative offices"
+  },
+  {
+   "code": 901,
+   "label": "General government, n.e.c."
+  },
+  {
+   "code": 910,
+   "label": "Justice, public order, and safety"
+  },
+  {
+   "code": 921,
+   "label": "Public finance, taxation, and monetary policy"
+  },
+  {
+   "code": 922,
+   "label": "Administration of human resources programs"
+  },
+  {
+   "code": 930,
+   "label": "Administration of environmental quality and housing programs"
+  },
+  {
+   "code": 931,
+   "label": "Administration of economic programs"
+  },
+  {
+   "code": 932,
+   "label": "National security and international affairs"
+  },
+  {
+   "code": 952,
+   "label": "Armed Forces, branch not specified"
+  }
+ ],
+ "OCC10LY": [
+  {
+   "code": 10,
+   "label": "Chief executives and legislators"
+  },
+  {
+   "code": 20,
+   "label": "General and Operations Managers"
+  },
+  {
+   "code": 40,
+   "label": "Advertising and Promotions Managers"
+  },
+  {
+   "code": 50,
+   "label": "Marketing and Sales Managers"
+  },
+  {
+   "code": 60,
+   "label": "Public Relations and Fundraising Managers"
+  },
+  {
+   "code": 100,
+   "label": "Administrative Services Managers"
+  },
+  {
+   "code": 110,
+   "label": "Computer and Information Systems Managers"
+  },
+  {
+   "code": 120,
+   "label": "Financial Managers"
+  },
+  {
+   "code": 135,
+   "label": "Compensation and benefits managers"
+  },
+  {
+   "code": 136,
+   "label": "Human Resources Managers"
+  },
+  {
+   "code": 137,
+   "label": "Training and development managers"
+  },
+  {
+   "code": 140,
+   "label": "Industrial Production Managers"
+  },
+  {
+   "code": 150,
+   "label": "Purchasing Managers"
+  },
+  {
+   "code": 160,
+   "label": "Transportation, Storage, and Distribution Managers"
+  },
+  {
+   "code": 205,
+   "label": "Farmers, Ranchers, and Other Agricultural Managers"
+  },
+  {
+   "code": 220,
+   "label": "Construction Managers"
+  },
+  {
+   "code": 230,
+   "label": "Education Administrators"
+  },
+  {
+   "code": 300,
+   "label": "Architectural and Engineering Managers"
+  },
+  {
+   "code": 310,
+   "label": "Food Service Managers"
+  },
+  {
+   "code": 340,
+   "label": "Lodging Managers"
+  },
+  {
+   "code": 350,
+   "label": "Medical and Health Services Managers"
+  },
+  {
+   "code": 360,
+   "label": "Natural Sciences Managers"
+  },
+  {
+   "code": 410,
+   "label": "Property, Real Estate, and Community Association Managers"
+  },
+  {
+   "code": 420,
+   "label": "Social and Community Service Managers"
+  },
+  {
+   "code": 425,
+   "label": "Emergency management directors"
+  },
+  {
+   "code": 430,
+   "label": "Miscellaneous managers, including funeral service managers and postmasters and mail superintendents"
+  },
+  {
+   "code": 500,
+   "label": "Agents and Business Managers of Artists, Performers, and Athletes"
+  },
+  {
+   "code": 510,
+   "label": "Buyers and Purchasing Agents, Farm Products"
+  },
+  {
+   "code": 520,
+   "label": "Wholesale and Retail Buyers, Except Farm Products"
+  },
+  {
+   "code": 530,
+   "label": "Purchasing Agents, Except Wholesale, Retail, and Farm Products"
+  },
+  {
+   "code": 540,
+   "label": "Claims Adjusters, Appraisers, Examiners, and Investigators"
+  },
+  {
+   "code": 565,
+   "label": "Compliance Officers"
+  },
+  {
+   "code": 600,
+   "label": "Cost Estimators"
+  },
+  {
+   "code": 630,
+   "label": "Human Resources Workers"
+  },
+  {
+   "code": 640,
+   "label": "Compensation, benefits, and job analysis specialists"
+  },
+  {
+   "code": 650,
+   "label": "Training and development specialists"
+  },
+  {
+   "code": 700,
+   "label": "Logisticians"
+  },
+  {
+   "code": 710,
+   "label": "Management Analysts"
+  },
+  {
+   "code": 725,
+   "label": "Meeting, Convention, and Event Planners"
+  },
+  {
+   "code": 726,
+   "label": "Fundraisers"
+  },
+  {
+   "code": 735,
+   "label": "Market Research Analysts and Marketing Specialists"
+  },
+  {
+   "code": 740,
+   "label": "Business Operations Specialists, All Other"
+  },
+  {
+   "code": 800,
+   "label": "Accountants and Auditors"
+  },
+  {
+   "code": 810,
+   "label": "Appraisers and Assessors of Real Estate"
+  },
+  {
+   "code": 820,
+   "label": "Budget Analysts"
+  },
+  {
+   "code": 830,
+   "label": "Credit Analysts"
+  },
+  {
+   "code": 840,
+   "label": "Financial Analysts"
+  },
+  {
+   "code": 850,
+   "label": "Personal Financial Advisors"
+  },
+  {
+   "code": 860,
+   "label": "Insurance Underwriters"
+  },
+  {
+   "code": 900,
+   "label": "Financial Examiners"
+  },
+  {
+   "code": 910,
+   "label": "Credit Counselors and Loan Officers"
+  },
+  {
+   "code": 930,
+   "label": "Tax Examiners and Collectors, and Revenue Agents"
+  },
+  {
+   "code": 940,
+   "label": "Tax Preparers"
+  },
+  {
+   "code": 950,
+   "label": "Financial Specialists, All Other"
+  },
+  {
+   "code": 1005,
+   "label": "Computer and information research scientists"
+  },
+  {
+   "code": 1006,
+   "label": "Computer Systems Analysts"
+  },
+  {
+   "code": 1007,
+   "label": "Information security analysts"
+  },
+  {
+   "code": 1010,
+   "label": "Computer Programmers"
+  },
+  {
+   "code": 1020,
+   "label": "Software Developers, Applications and Systems Software"
+  },
+  {
+   "code": 1030,
+   "label": "Web Developers"
+  },
+  {
+   "code": 1050,
+   "label": "Computer Support Specialists"
+  },
+  {
+   "code": 1060,
+   "label": "Database Administrators"
+  },
+  {
+   "code": 1105,
+   "label": "Network and Computer Systems Administrators"
+  },
+  {
+   "code": 1106,
+   "label": "Computer network architects"
+  },
+  {
+   "code": 1107,
+   "label": "Computer occupations, all other"
+  },
+  {
+   "code": 1200,
+   "label": "Actuaries"
+  },
+  {
+   "code": 1220,
+   "label": "Operations Research Analysts"
+  },
+  {
+   "code": 1240,
+   "label": "Miscellaneous mathematical science occupations, including mathematicians and statisticians"
+  },
+  {
+   "code": 1300,
+   "label": "Architects, Except Naval"
+  },
+  {
+   "code": 1310,
+   "label": "Surveyors, Cartographers, and Photogrammetrists"
+  },
+  {
+   "code": 1320,
+   "label": "Aerospace Engineers"
+  },
+  {
+   "code": 1340,
+   "label": "Biomedical and agricultural engineers"
+  },
+  {
+   "code": 1350,
+   "label": "Chemical Engineers"
+  },
+  {
+   "code": 1360,
+   "label": "Civil Engineers"
+  },
+  {
+   "code": 1400,
+   "label": "Computer Hardware Engineers"
+  },
+  {
+   "code": 1410,
+   "label": "Electrical and Electronics Engineers"
+  },
+  {
+   "code": 1420,
+   "label": "Environmental Engineers"
+  },
+  {
+   "code": 1430,
+   "label": "Industrial Engineers, including Health and Safety"
+  },
+  {
+   "code": 1440,
+   "label": "Marine Engineers and Naval Architects"
+  },
+  {
+   "code": 1450,
+   "label": "Materials Engineers"
+  },
+  {
+   "code": 1460,
+   "label": "Mechanical Engineers"
+  },
+  {
+   "code": 1520,
+   "label": "Petroleum, mining and geological engineers, including mining safety engineers"
+  },
+  {
+   "code": 1530,
+   "label": "Miscellaneous engineers, including nuclear engineers"
+  },
+  {
+   "code": 1540,
+   "label": "Drafters"
+  },
+  {
+   "code": 1550,
+   "label": "Engineering Technicians, Except Drafters"
+  },
+  {
+   "code": 1560,
+   "label": "Surveying and Mapping Technicians"
+  },
+  {
+   "code": 1600,
+   "label": "Agricultural and Food Scientists"
+  },
+  {
+   "code": 1610,
+   "label": "Biological Scientists"
+  },
+  {
+   "code": 1640,
+   "label": "Conservation Scientists and Foresters"
+  },
+  {
+   "code": 1650,
+   "label": "Medical scientists, and life scientists, all other"
+  },
+  {
+   "code": 1700,
+   "label": "Astronomers and Physicists"
+  },
+  {
+   "code": 1710,
+   "label": "Atmospheric and Space Scientists"
+  },
+  {
+   "code": 1720,
+   "label": "Chemists and Materials Scientists"
+  },
+  {
+   "code": 1740,
+   "label": "Environmental Scientists and Geoscientists"
+  },
+  {
+   "code": 1760,
+   "label": "Physical Scientists, All Other"
+  },
+  {
+   "code": 1800,
+   "label": "Economists"
+  },
+  {
+   "code": 1820,
+   "label": "Psychologists"
+  },
+  {
+   "code": 1840,
+   "label": "Urban and Regional Planners"
+  },
+  {
+   "code": 1860,
+   "label": "Miscellaneous social scientists, including survey researchers and sociologists"
+  },
+  {
+   "code": 1900,
+   "label": "Agricultural and Food Science Technicians"
+  },
+  {
+   "code": 1910,
+   "label": "Biological Technicians"
+  },
+  {
+   "code": 1920,
+   "label": "Chemical Technicians"
+  },
+  {
+   "code": 1965,
+   "label": "Miscellaneous life, physical, and social science technicians, including social science research assistants"
+  },
+  {
+   "code": 2000,
+   "label": "Counselors"
+  },
+  {
+   "code": 2010,
+   "label": "Social Workers"
+  },
+  {
+   "code": 2015,
+   "label": "Probation officers and correctional treatment specialists"
+  },
+  {
+   "code": 2016,
+   "label": "Social and human service assistants"
+  },
+  {
+   "code": 2025,
+   "label": "Miscellaneous community and social service specialists, including health educators and community health workers"
+  },
+  {
+   "code": 2040,
+   "label": "Clergy"
+  },
+  {
+   "code": 2050,
+   "label": "Directors, Religious Activities and Education"
+  },
+  {
+   "code": 2060,
+   "label": "Religious Workers, All Other"
+  },
+  {
+   "code": 2100,
+   "label": "Lawyers, and judges, magistrates, and other judicial workers"
+  },
+  {
+   "code": 2105,
+   "label": "Judicial law clerks"
+  },
+  {
+   "code": 2145,
+   "label": "Paralegals and Legal Assistants"
+  },
+  {
+   "code": 2160,
+   "label": "Miscellaneous Legal Support Workers"
+  },
+  {
+   "code": 2200,
+   "label": "Postsecondary Teachers"
+  },
+  {
+   "code": 2300,
+   "label": "Preschool and Kindergarten Teachers"
+  },
+  {
+   "code": 2310,
+   "label": "Elementary and Middle School Teachers"
+  },
+  {
+   "code": 2320,
+   "label": "Secondary School Teachers"
+  },
+  {
+   "code": 2330,
+   "label": "Special Education Teachers"
+  },
+  {
+   "code": 2340,
+   "label": "Other Teachers and Instructors"
+  },
+  {
+   "code": 2400,
+   "label": "Archivists, Curators, and Museum Technicians"
+  },
+  {
+   "code": 2430,
+   "label": "Librarians"
+  },
+  {
+   "code": 2440,
+   "label": "Library Technicians"
+  },
+  {
+   "code": 2540,
+   "label": "Teacher Assistants"
+  },
+  {
+   "code": 2550,
+   "label": "Other Education, Training, and Library Workers"
+  },
+  {
+   "code": 2600,
+   "label": "Artists and Related Workers"
+  },
+  {
+   "code": 2630,
+   "label": "Designers"
+  },
+  {
+   "code": 2700,
+   "label": "Actors"
+  },
+  {
+   "code": 2710,
+   "label": "Producers and Directors"
+  },
+  {
+   "code": 2720,
+   "label": "Athletes, Coaches, Umpires, and Related Workers"
+  },
+  {
+   "code": 2740,
+   "label": "Dancers and Choreographers"
+  },
+  {
+   "code": 2750,
+   "label": "Musicians, Singers, and Related Workers"
+  },
+  {
+   "code": 2760,
+   "label": "Entertainers and Performers, Sports and Related Workers, All Other"
+  },
+  {
+   "code": 2800,
+   "label": "Announcers"
+  },
+  {
+   "code": 2810,
+   "label": "News Analysts, Reporters and Correspondents"
+  },
+  {
+   "code": 2825,
+   "label": "Public Relations Specialists"
+  },
+  {
+   "code": 2830,
+   "label": "Editors"
+  },
+  {
+   "code": 2840,
+   "label": "Technical Writers"
+  },
+  {
+   "code": 2850,
+   "label": "Writers and Authors"
+  },
+  {
+   "code": 2860,
+   "label": "Miscellaneous Media and Communication Workers"
+  },
+  {
+   "code": 2900,
+   "label": "Broadcast and sound engineering technicians and radio operators, and media and communication equipment workers, all other"
+  },
+  {
+   "code": 2910,
+   "label": "Photographers"
+  },
+  {
+   "code": 2920,
+   "label": "Television, Video, and Motion Picture Camera Operators and Editors"
+  },
+  {
+   "code": 3000,
+   "label": "Chiropractors"
+  },
+  {
+   "code": 3010,
+   "label": "Dentists"
+  },
+  {
+   "code": 3030,
+   "label": "Dietitians and Nutritionists"
+  },
+  {
+   "code": 3040,
+   "label": "Optometrists"
+  },
+  {
+   "code": 3050,
+   "label": "Pharmacists"
+  },
+  {
+   "code": 3060,
+   "label": "Physicians and Surgeons"
+  },
+  {
+   "code": 3110,
+   "label": "Physician Assistants"
+  },
+  {
+   "code": 3120,
+   "label": "Podiatrists"
+  },
+  {
+   "code": 3140,
+   "label": "Audiologists"
+  },
+  {
+   "code": 3150,
+   "label": "Occupational Therapists"
+  },
+  {
+   "code": 3160,
+   "label": "Physical Therapists"
+  },
+  {
+   "code": 3200,
+   "label": "Radiation Therapists"
+  },
+  {
+   "code": 3210,
+   "label": "Recreational Therapists"
+  },
+  {
+   "code": 3220,
+   "label": "Respiratory Therapists"
+  },
+  {
+   "code": 3230,
+   "label": "Speech-Language Pathologists"
+  },
+  {
+   "code": 3245,
+   "label": "Other therapists, including exercise physiologists"
+  },
+  {
+   "code": 3250,
+   "label": "Veterinarians"
+  },
+  {
+   "code": 3255,
+   "label": "Registered Nurses"
+  },
+  {
+   "code": 3256,
+   "label": "Nurse anesthetists"
+  },
+  {
+   "code": 3258,
+   "label": "Nurse practitioners and nurse midwives"
+  },
+  {
+   "code": 3260,
+   "label": "Health Diagnosing and Treating Practitioners, All Other"
+  },
+  {
+   "code": 3300,
+   "label": "Clinical Laboratory Technologists and Technicians"
+  },
+  {
+   "code": 3310,
+   "label": "Dental Hygienists"
+  },
+  {
+   "code": 3320,
+   "label": "Diagnostic Related Technologists and Technicians"
+  },
+  {
+   "code": 3400,
+   "label": "Emergency Medical Technicians and Paramedics"
+  },
+  {
+   "code": 3420,
+   "label": "Health Practitioner Support Technologists and Technicians"
+  },
+  {
+   "code": 3500,
+   "label": "Licensed Practical and Licensed Vocational Nurses"
+  },
+  {
+   "code": 3510,
+   "label": "Medical Records and Health Information Technicians"
+  },
+  {
+   "code": 3520,
+   "label": "Opticians, Dispensing"
+  },
+  {
+   "code": 3535,
+   "label": "Miscellaneous Health Technologists and Technicians"
+  },
+  {
+   "code": 3540,
+   "label": "Other Healthcare Practitioners and Technical Occupations"
+  },
+  {
+   "code": 3600,
+   "label": "Nursing, Psychiatric, and Home Health Aides"
+  },
+  {
+   "code": 3610,
+   "label": "Occupational Therapy Assistants and Aides"
+  },
+  {
+   "code": 3620,
+   "label": "Physical Therapist Assistants and Aides"
+  },
+  {
+   "code": 3630,
+   "label": "Massage Therapists"
+  },
+  {
+   "code": 3640,
+   "label": "Dental Assistants"
+  },
+  {
+   "code": 3645,
+   "label": "Medical Assistants"
+  },
+  {
+   "code": 3646,
+   "label": "Medical transcriptionists"
+  },
+  {
+   "code": 3647,
+   "label": "Pharmacy aides"
+  },
+  {
+   "code": 3648,
+   "label": "Veterinary assistants and laboratory animal caretakers"
+  },
+  {
+   "code": 3649,
+   "label": "Phlebotomists"
+  },
+  {
+   "code": 3655,
+   "label": "Healthcare support workers, all other, including medical equipment preparers"
+  },
+  {
+   "code": 3700,
+   "label": "First-Line Supervisors of Correctional Officers"
+  },
+  {
+   "code": 3710,
+   "label": "First-Line Supervisors of Police and Detectives"
+  },
+  {
+   "code": 3720,
+   "label": "First-Line Supervisors of Fire Fighting and Prevention Workers"
+  },
+  {
+   "code": 3730,
+   "label": "First-Line Supervisors of Protective Service Workers, All Other"
+  },
+  {
+   "code": 3740,
+   "label": "Firefighters"
+  },
+  {
+   "code": 3750,
+   "label": "Fire Inspectors"
+  },
+  {
+   "code": 3800,
+   "label": "Bailiffs, Correctional Officers, and Jailers"
+  },
+  {
+   "code": 3820,
+   "label": "Detectives and Criminal Investigators"
+  },
+  {
+   "code": 3840,
+   "label": "Miscellaneous law enforcement workers"
+  },
+  {
+   "code": 3850,
+   "label": "Police officers"
+  },
+  {
+   "code": 3900,
+   "label": "Animal Control Workers"
+  },
+  {
+   "code": 3910,
+   "label": "Private Detectives and Investigators"
+  },
+  {
+   "code": 3930,
+   "label": "Security Guards and Gaming Surveillance Officers"
+  },
+  {
+   "code": 3940,
+   "label": "Crossing Guards"
+  },
+  {
+   "code": 3945,
+   "label": "Transportation security screeners"
+  },
+  {
+   "code": 3955,
+   "label": "Lifeguards and Other Recreational, and All Other Protective Service Workers"
+  },
+  {
+   "code": 4000,
+   "label": "Chefs and Head Cooks"
+  },
+  {
+   "code": 4010,
+   "label": "First-Line Supervisors of Food Preparation and Serving Workers"
+  },
+  {
+   "code": 4020,
+   "label": "Cooks"
+  },
+  {
+   "code": 4030,
+   "label": "Food Preparation Workers"
+  },
+  {
+   "code": 4040,
+   "label": "Bartenders"
+  },
+  {
+   "code": 4050,
+   "label": "Combined Food Preparation and Serving Workers, Including Fast Food"
+  },
+  {
+   "code": 4110,
+   "label": "Waiters and Waitresses"
+  },
+  {
+   "code": 4120,
+   "label": "Food Servers, Nonrestaurant"
+  },
+  {
+   "code": 4130,
+   "label": "Miscellaneous food preparation and serving related workers, including dining room and cafeteria attendants and bartender helpers"
+  },
+  {
+   "code": 4140,
+   "label": "Dishwashers"
+  },
+  {
+   "code": 4150,
+   "label": "Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop"
+  },
+  {
+   "code": 4200,
+   "label": "First-Line Supervisors of Housekeeping and Janitorial Workers"
+  },
+  {
+   "code": 4210,
+   "label": "First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers"
+  },
+  {
+   "code": 4220,
+   "label": "Janitors and Building Cleaners"
+  },
+  {
+   "code": 4230,
+   "label": "Maids and housekeeping cleaners"
+  },
+  {
+   "code": 4240,
+   "label": "Pest Control Workers"
+  },
+  {
+   "code": 4250,
+   "label": "Grounds Maintenance Workers"
+  },
+  {
+   "code": 4320,
+   "label": "First-Line Supervisors of Personal Service Workers"
+  },
+  {
+   "code": 4340,
+   "label": "Animal Trainers"
+  },
+  {
+   "code": 4350,
+   "label": "Nonfarm Animal Caretakers"
+  },
+  {
+   "code": 4400,
+   "label": "Gaming Services Workers"
+  },
+  {
+   "code": 4420,
+   "label": "Ushers, Lobby Attendants, and Ticket Takers"
+  },
+  {
+   "code": 4430,
+   "label": "Miscellaneous Entertainment Attendants and Related Workers"
+  },
+  {
+   "code": 4460,
+   "label": "Embalmers and Funeral Attendants"
+  },
+  {
+   "code": 4465,
+   "label": "Morticians, undertakers, and funeral directors"
+  },
+  {
+   "code": 4500,
+   "label": "Barbers"
+  },
+  {
+   "code": 4510,
+   "label": "Hairdressers, Hairstylists, and Cosmetologists"
+  },
+  {
+   "code": 4520,
+   "label": "Miscellaneous Personal Appearance Workers"
+  },
+  {
+   "code": 4530,
+   "label": "Baggage Porters, Bellhops, and Concierges"
+  },
+  {
+   "code": 4540,
+   "label": "Tour and Travel Guides"
+  },
+  {
+   "code": 4600,
+   "label": "Childcare Workers"
+  },
+  {
+   "code": 4610,
+   "label": "Personal Care Aides"
+  },
+  {
+   "code": 4620,
+   "label": "Recreation and Fitness Workers"
+  },
+  {
+   "code": 4640,
+   "label": "Residential Advisors"
+  },
+  {
+   "code": 4650,
+   "label": "Personal Care and Service Workers, All Other"
+  },
+  {
+   "code": 4700,
+   "label": "First-Line Supervisors of Retail Sales Workers"
+  },
+  {
+   "code": 4710,
+   "label": "First-Line Supervisors of Non-Retail Sales Workers"
+  },
+  {
+   "code": 4720,
+   "label": "Cashiers"
+  },
+  {
+   "code": 4740,
+   "label": "Counter and Rental Clerks"
+  },
+  {
+   "code": 4750,
+   "label": "Parts Salespersons"
+  },
+  {
+   "code": 4760,
+   "label": "Retail Salespersons"
+  },
+  {
+   "code": 4800,
+   "label": "Advertising Sales Agents"
+  },
+  {
+   "code": 4810,
+   "label": "Insurance Sales Agents"
+  },
+  {
+   "code": 4820,
+   "label": "Securities, Commodities, and Financial Services Sales Agents"
+  },
+  {
+   "code": 4830,
+   "label": "Travel Agents"
+  },
+  {
+   "code": 4840,
+   "label": "Sales Representatives, Services, All Other"
+  },
+  {
+   "code": 4850,
+   "label": "Sales Representatives, Wholesale and Manufacturing"
+  },
+  {
+   "code": 4900,
+   "label": "Models, Demonstrators, and Product Promoters"
+  },
+  {
+   "code": 4920,
+   "label": "Real Estate Brokers and Sales Agents"
+  },
+  {
+   "code": 4930,
+   "label": "Sales Engineers"
+  },
+  {
+   "code": 4940,
+   "label": "Telemarketers"
+  },
+  {
+   "code": 4950,
+   "label": "Door-to-Door Sales Workers, News and Street Vendors, and Related Workers"
+  },
+  {
+   "code": 4965,
+   "label": "Sales and Related Workers, All Other"
+  },
+  {
+   "code": 5000,
+   "label": "First-Line Supervisors of Office and Administrative Support Workers"
+  },
+  {
+   "code": 5010,
+   "label": "Switchboard Operators, Including Answering Service"
+  },
+  {
+   "code": 5020,
+   "label": "Telephone Operators"
+  },
+  {
+   "code": 5100,
+   "label": "Bill and Account Collectors"
+  },
+  {
+   "code": 5110,
+   "label": "Billing and Posting Clerks"
+  },
+  {
+   "code": 5120,
+   "label": "Bookkeeping, Accounting, and Auditing Clerks"
+  },
+  {
+   "code": 5140,
+   "label": "Payroll and Timekeeping Clerks"
+  },
+  {
+   "code": 5150,
+   "label": "Procurement Clerks"
+  },
+  {
+   "code": 5160,
+   "label": "Tellers"
+  },
+  {
+   "code": 5165,
+   "label": "Financial clerks, all other"
+  },
+  {
+   "code": 5220,
+   "label": "Court, Municipal, and License Clerks"
+  },
+  {
+   "code": 5230,
+   "label": "Credit Authorizers, Checkers, and Clerks"
+  },
+  {
+   "code": 5240,
+   "label": "Customer Service Representatives"
+  },
+  {
+   "code": 5250,
+   "label": "Eligibility Interviewers, Government Programs"
+  },
+  {
+   "code": 5260,
+   "label": "File Clerks"
+  },
+  {
+   "code": 5300,
+   "label": "Hotel, Motel, and Resort Desk Clerks"
+  },
+  {
+   "code": 5310,
+   "label": "Interviewers, Except Eligibility and Loan"
+  },
+  {
+   "code": 5320,
+   "label": "Library Assistants, Clerical"
+  },
+  {
+   "code": 5330,
+   "label": "Loan Interviewers and Clerks"
+  },
+  {
+   "code": 5340,
+   "label": "New Accounts Clerks"
+  },
+  {
+   "code": 5350,
+   "label": "Correspondence clerks and order clerks"
+  },
+  {
+   "code": 5360,
+   "label": "Human resources assistants, except payroll and timekeeping"
+  },
+  {
+   "code": 5400,
+   "label": "Receptionists and Information Clerks"
+  },
+  {
+   "code": 5410,
+   "label": "Reservation and Transportation Ticket Agents and Travel Clerks"
+  },
+  {
+   "code": 5420,
+   "label": "Information and Record Clerks, All Other"
+  },
+  {
+   "code": 5500,
+   "label": "Cargo and Freight Agents"
+  },
+  {
+   "code": 5510,
+   "label": "Couriers and Messengers"
+  },
+  {
+   "code": 5520,
+   "label": "Dispatchers"
+  },
+  {
+   "code": 5530,
+   "label": "Meter Readers, Utilities"
+  },
+  {
+   "code": 5540,
+   "label": "Postal Service Clerks"
+  },
+  {
+   "code": 5550,
+   "label": "Postal Service Mail Carriers"
+  },
+  {
+   "code": 5560,
+   "label": "Postal Service Mail Sorters, Processors, and Processing Machine Operators"
+  },
+  {
+   "code": 5600,
+   "label": "Production, Planning, and Expediting Clerks"
+  },
+  {
+   "code": 5610,
+   "label": "Shipping, Receiving, and Traffic Clerks"
+  },
+  {
+   "code": 5620,
+   "label": "Stock Clerks and Order Fillers"
+  },
+  {
+   "code": 5630,
+   "label": "Weighers, Measurers, Checkers, and Samplers, Recordkeeping"
+  },
+  {
+   "code": 5700,
+   "label": "Secretaries and Administrative Assistants"
+  },
+  {
+   "code": 5810,
+   "label": "Data Entry Keyers"
+  },
+  {
+   "code": 5820,
+   "label": "Word Processors and Typists"
+  },
+  {
+   "code": 5840,
+   "label": "Insurance Claims and Policy Processing Clerks"
+  },
+  {
+   "code": 5850,
+   "label": "Mail Clerks and Mail Machine Operators, Except Postal Service"
+  },
+  {
+   "code": 5860,
+   "label": "Office Clerks, General"
+  },
+  {
+   "code": 5900,
+   "label": "Office Machine Operators, Except Computer"
+  },
+  {
+   "code": 5910,
+   "label": "Proofreaders and Copy Markers"
+  },
+  {
+   "code": 5920,
+   "label": "Statistical Assistants"
+  },
+  {
+   "code": 5940,
+   "label": "Miscellaneous office and administrative support workers, including desktop publishers"
+  },
+  {
+   "code": 6005,
+   "label": "First-line supervisors of farming, fishing, and forestry workers"
+  },
+  {
+   "code": 6010,
+   "label": "Agricultural Inspectors"
+  },
+  {
+   "code": 6040,
+   "label": "Graders and Sorters, Agricultural Products"
+  },
+  {
+   "code": 6050,
+   "label": "Miscellaneous agricultural workers, including animal breeders"
+  },
+  {
+   "code": 6100,
+   "label": "Fishing and hunting workers"
+  },
+  {
+   "code": 6120,
+   "label": "Forest and Conservation Workers"
+  },
+  {
+   "code": 6130,
+   "label": "Logging Workers"
+  },
+  {
+   "code": 6200,
+   "label": "First-Line Supervisors of Construction Trades and Extraction Workers"
+  },
+  {
+   "code": 6210,
+   "label": "Boilermakers"
+  },
+  {
+   "code": 6220,
+   "label": "Brickmasons, blockmasons, stonemasons, and reinforcing iron and rebar workers"
+  },
+  {
+   "code": 6230,
+   "label": "Carpenters"
+  },
+  {
+   "code": 6240,
+   "label": "Carpet, Floor, and Tile Installers and Finishers"
+  },
+  {
+   "code": 6250,
+   "label": "Cement Masons, Concrete Finishers, and Terrazzo Workers"
+  },
+  {
+   "code": 6260,
+   "label": "Construction Laborers"
+  },
+  {
+   "code": 6320,
+   "label": "Construction equipment operators except paving, surfacing, and tamping equipment operators"
+  },
+  {
+   "code": 6330,
+   "label": "Drywall Installers, Ceiling Tile Installers, and Tapers"
+  },
+  {
+   "code": 6355,
+   "label": "Electricians"
+  },
+  {
+   "code": 6360,
+   "label": "Glaziers"
+  },
+  {
+   "code": 6400,
+   "label": "Insulation Workers"
+  },
+  {
+   "code": 6420,
+   "label": "Painters and paperhangers"
+  },
+  {
+   "code": 6440,
+   "label": "Pipelayers, Plumbers, Pipefitters, and Steamfitters"
+  },
+  {
+   "code": 6460,
+   "label": "Plasterers and Stucco Masons"
+  },
+  {
+   "code": 6515,
+   "label": "Roofers"
+  },
+  {
+   "code": 6520,
+   "label": "Sheet Metal Workers"
+  },
+  {
+   "code": 6530,
+   "label": "Structural Iron and Steel Workers"
+  },
+  {
+   "code": 6600,
+   "label": "Helpers, Construction Trades"
+  },
+  {
+   "code": 6660,
+   "label": "Construction and Building Inspectors"
+  },
+  {
+   "code": 6700,
+   "label": "Elevator Installers and Repairers"
+  },
+  {
+   "code": 6710,
+   "label": "Fence Erectors"
+  },
+  {
+   "code": 6720,
+   "label": "Hazardous Materials Removal Workers"
+  },
+  {
+   "code": 6730,
+   "label": "Highway Maintenance Workers"
+  },
+  {
+   "code": 6740,
+   "label": "Rail-Track Laying and Maintenance Equipment Operators"
+  },
+  {
+   "code": 6765,
+   "label": "Miscellaneous construction workers, including solar photovoltaic installers, septic tank servicers and sewer pipe cleaners"
+  },
+  {
+   "code": 6800,
+   "label": "Derrick, rotary drill, and service unit operators, and roustabouts, oil, gas, and mining"
+  },
+  {
+   "code": 6820,
+   "label": "Earth Drillers, Except Oil and Gas"
+  },
+  {
+   "code": 6830,
+   "label": "Explosives Workers, Ordnance Handling Experts, and Blasters"
+  },
+  {
+   "code": 6840,
+   "label": "Mining Machine Operators"
+  },
+  {
+   "code": 6940,
+   "label": "Miscellaneous extraction workers, including roof bolters and helpers"
+  },
+  {
+   "code": 7000,
+   "label": "First-Line Supervisors of Mechanics, Installers, and Repairers"
+  },
+  {
+   "code": 7010,
+   "label": "Computer, Automated Teller, and Office Machine Repairers"
+  },
+  {
+   "code": 7020,
+   "label": "Radio and Telecommunications Equipment Installers and Repairers"
+  },
+  {
+   "code": 7030,
+   "label": "Avionics Technicians"
+  },
+  {
+   "code": 7040,
+   "label": "Electric Motor, Power Tool, and Related Repairers"
+  },
+  {
+   "code": 7100,
+   "label": "Electrical and electronics repairers, transportation equipment, and industrial and utility"
+  },
+  {
+   "code": 7120,
+   "label": "Electronic Home Entertainment Equipment Installers and Repairers"
+  },
+  {
+   "code": 7130,
+   "label": "Security and Fire Alarm Systems Installers"
+  },
+  {
+   "code": 7140,
+   "label": "Aircraft Mechanics and Service Technicians"
+  },
+  {
+   "code": 7150,
+   "label": "Automotive Body and Related Repairers"
+  },
+  {
+   "code": 7160,
+   "label": "Automotive Glass Installers and Repairers"
+  },
+  {
+   "code": 7200,
+   "label": "Automotive Service Technicians and Mechanics"
+  },
+  {
+   "code": 7210,
+   "label": "Bus and Truck Mechanics and Diesel Engine Specialists"
+  },
+  {
+   "code": 7220,
+   "label": "Heavy Vehicle and Mobile Equipment Service Technicians and Mechanics"
+  },
+  {
+   "code": 7240,
+   "label": "Small Engine Mechanics"
+  },
+  {
+   "code": 7260,
+   "label": "Miscellaneous Vehicle and Mobile Equipment Mechanics, Installers, and Repairers"
+  },
+  {
+   "code": 7300,
+   "label": "Control and Valve Installers and Repairers"
+  },
+  {
+   "code": 7315,
+   "label": "Heating, Air Conditioning, and Refrigeration Mechanics and Installers"
+  },
+  {
+   "code": 7320,
+   "label": "Home Appliance Repairers"
+  },
+  {
+   "code": 7330,
+   "label": "Industrial and Refractory Machinery Mechanics"
+  },
+  {
+   "code": 7340,
+   "label": "Maintenance and Repair Workers, General"
+  },
+  {
+   "code": 7350,
+   "label": "Maintenance Workers, Machinery"
+  },
+  {
+   "code": 7360,
+   "label": "Millwrights"
+  },
+  {
+   "code": 7410,
+   "label": "Electrical Power-Line Installers and Repairers"
+  },
+  {
+   "code": 7420,
+   "label": "Telecommunications Line Installers and Repairers"
+  },
+  {
+   "code": 7430,
+   "label": "Precision Instrument and Equipment Repairers"
+  },
+  {
+   "code": 7510,
+   "label": "Coin, Vending, and Amusement Machine Servicers and Repairers"
+  },
+  {
+   "code": 7540,
+   "label": "Locksmiths and Safe Repairers"
+  },
+  {
+   "code": 7560,
+   "label": "Riggers"
+  },
+  {
+   "code": 7610,
+   "label": "Helpers--Installation, Maintenance, and Repair Workers"
+  },
+  {
+   "code": 7630,
+   "label": "Miscellaneous installation, maintenance, and repair workers, including wind turbine service technicians"
+  },
+  {
+   "code": 7700,
+   "label": "First-Line Supervisors of Production and Operating Workers"
+  },
+  {
+   "code": 7720,
+   "label": "Electrical, Electronics, and Electromechanical Assemblers"
+  },
+  {
+   "code": 7730,
+   "label": "Engine and Other Machine Assemblers"
+  },
+  {
+   "code": 7740,
+   "label": "Structural Metal Fabricators and Fitters"
+  },
+  {
+   "code": 7750,
+   "label": "Miscellaneous Assemblers and Fabricators"
+  },
+  {
+   "code": 7800,
+   "label": "Bakers"
+  },
+  {
+   "code": 7810,
+   "label": "Butchers and Other Meat, Poultry, and Fish Processing Workers"
+  },
+  {
+   "code": 7830,
+   "label": "Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders"
+  },
+  {
+   "code": 7840,
+   "label": "Food Batchmakers"
+  },
+  {
+   "code": 7850,
+   "label": "Food Cooking Machine Operators and Tenders"
+  },
+  {
+   "code": 7855,
+   "label": "Food processing workers, all other"
+  },
+  {
+   "code": 7900,
+   "label": "Computer Control Programmers and Operators"
+  },
+  {
+   "code": 7920,
+   "label": "Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic"
+  },
+  {
+   "code": 7950,
+   "label": "Machine tool cutting setters, operators, and tenders, metal and plastic"
+  },
+  {
+   "code": 8030,
+   "label": "Machinists"
+  },
+  {
+   "code": 8040,
+   "label": "Metal Furnace Operators, Tenders, Pourers, and Casters"
+  },
+  {
+   "code": 8100,
+   "label": "Model makers, patternmakers, and molding machine setters, metal and plastic"
+  },
+  {
+   "code": 8130,
+   "label": "Tool and Die Makers"
+  },
+  {
+   "code": 8140,
+   "label": "Welding, Soldering, and Brazing Workers"
+  },
+  {
+   "code": 8220,
+   "label": "Miscellaneous metal workers and plastic workers, including multiple machine tool setters"
+  },
+  {
+   "code": 8250,
+   "label": "Prepress Technicians and Workers"
+  },
+  {
+   "code": 8255,
+   "label": "Printing Press Operators"
+  },
+  {
+   "code": 8256,
+   "label": "Print Binding and Finishing Workers"
+  },
+  {
+   "code": 8300,
+   "label": "Laundry and Dry-Cleaning Workers"
+  },
+  {
+   "code": 8310,
+   "label": "Pressers, Textile, Garment, and Related Materials"
+  },
+  {
+   "code": 8320,
+   "label": "Sewing Machine Operators"
+  },
+  {
+   "code": 8330,
+   "label": "Shoe and leather workers"
+  },
+  {
+   "code": 8350,
+   "label": "Tailors, Dressmakers, and Sewers"
+  },
+  {
+   "code": 8420,
+   "label": "Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders"
+  },
+  {
+   "code": 8450,
+   "label": "Upholsterers"
+  },
+  {
+   "code": 8460,
+   "label": "Miscellaneous textile, apparel, and furnishings workers except upholsterers"
+  },
+  {
+   "code": 8500,
+   "label": "Cabinetmakers and Bench Carpenters"
+  },
+  {
+   "code": 8510,
+   "label": "Furniture Finishers"
+  },
+  {
+   "code": 8530,
+   "label": "Sawing Machine Setters, Operators, and Tenders, Wood"
+  },
+  {
+   "code": 8540,
+   "label": "Woodworking Machine Setters, Operators, and Tenders, Except Sawing"
+  },
+  {
+   "code": 8550,
+   "label": "Miscellaneous woodworkers, including model makers and patternmakers"
+  },
+  {
+   "code": 8600,
+   "label": "Power Plant Operators, Distributors, and Dispatchers"
+  },
+  {
+   "code": 8610,
+   "label": "Stationary Engineers and Boiler Operators"
+  },
+  {
+   "code": 8620,
+   "label": "Water and Wastewater Treatment Plant and System Operators"
+  },
+  {
+   "code": 8630,
+   "label": "Miscellaneous Plant and System Operators"
+  },
+  {
+   "code": 8640,
+   "label": "Chemical Processing Machine Setters, Operators, and Tenders"
+  },
+  {
+   "code": 8650,
+   "label": "Crushing, Grinding, Polishing, Mixing, and Blending Workers"
+  },
+  {
+   "code": 8710,
+   "label": "Cutting Workers"
+  },
+  {
+   "code": 8720,
+   "label": "Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders"
+  },
+  {
+   "code": 8730,
+   "label": "Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders"
+  },
+  {
+   "code": 8740,
+   "label": "Inspectors, Testers, Sorters, Samplers, and Weighers"
+  },
+  {
+   "code": 8750,
+   "label": "Jewelers and Precious Stone and Metal Workers"
+  },
+  {
+   "code": 8760,
+   "label": "Medical, Dental, and Ophthalmic Laboratory Technicians"
+  },
+  {
+   "code": 8800,
+   "label": "Packaging and Filling Machine Operators and Tenders"
+  },
+  {
+   "code": 8810,
+   "label": "Painting Workers"
+  },
+  {
+   "code": 8830,
+   "label": "Photographic Process Workers and Processing Machine Operators"
+  },
+  {
+   "code": 8850,
+   "label": "Adhesive Bonding Machine Operators and Tenders"
+  },
+  {
+   "code": 8910,
+   "label": "Etchers and Engravers"
+  },
+  {
+   "code": 8920,
+   "label": "Molders, Shapers, and Casters, Except Metal and Plastic"
+  },
+  {
+   "code": 8930,
+   "label": "Paper Goods Machine Setters, Operators, and Tenders"
+  },
+  {
+   "code": 8940,
+   "label": "Tire Builders"
+  },
+  {
+   "code": 8950,
+   "label": "Helpers--Production Workers"
+  },
+  {
+   "code": 8965,
+   "label": "Miscellaneous production workers, including semiconductor processors"
+  },
+  {
+   "code": 9000,
+   "label": "Supervisors of Transportation and Material Moving Workers"
+  },
+  {
+   "code": 9030,
+   "label": "Aircraft Pilots and Flight Engineers"
+  },
+  {
+   "code": 9040,
+   "label": "Air Traffic Controllers and Airfield Operations Specialists"
+  },
+  {
+   "code": 9050,
+   "label": "Flight Attendants"
+  },
+  {
+   "code": 9110,
+   "label": "Ambulance Drivers and Attendants, Except Emergency Medical Technicians"
+  },
+  {
+   "code": 9120,
+   "label": "Bus Drivers"
+  },
+  {
+   "code": 9130,
+   "label": "Driver/Sales Workers and Truck Drivers"
+  },
+  {
+   "code": 9140,
+   "label": "Taxi Drivers and Chauffeurs"
+  },
+  {
+   "code": 9150,
+   "label": "Motor Vehicle Operators, All Other"
+  },
+  {
+   "code": 9200,
+   "label": "Locomotive Engineers and Operators"
+  },
+  {
+   "code": 9260,
+   "label": "Subway, streetcar, and other rail transportation workers"
+  },
+  {
+   "code": 9300,
+   "label": "Sailors and marine oilers, and ship engineers"
+  },
+  {
+   "code": 9310,
+   "label": "Ship and Boat Captains and Operators"
+  },
+  {
+   "code": 9350,
+   "label": "Parking Lot Attendants"
+  },
+  {
+   "code": 9360,
+   "label": "Automotive and Watercraft Service Attendants"
+  },
+  {
+   "code": 9410,
+   "label": "Transportation Inspectors"
+  },
+  {
+   "code": 9415,
+   "label": "Transportation attendants, except flight attendants"
+  },
+  {
+   "code": 9420,
+   "label": "Miscellaneous transportation workers, including bridge and lock tenders and traffic technicians"
+  },
+  {
+   "code": 9510,
+   "label": "Crane and Tower Operators"
+  },
+  {
+   "code": 9560,
+   "label": "Conveyor operators and tenders, and hoist and winch operators"
+  },
+  {
+   "code": 9600,
+   "label": "Industrial Truck and Tractor Operators"
+  },
+  {
+   "code": 9610,
+   "label": "Cleaners of Vehicles and Equipment"
+  },
+  {
+   "code": 9620,
+   "label": "Laborers and Freight, Stock, and Material Movers, Hand"
+  },
+  {
+   "code": 9630,
+   "label": "Machine Feeders and Offbearers"
+  },
+  {
+   "code": 9640,
+   "label": "Packers and Packagers, Hand"
+  },
+  {
+   "code": 9650,
+   "label": "Pumping Station Operators"
+  },
+  {
+   "code": 9720,
+   "label": "Refuse and Recyclable Material Collectors"
+  },
+  {
+   "code": 9750,
+   "label": "Miscellaneous material moving workers, including mine shuttle car operators, and tank car, truck, and ship loaders"
+  },
+  {
+   "code": 9830,
+   "label": "Military, Rank Not Specified"
+  }
+ ],
+ "FULLPART": [
+  {
+   "code": 1,
+   "label": "Full-time"
+  },
+  {
+   "code": 2,
+   "label": "Part-time"
+  }
+ ],
+ "AGE": {
+  "min": 25,
+  "max": 64
+ },
+ "WKSWORK1": {
+  "min": 1,
+  "max": 52
+ },
+ "UHRSWORKLY": {
+  "min": 1,
+  "max": 99
+ }
+}
