@@ -300,10 +300,10 @@ def predictor():
         a, b, c = st.columns(3)
         a.metric('As a woman', money(r['as_woman']['median_estimate']))
         b.metric('As a man', money(r['as_man']['median_estimate']))
-        c.metric('If sex did not matter', money(r['ignoring_sex']['median_estimate']))
+        c.metric('Gender-blind estimate', money(r['ignoring_sex']['median_estimate']))
         st.caption(f"Same profile, woman vs man: {r['woman_vs_man_pct']:+.1f}%. Median estimates of annual wage and salary in nominal US dollars. "
-                   'The first two show what the labour market has paid each group; the third comes from the gender-blind model. '
-                   'Typical error is large (see Methodology). Associations, not causal effects.')
+           'The first two reflect historical wage patterns; the third comes from the gender-blind model. '
+           'Individual wages may vary. Associations, not causal effects.')
 
 def methodology():
     heading('07 / Methodology','Data, methods and limitations','A transparent summary of the research design.')
