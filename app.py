@@ -174,7 +174,7 @@ def pay_gap():
 
 def explorer():
     heading('03 / Salary explorer','Explore wages across groups','Compare precomputed survey-weighted estimates without exposing individual records.')
-    live,static=st.tabs(['Population explorer','Notebook estimates'])
+    live,static=st.tabs(['Population explorer','Overall wage statistics'])
     with live:
         d=load('dashboard_breakdowns.csv',['Population','Dimension','label','n','n_men','n_women','median_men','median_women','raw_gap_pct'])
         if d is not None:
